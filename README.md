@@ -1,2 +1,2 @@
-# el-mirador-cofrade-gamme-2.7
+# el-mirador-cofrade-gamme-
 Juego cofrade versión La Laguna 

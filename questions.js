@@ -54,6 +54,27 @@ window.GAME_LEVELS = [
         "correct": 0,
         "why": "El casco histórico es uno de los escenarios principales de las procesiones."
       }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_51.jpg",
+    "caption": "Semana Santa La Laguna 51",
+    "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0",
+    "badgeImage": "insignias/insignia-01.svg",
+    "galleryImages": [
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_51.jpg",
+        "alt": "Semana Santa La Laguna 51.jpg",
+        "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/CristodeLaLaguna.JPG",
+        "alt": "CristodeLaLaguna.JPG",
+        "credit": "Santísimo Cristo de La Laguna — José1989, licencia indicada en Wikimedia Commons"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_de_La_Laguna%2C_Tenerife.jpg",
+        "alt": "Catedral de La Laguna, Tenerife.jpg",
+        "credit": "Catedral de La Laguna — DailosTamanca, CC BY-SA 2.0"
+      }
     ]
   },
   {
@@ -110,6 +131,27 @@ window.GAME_LEVELS = [
         ],
         "correct": 0,
         "why": "Es una de las devociones más arraigadas y reconocibles de La Laguna."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CristodeLaLaguna.JPG",
+    "caption": "CristodeLaLaguna",
+    "credit": "Santísimo Cristo de La Laguna — José1989, licencia indicada en Wikimedia Commons",
+    "badgeImage": "insignias/insignia-02.svg",
+    "galleryImages": [
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/CristodeLaLaguna.JPG",
+        "alt": "CristodeLaLaguna.JPG",
+        "credit": "Santísimo Cristo de La Laguna — José1989, licencia indicada en Wikimedia Commons"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_56.jpg",
+        "alt": "Semana Santa La Laguna 56.jpg",
+        "credit": "Paso del Ecce Homo — Koppchen, CC BY 3.0"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_50.jpg",
+        "alt": "Semana Santa La Laguna 50.jpg",
+        "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0"
       }
     ]
   },
@@ -168,6 +210,27 @@ window.GAME_LEVELS = [
         "correct": 0,
         "why": "Las cofradías organizan el culto, la vida corporativa y la participación procesional."
       }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_56.jpg",
+    "caption": "Semana Santa La Laguna 56",
+    "credit": "Paso del Ecce Homo — Koppchen, CC BY 3.0",
+    "badgeImage": "insignias/insignia-03.svg",
+    "galleryImages": [
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_56.jpg",
+        "alt": "Semana Santa La Laguna 56.jpg",
+        "credit": "Paso del Ecce Homo — Koppchen, CC BY 3.0"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_de_La_Laguna%2C_Tenerife.jpg",
+        "alt": "Catedral de La Laguna, Tenerife.jpg",
+        "credit": "Catedral de La Laguna — DailosTamanca, CC BY-SA 2.0"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_73.jpg",
+        "alt": "Semana Santa La Laguna 73.jpg",
+        "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia"
+      }
     ]
   },
   {
@@ -224,6 +287,27 @@ window.GAME_LEVELS = [
         ],
         "correct": 0,
         "why": "La Catedral de La Laguna está dedicada a Nuestra Señora de los Remedios."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_de_La_Laguna%2C_Tenerife.jpg",
+    "caption": "Catedral de La Laguna, Tenerife",
+    "credit": "Catedral de La Laguna — DailosTamanca, CC BY-SA 2.0",
+    "badgeImage": "insignias/insignia-04.svg",
+    "galleryImages": [
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_de_La_Laguna%2C_Tenerife.jpg",
+        "alt": "Catedral de La Laguna, Tenerife.jpg",
+        "credit": "Catedral de La Laguna — DailosTamanca, CC BY-SA 2.0"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_50.jpg",
+        "alt": "Semana Santa La Laguna 50.jpg",
+        "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+        "alt": "SantaCenalalagunatenerife.JPG",
+        "credit": "Paso de la Santa Cena — Wikimedia Commons; comprobar ficha de autor/licencia"
       }
     ]
   },
@@ -282,6 +366,27 @@ window.GAME_LEVELS = [
         "correct": 0,
         "why": "Los horarios e itinerarios pueden variar en cada edición."
       }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_50.jpg",
+    "caption": "Semana Santa La Laguna 50",
+    "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0",
+    "badgeImage": "insignias/insignia-05.svg",
+    "galleryImages": [
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_50.jpg",
+        "alt": "Semana Santa La Laguna 50.jpg",
+        "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_73.jpg",
+        "alt": "Semana Santa La Laguna 73.jpg",
+        "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_76.jpg",
+        "alt": "Semana Santa La Laguna 76.jpg",
+        "credit": "Paso del Viernes Santo — Wikimedia Commons; comprobar ficha de autor/licencia"
+      }
     ]
   },
   {
@@ -338,6 +443,27 @@ window.GAME_LEVELS = [
         ],
         "correct": 0,
         "why": "En un encuentro procesional dos imágenes se reúnen en un lugar señalado."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_73.jpg",
+    "caption": "Semana Santa La Laguna 73",
+    "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia",
+    "badgeImage": "insignias/insignia-06.svg",
+    "galleryImages": [
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_73.jpg",
+        "alt": "Semana Santa La Laguna 73.jpg",
+        "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+        "alt": "SantaCenalalagunatenerife.JPG",
+        "credit": "Paso de la Santa Cena — Wikimedia Commons; comprobar ficha de autor/licencia"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_24.jpg",
+        "alt": "Semana Santa La Laguna 24.jpg",
+        "credit": "Entrada triunfal / Domingo de Ramos — Wikimedia Commons; comprobar ficha de autor/licencia"
       }
     ]
   },
@@ -396,6 +522,27 @@ window.GAME_LEVELS = [
         "correct": 0,
         "why": "Las salidas, horas y recorridos se deben confirmar en el programa actualizado."
       }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+    "caption": "SantaCenalalagunatenerife",
+    "credit": "Paso de la Santa Cena — Wikimedia Commons; comprobar ficha de autor/licencia",
+    "badgeImage": "insignias/insignia-07.svg",
+    "galleryImages": [
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+        "alt": "SantaCenalalagunatenerife.JPG",
+        "credit": "Paso de la Santa Cena — Wikimedia Commons; comprobar ficha de autor/licencia"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_76.jpg",
+        "alt": "Semana Santa La Laguna 76.jpg",
+        "credit": "Paso del Viernes Santo — Wikimedia Commons; comprobar ficha de autor/licencia"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_79.jpg",
+        "alt": "Semana Santa La Laguna 79.jpg",
+        "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia"
+      }
     ]
   },
   {
@@ -452,6 +599,27 @@ window.GAME_LEVELS = [
         ],
         "correct": 0,
         "why": "El Jueves Santo recuerda la Última Cena y da comienzo al Triduo Pascual."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_76.jpg",
+    "caption": "Semana Santa La Laguna 76",
+    "credit": "Paso del Viernes Santo — Wikimedia Commons; comprobar ficha de autor/licencia",
+    "badgeImage": "insignias/insignia-08.svg",
+    "galleryImages": [
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_76.jpg",
+        "alt": "Semana Santa La Laguna 76.jpg",
+        "credit": "Paso del Viernes Santo — Wikimedia Commons; comprobar ficha de autor/licencia"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_24.jpg",
+        "alt": "Semana Santa La Laguna 24.jpg",
+        "credit": "Entrada triunfal / Domingo de Ramos — Wikimedia Commons; comprobar ficha de autor/licencia"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_51.jpg",
+        "alt": "Semana Santa La Laguna 51.jpg",
+        "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0"
       }
     ]
   },
@@ -510,6 +678,27 @@ window.GAME_LEVELS = [
         "correct": 0,
         "why": "La jornada se vive con solemnidad y recogimiento."
       }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_24.jpg",
+    "caption": "Semana Santa La Laguna 24",
+    "credit": "Entrada triunfal / Domingo de Ramos — Wikimedia Commons; comprobar ficha de autor/licencia",
+    "badgeImage": "insignias/insignia-09.svg",
+    "galleryImages": [
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_24.jpg",
+        "alt": "Semana Santa La Laguna 24.jpg",
+        "credit": "Entrada triunfal / Domingo de Ramos — Wikimedia Commons; comprobar ficha de autor/licencia"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_79.jpg",
+        "alt": "Semana Santa La Laguna 79.jpg",
+        "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/CristodeLaLaguna.JPG",
+        "alt": "CristodeLaLaguna.JPG",
+        "credit": "Santísimo Cristo de La Laguna — José1989, licencia indicada en Wikimedia Commons"
+      }
     ]
   },
   {
@@ -566,6 +755,27 @@ window.GAME_LEVELS = [
         ],
         "correct": 0,
         "why": "Los programas oficiales son la referencia para confirmar horarios e itinerarios de cada edición."
+      }
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_79.jpg",
+    "caption": "Semana Santa La Laguna 79",
+    "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia",
+    "badgeImage": "insignias/insignia-10.svg",
+    "galleryImages": [
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_79.jpg",
+        "alt": "Semana Santa La Laguna 79.jpg",
+        "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_51.jpg",
+        "alt": "Semana Santa La Laguna 51.jpg",
+        "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_56.jpg",
+        "alt": "Semana Santa La Laguna 56.jpg",
+        "credit": "Paso del Ecce Homo — Koppchen, CC BY 3.0"
       }
     ]
   }

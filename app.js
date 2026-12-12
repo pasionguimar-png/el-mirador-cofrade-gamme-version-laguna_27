@@ -20,7 +20,8 @@ function renderQuestion(){
   $('feedback').classList.add('hidden');
   $('score').textContent=`ACIERTOS: ${score}`;
   $('photoBox').classList.add('hidden');
-  if(item.image){$('photo').src=item.image;$('photo').alt=item.caption||'Fotografía cofrade';$('credit').textContent=item.credit||'';$('photoBox').classList.remove('hidden');}
+  const levelPhoto = item.image || data.image;
+  if(levelPhoto){$('photo').src=levelPhoto;$('photo').alt=item.caption||data.caption||'Fotografía de la Semana Santa lagunera';$('credit').textContent=item.credit||data.credit||'';$('photoBox').classList.remove('hidden');}
   item.a.forEach((answer,i)=>{
     const b=document.createElement('button');b.className='answer';b.textContent=answer;b.addEventListener('click',()=>choose(i));$('answers').appendChild(b);
   });
@@ -39,11 +40,11 @@ function choose(index){
 function advance(){
   if(question<4){question++;renderQuestion();return;}
   if(level<9){
-    const data=GAME_LEVELS[level];$('medal').textContent=level%2===0?'✝':'MC';
+    const data=GAME_LEVELS[level];$('medal').innerHTML=`<img src="${data.badgeImage}" alt="Insignia ${level+1}" class="badge-art">`;
     $('breakTitle').textContent='¡Reto superado!';
     $('breakText').textContent=`Has completado «${data.title}». Ya tienes una nueva insignia en tu recorrido por la Semana Santa lagunera.`;
     $('awardName').textContent=data.badge;
-    $('gallery').innerHTML='<div class="gallery-note">✦ &nbsp; EDICIÓN LAGUNERA &nbsp; ✦</div>';
+    $('gallery').innerHTML=(data.galleryImages||[]).map(p=>`<figure class="gallery-item"><img src="${p.src}" alt="${p.alt}" loading="lazy"><figcaption>${p.credit}</figcaption></figure>`).join('');
     show('break');
   } else {
     $('finalText').textContent=`Has completado los diez retos y conseguido todas las insignias. Resultado: ${score} aciertos de ${total} preguntas.`;

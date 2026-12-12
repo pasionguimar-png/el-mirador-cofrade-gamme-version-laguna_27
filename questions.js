@@ -1,622 +1,652 @@
-window.COFRADE_LEVELS = [
+window.PREGUNTAS = [
   {
-    "id": 1,
-    "title": "Primeros pasos cofrades",
-    "description": "Conceptos básicos de la Semana Santa",
-    "questions": [
-      {
-        "category": "Nivel 1 · Primeros pasos cofrades",
-        "question": "¿Qué recuerda principalmente la Semana Santa cristiana?",
-        "answers": [
-          "Tradiciones agrícolas",
-          "La pasión, muerte y resurrección de Jesús",
-          "La llegada del verano"
-        ],
-        "correct": 1,
-        "explanation": "La Semana Santa conmemora los acontecimientos centrales de la pasión, muerte y resurrección de Jesús."
-      },
-      {
-        "category": "Nivel 1 · Primeros pasos cofrades",
-        "question": "¿Cómo se llama el periodo de preparación de cuarenta días antes de la Semana Santa?",
-        "answers": [
-          "Adviento",
-          "Cuaresma",
-          "Pentecostés"
-        ],
-        "correct": 1,
-        "explanation": "La Cuaresma es el tiempo de preparación que precede a la Semana Santa."
-      },
-      {
-        "category": "Nivel 1 · Primeros pasos cofrades",
-        "question": "¿Qué día comienza la Semana Santa?",
-        "answers": [
-          "Domingo de Ramos",
-          "Jueves Santo",
-          "Viernes Santo"
-        ],
-        "correct": 0,
-        "explanation": "La Semana Santa comienza con el Domingo de Ramos."
-      },
-      {
-        "category": "Nivel 1 · Primeros pasos cofrades",
-        "question": "¿Qué se conmemora el Domingo de Ramos?",
-        "answers": [
-          "La entrada de Jesús en Jerusalén",
-          "La Última Cena",
-          "La Resurrección"
-        ],
-        "correct": 0,
-        "explanation": "El Domingo de Ramos recuerda la entrada de Jesús en Jerusalén."
-      },
-      {
-        "category": "Nivel 1 · Primeros pasos cofrades",
-        "question": "¿Cómo se llama el conjunto de actos y procesiones de una hermandad?",
-        "answers": [
-          "Estación meteorológica",
-          "Estación de penitencia",
-          "Cabildo insular"
-        ],
-        "correct": 1,
-        "explanation": "La estación de penitencia es el recorrido procesional de una cofradía."
-      }
-    ]
+    "level": 1,
+    "question": "¿En qué año se creó la Junta de Hermandades y Cofradías de San Cristóbal de La Laguna?",
+    "options": [
+      "1927",
+      "1933",
+      "1949",
+      "1953"
+    ],
+    "answer": 3,
+    "explanation": "La Junta de Hermandades y Cofradías lagunera se creó en 1953.",
+    "source": "https://www.lalaguna.es/CDN/files/ayuntamiento/.galleries/DOCUMENTOS-Organos-de-Gobierno/DOCUMENTOS-Plenos-municipales/2022/PDF/5-PL-2022-04-21-ORDINARIO-ACTA-TRANSPARENCIA.pdf"
   },
   {
-    "id": 2,
-    "title": "La Laguna y sus templos",
-    "description": "Patrimonio religioso de la ciudad",
-    "questions": [
-      {
-        "category": "Nivel 2 · La Laguna y sus templos",
-        "question": "¿En qué isla canaria se encuentra San Cristóbal de La Laguna?",
-        "answers": [
-          "Gran Canaria",
-          "Tenerife",
-          "La Palma"
-        ],
-        "correct": 1,
-        "explanation": "San Cristóbal de La Laguna está en la isla de Tenerife."
-      },
-      {
-        "category": "Nivel 2 · La Laguna y sus templos",
-        "question": "¿Qué reconocimiento internacional tiene el casco histórico de La Laguna?",
-        "answers": [
-          "Patrimonio Mundial de la UNESCO",
-          "Reserva de la Biosfera completa",
-          "Patrimonio submarino"
-        ],
-        "correct": 0,
-        "explanation": "El casco histórico de La Laguna fue inscrito en la Lista del Patrimonio Mundial de la UNESCO."
-      },
-      {
-        "category": "Nivel 2 · La Laguna y sus templos",
-        "question": "¿Qué edificio religioso es la catedral de la ciudad?",
-        "answers": [
-          "Catedral de San Cristóbal de La Laguna",
-          "Basílica de Candelaria",
-          "Iglesia de la Concepción de Santa Cruz"
-        ],
-        "correct": 0,
-        "explanation": "La Catedral de San Cristóbal de La Laguna es la sede catedralicia de la diócesis."
-      },
-      {
-        "category": "Nivel 2 · La Laguna y sus templos",
-        "question": "¿Qué templo lagunero es conocido como la Iglesia de la Concepción?",
-        "answers": [
-          "Parroquia de Nuestra Señora de la Concepción",
-          "Santuario del Cristo de Tacoronte",
-          "Basílica de San Juan"
-        ],
-        "correct": 0,
-        "explanation": "La Iglesia de Nuestra Señora de la Concepción es uno de los templos históricos de La Laguna."
-      },
-      {
-        "category": "Nivel 2 · La Laguna y sus templos",
-        "question": "¿Qué elemento suele ayudar a identificar un templo histórico?",
-        "answers": [
-          "Su campanario y arquitectura",
-          "Su código postal únicamente",
-          "El color de los coches cercanos"
-        ],
-        "correct": 0,
-        "explanation": "La arquitectura, las torres y los elementos artísticos ayudan a reconocer los templos."
-      }
-    ]
+    "level": 1,
+    "question": "¿En qué año se celebró el primer Pregón de la Semana Santa lagunera?",
+    "options": [
+      "1927",
+      "1933",
+      "1949",
+      "1953"
+    ],
+    "answer": 2,
+    "explanation": "El primer Pregón de la Semana Santa de La Laguna tuvo lugar en 1949.",
+    "source": "https://www.lalaguna.es/CDN/files/ayuntamiento/.galleries/DOCUMENTOS-Organos-de-Gobierno/DOCUMENTOS-Plenos-municipales/2022/PDF/5-PL-2022-04-21-ORDINARIO-ACTA-TRANSPARENCIA.pdf"
   },
   {
-    "id": 3,
-    "title": "Símbolos y tradiciones",
-    "description": "Vocabulario cofrade",
-    "questions": [
-      {
-        "category": "Nivel 3 · Símbolos y tradiciones",
-        "question": "¿Cómo se llama la imagen que representa a Jesús o a María en una procesión?",
-        "answers": [
-          "Paso o imagen procesional",
-          "Trono deportivo",
-          "Estandarte civil"
-        ],
-        "correct": 0,
-        "explanation": "Las imágenes procesionales forman parte central de los pasos de Semana Santa."
-      },
-      {
-        "category": "Nivel 3 · Símbolos y tradiciones",
-        "question": "¿Qué es un palio en una procesión?",
-        "answers": [
-          "Un tipo de incienso",
-          "Dosel sostenido por varales sobre una imagen mariana",
-          "Una campana del templo"
-        ],
-        "correct": 1,
-        "explanation": "El palio es un dosel que cubre algunas imágenes de la Virgen."
-      },
-      {
-        "category": "Nivel 3 · Símbolos y tradiciones",
-        "question": "¿Qué suele indicar el estandarte de una cofradía?",
-        "answers": [
-          "Su identidad y advocación",
-          "El recorrido del tranvía",
-          "La hora del amanecer"
-        ],
-        "correct": 0,
-        "explanation": "Los estandartes identifican a la hermandad o cofradía."
-      },
-      {
-        "category": "Nivel 3 · Símbolos y tradiciones",
-        "question": "¿Qué es una advocación mariana?",
-        "answers": [
-          "Un título o forma de veneración de la Virgen María",
-          "Una técnica de restauración",
-          "Un instrumento musical"
-        ],
-        "correct": 0,
-        "explanation": "Las advocaciones identifican distintas formas de veneración a María."
-      },
-      {
-        "category": "Nivel 3 · Símbolos y tradiciones",
-        "question": "¿Qué función tiene el incienso en muchas celebraciones?",
-        "answers": [
-          "Acompañar la liturgia con su aroma",
-          "Iluminar las calles",
-          "Marcar el ritmo de los pasos"
-        ],
-        "correct": 0,
-        "explanation": "El incienso se utiliza en diversas celebraciones litúrgicas como signo ritual."
-      }
-    ]
+    "level": 1,
+    "question": "¿Qué ciudad histórica acoge estas procesiones?",
+    "options": [
+      "La Orotava",
+      "San Cristóbal de La Laguna",
+      "Garachico",
+      "Santa Cruz de La Palma"
+    ],
+    "answer": 1,
+    "explanation": "El juego se centra en San Cristóbal de La Laguna, Ciudad Patrimonio Mundial.",
+    "source": "https://lalaguna.es/actualidad/noticias/La-Junta-de-Hermandades-y-Cofradias-alma-de-la-Semana-Santa-lagunera-distinguida-con-el-premio-Tenerife-Nordeste-2025.pdf"
   },
   {
-    "id": 4,
-    "title": "Días de la Semana Santa",
-    "description": "Del Domingo de Ramos al Domingo de Pascua",
-    "questions": [
-      {
-        "category": "Nivel 4 · Días de la Semana Santa",
-        "question": "¿Qué se recuerda el Jueves Santo?",
-        "answers": [
-          "La Última Cena",
-          "La entrada en Jerusalén",
-          "La llegada de los Reyes Magos"
-        ],
-        "correct": 0,
-        "explanation": "El Jueves Santo recuerda la Última Cena."
-      },
-      {
-        "category": "Nivel 4 · Días de la Semana Santa",
-        "question": "¿Qué se conmemora el Viernes Santo?",
-        "answers": [
-          "La Resurrección",
-          "La pasión y muerte de Jesús",
-          "La Ascensión"
-        ],
-        "correct": 1,
-        "explanation": "El Viernes Santo está dedicado a la pasión y muerte de Jesús."
-      },
-      {
-        "category": "Nivel 4 · Días de la Semana Santa",
-        "question": "¿Qué celebra el Domingo de Resurrección?",
-        "answers": [
-          "La Resurrección de Jesús",
-          "La presentación en el templo",
-          "El bautismo de Jesús"
-        ],
-        "correct": 0,
-        "explanation": "El Domingo de Resurrección celebra la resurrección de Jesús."
-      },
-      {
-        "category": "Nivel 4 · Días de la Semana Santa",
-        "question": "¿Cómo se conoce también al Domingo de Resurrección?",
-        "answers": [
-          "Domingo de Pascua",
-          "Domingo de Adviento",
-          "Domingo de Ceniza"
-        ],
-        "correct": 0,
-        "explanation": "Domingo de Pascua es otro nombre habitual para el Domingo de Resurrección."
-      },
-      {
-        "category": "Nivel 4 · Días de la Semana Santa",
-        "question": "¿Qué día precede al Domingo de Ramos?",
-        "answers": [
-          "Sábado anterior",
-          "Miércoles de Ceniza",
-          "Jueves Santo"
-        ],
-        "correct": 0,
-        "explanation": "El Domingo de Ramos llega después del sábado que lo precede."
-      }
-    ]
+    "level": 1,
+    "question": "¿Qué entidades cuidan y acompañan buena parte de los pasos laguneros?",
+    "options": [
+      "Clubes deportivos",
+      "Hermandades y cofradías",
+      "Asociaciones vecinales únicamente",
+      "Museos estatales"
+    ],
+    "answer": 1,
+    "explanation": "Las hermandades y cofradías desempeñan un papel esencial en el cuidado y conservación de la imaginería.",
+    "source": "https://www.lalaguna.es/CDN/files/ayuntamiento/.galleries/DOCUMENTOS-Organos-de-Gobierno/DOCUMENTOS-Plenos-municipales/2022/PDF/5-PL-2022-04-21-ORDINARIO-ACTA-TRANSPARENCIA.pdf"
   },
   {
-    "id": 5,
-    "title": "Hermandades y cofradías",
-    "description": "Organización y vida cofrade",
-    "questions": [
-      {
-        "category": "Nivel 5 · Hermandades y cofradías",
-        "question": "¿Qué es una hermandad o cofradía?",
-        "answers": [
-          "Una asociación de fieles con fines religiosos y culturales",
-          "Un equipo de atletismo",
-          "Una oficina municipal"
-        ],
-        "correct": 0,
-        "explanation": "Las hermandades y cofradías son asociaciones vinculadas a la vida religiosa y devocional."
-      },
-      {
-        "category": "Nivel 5 · Hermandades y cofradías",
-        "question": "¿Quién suele dirigir una hermandad?",
-        "answers": [
-          "Un órgano de gobierno elegido según sus estatutos",
-          "El director del colegio",
-          "El conductor del tranvía"
-        ],
-        "correct": 0,
-        "explanation": "La organización concreta depende de los estatutos de cada hermandad."
-      },
-      {
-        "category": "Nivel 5 · Hermandades y cofradías",
-        "question": "¿Qué es un hermano o hermana de una cofradía?",
-        "answers": [
-          "Una persona que pertenece a ella",
-          "Un visitante ocasional necesariamente",
-          "Un músico contratado siempre"
-        ],
-        "correct": 0,
-        "explanation": "Los miembros forman parte de la vida y actividades de la hermandad."
-      },
-      {
-        "category": "Nivel 5 · Hermandades y cofradías",
-        "question": "¿Qué es una procesión?",
-        "answers": [
-          "Un recorrido religioso organizado",
-          "Una exposición de coches",
-          "Un desfile deportivo"
-        ],
-        "correct": 0,
-        "explanation": "Una procesión es un acto público de carácter religioso."
-      },
-      {
-        "category": "Nivel 5 · Hermandades y cofradías",
-        "question": "¿Por qué es importante respetar las procesiones?",
-        "answers": [
-          "Porque son actos religiosos y patrimonio cultural de la comunidad",
-          "Porque no se puede caminar por la ciudad nunca",
-          "Porque son competiciones"
-        ],
-        "correct": 0,
-        "explanation": "El respeto permite que participantes y público vivan el acto adecuadamente."
-      }
-    ]
+    "level": 1,
+    "question": "¿En qué año se creó la Procesión Magna de La Laguna?",
+    "options": [
+      "1898",
+      "1927",
+      "1949",
+      "1966"
+    ],
+    "answer": 1,
+    "explanation": "La Procesión Magna se creó en 1927, según la documentación histórica municipal.",
+    "source": "https://www.lalaguna.es/CDN/files/ayuntamiento/.galleries/DOCUMENTOS-Organos-de-Gobierno/DOCUMENTOS-Plenos-municipales/2022/PDF/5-PL-2022-04-21-ORDINARIO-ACTA-TRANSPARENCIA.pdf"
   },
   {
-    "id": 6,
-    "title": "Arte e imaginería",
-    "description": "Escultura, pintura y conservación",
-    "questions": [
-      {
-        "category": "Nivel 6 · Arte e imaginería",
-        "question": "¿Qué estudia la imaginería religiosa?",
-        "answers": [
-          "La creación de imágenes de temática religiosa",
-          "La fabricación de instrumentos de viento",
-          "La cartografía"
-        ],
-        "correct": 0,
-        "explanation": "La imaginería es el arte de realizar imágenes, especialmente de carácter religioso."
-      },
-      {
-        "category": "Nivel 6 · Arte e imaginería",
-        "question": "¿Qué material se ha utilizado tradicionalmente en muchas esculturas religiosas?",
-        "answers": [
-          "Madera policromada",
-          "Cartón de embalaje exclusivamente",
-          "Acero inoxidable siempre"
-        ],
-        "correct": 0,
-        "explanation": "La madera policromada es frecuente en la escultura religiosa histórica."
-      },
-      {
-        "category": "Nivel 6 · Arte e imaginería",
-        "question": "¿Qué significa policromía?",
-        "answers": [
-          "Aplicación de varios colores",
-          "Tallado de piedra sin color",
-          "Uso de una sola pieza de metal"
-        ],
-        "correct": 0,
-        "explanation": "La policromía consiste en aplicar color a una superficie."
-      },
-      {
-        "category": "Nivel 6 · Arte e imaginería",
-        "question": "¿Quién se encarga profesionalmente de conservar y restaurar obras de arte?",
-        "answers": [
-          "Un conservador-restaurador",
-          "Un árbitro",
-          "Un meteorólogo"
-        ],
-        "correct": 0,
-        "explanation": "La conservación y restauración requiere conocimientos técnicos especializados."
-      },
-      {
-        "category": "Nivel 6 · Arte e imaginería",
-        "question": "¿Por qué no se deben tocar las imágenes antiguas?",
-        "answers": [
-          "Para evitar daños en materiales y superficies delicadas",
-          "Porque cambian de color al instante",
-          "Porque pesan demasiado"
-        ],
-        "correct": 0,
-        "explanation": "El contacto puede deteriorar materiales, policromías y acabados."
-      }
-    ]
+    "level": 2,
+    "question": "¿Desde qué lugar parte el traslado de madrugada del Cristo de La Laguna hacia la Catedral?",
+    "options": [
+      "Parroquia de la Concepción",
+      "Santuario del Cristo",
+      "Iglesia de Santo Domingo",
+      "Monasterio de Santa Catalina"
+    ],
+    "answer": 1,
+    "explanation": "El Jueves Santo de madrugada se traslada al Cristo desde su Santuario hasta la Catedral.",
+    "source": "https://lalaguna.es/CDN/files/servicios/servicios-sociales/.galleries/DOCUMENTOS-Discapacidad/historia-y-fiestas2.pdf"
   },
   {
-    "id": 7,
-    "title": "La Laguna cofrade",
-    "description": "Conocer y valorar la tradición local",
-    "questions": [
-      {
-        "category": "Nivel 7 · La Laguna cofrade",
-        "question": "¿Qué entidad agrupa a hermandades y cofradías de La Laguna?",
-        "answers": [
-          "Junta de Hermandades y Cofradías de La Laguna",
-          "Federación de deportes acuáticos",
-          "Cabildo de otra isla"
-        ],
-        "correct": 0,
-        "explanation": "La Junta de Hermandades y Cofradías es una referencia organizativa de la Semana Santa lagunera."
-      },
-      {
-        "category": "Nivel 7 · La Laguna cofrade",
-        "question": "¿En qué municipio se desarrolla la Semana Santa lagunera?",
-        "answers": [
-          "San Cristóbal de La Laguna",
-          "Adeje",
-          "Arona"
-        ],
-        "correct": 0,
-        "explanation": "La Semana Santa lagunera tiene como escenario principal el municipio de San Cristóbal de La Laguna."
-      },
-      {
-        "category": "Nivel 7 · La Laguna cofrade",
-        "question": "¿Qué espacio urbano destaca por su relación con los templos históricos?",
-        "answers": [
-          "El casco histórico",
-          "Una zona industrial portuaria",
-          "Un parque temático"
-        ],
-        "correct": 0,
-        "explanation": "El casco histórico concentra numerosos edificios patrimoniales y religiosos."
-      },
-      {
-        "category": "Nivel 7 · La Laguna cofrade",
-        "question": "¿Qué fuente es adecuada para confirmar horarios y recorridos procesionales actuales?",
-        "answers": [
-          "La información oficial de las hermandades y del Ayuntamiento",
-          "Un comentario anónimo antiguo",
-          "Un horario de otro municipio"
-        ],
-        "correct": 0,
-        "explanation": "Los horarios y recorridos pueden cambiar; conviene consultar fuentes oficiales actualizadas."
-      },
-      {
-        "category": "Nivel 7 · La Laguna cofrade",
-        "question": "¿Qué actitud ayuda a cuidar el patrimonio cofrade?",
-        "answers": [
-          "Respetar las imágenes, templos y normas de visita",
-          "Subirse a los pasos para hacer fotos",
-          "Tocar las piezas expuestas"
-        ],
-        "correct": 0,
-        "explanation": "El respeto y el cuidado contribuyen a conservar el patrimonio."
-      }
-    ]
+    "level": 2,
+    "question": "¿A qué templo se dirige el Cristo de La Laguna en ese traslado de madrugada?",
+    "options": [
+      "Catedral",
+      "Iglesia de San Benito",
+      "Parroquia de San Juan",
+      "Iglesia de La Candelaria"
+    ],
+    "answer": 0,
+    "explanation": "El recorrido tradicional de madrugada enlaza el Santuario del Cristo con la Catedral.",
+    "source": "https://lalaguna.es/CDN/files/servicios/servicios-sociales/.galleries/DOCUMENTOS-Discapacidad/historia-y-fiestas2.pdf"
   },
   {
-    "id": 8,
-    "title": "Música y cortejos",
-    "description": "Sonidos y elementos de la procesión",
-    "questions": [
-      {
-        "category": "Nivel 8 · Música y cortejos",
-        "question": "¿Qué instrumento es habitual en bandas que acompañan procesiones?",
-        "answers": [
-          "Corneta",
-          "Piano de cola",
-          "Arpa eléctrica"
-        ],
-        "correct": 0,
-        "explanation": "Las cornetas y tambores son habituales en algunas formaciones procesionales."
-      },
-      {
-        "category": "Nivel 8 · Música y cortejos",
-        "question": "¿Qué marca normalmente el ritmo de una marcha procesional?",
-        "answers": [
-          "La música de la banda",
-          "El tráfico",
-          "Las campanas de un reloj digital"
-        ],
-        "correct": 0,
-        "explanation": "Las marchas procesionales acompañan y marcan el ambiente del cortejo."
-      },
-      {
-        "category": "Nivel 8 · Música y cortejos",
-        "question": "¿Qué es un cirial?",
-        "answers": [
-          "Un soporte alto para una vela",
-          "Un tipo de tambor",
-          "Un estandarte bordado"
-        ],
-        "correct": 0,
-        "explanation": "Los ciriales son grandes candeleros que se llevan en determinadas ceremonias."
-      },
-      {
-        "category": "Nivel 8 · Música y cortejos",
-        "question": "¿Qué es un incensario?",
-        "answers": [
-          "Un recipiente para quemar incienso",
-          "Una caja para guardar partituras",
-          "Un instrumento de cuerda"
-        ],
-        "correct": 0,
-        "explanation": "El incensario es el recipiente donde se quema el incienso."
-      },
-      {
-        "category": "Nivel 8 · Música y cortejos",
-        "question": "¿Qué función tiene el silencio del público durante ciertos momentos?",
-        "answers": [
-          "Facilitar el recogimiento y el respeto",
-          "Acelerar la procesión",
-          "Sustituir a la banda"
-        ],
-        "correct": 0,
-        "explanation": "El silencio puede formar parte del carácter solemne de algunos momentos."
-      }
-    ]
+    "level": 2,
+    "question": "¿Qué canto tradicional acompaña ese traslado según la información turística municipal?",
+    "options": [
+      "Isa",
+      "Malagueñas",
+      "Folías de salón",
+      "Tajaraste"
+    ],
+    "answer": 1,
+    "explanation": "La información municipal menciona el canto de las malagueñas durante el traslado.",
+    "source": "https://lalaguna.es/CDN/files/servicios/servicios-sociales/.galleries/DOCUMENTOS-Discapacidad/historia-y-fiestas2.pdf"
   },
   {
-    "id": 9,
-    "title": "Semana Santa para todos",
-    "description": "Participación, respeto y cultura",
-    "questions": [
-      {
-        "category": "Nivel 9 · Semana Santa para todos",
-        "question": "¿Cómo debe comportarse el público durante una procesión?",
-        "answers": [
-          "Con respeto y sin obstaculizar el cortejo",
-          "Cruzando continuamente delante de los pasos",
-          "Gritando para llamar la atención"
-        ],
-        "correct": 0,
-        "explanation": "El respeto y dejar libre el recorrido ayuda a participantes y espectadores."
-      },
-      {
-        "category": "Nivel 9 · Semana Santa para todos",
-        "question": "¿Qué conviene hacer antes de fotografiar dentro de un templo?",
-        "answers": [
-          "Comprobar las normas del lugar",
-          "Usar siempre flash",
-          "Mover los objetos para mejorar la foto"
-        ],
-        "correct": 0,
-        "explanation": "Cada templo puede tener normas específicas sobre fotografía."
-      },
-      {
-        "category": "Nivel 9 · Semana Santa para todos",
-        "question": "¿Qué aporta la Semana Santa a la cultura local?",
-        "answers": [
-          "Tradición, arte, música, historia y participación comunitaria",
-          "Solo actividad comercial",
-          "Únicamente competiciones deportivas"
-        ],
-        "correct": 0,
-        "explanation": "La Semana Santa reúne expresiones religiosas, artísticas y culturales."
-      },
-      {
-        "category": "Nivel 9 · Semana Santa para todos",
-        "question": "¿Por qué es importante verificar los datos históricos?",
-        "answers": [
-          "Para difundir información rigurosa y evitar errores",
-          "Para que las preguntas sean más difíciles sin motivo",
-          "Porque todas las fuentes dicen lo mismo"
-        ],
-        "correct": 0,
-        "explanation": "La consulta de fuentes fiables ayuda a comunicar la historia con rigor."
-      },
-      {
-        "category": "Nivel 9 · Semana Santa para todos",
-        "question": "¿Qué hacer si no conoces el significado de una tradición?",
-        "answers": [
-          "Preguntar a fuentes oficiales o personas conocedoras",
-          "Inventar una explicación",
-          "Difundir el primer rumor"
-        ],
-        "correct": 0,
-        "explanation": "Consultar fuentes fiables es la mejor manera de aprender."
-      }
-    ]
+    "level": 2,
+    "question": "¿Qué día se celebra tradicionalmente el traslado de madrugada del Cristo de La Laguna?",
+    "options": [
+      "Domingo de Ramos",
+      "Lunes Santo",
+      "Jueves Santo",
+      "Sábado Santo"
+    ],
+    "answer": 2,
+    "explanation": "La guía municipal sitúa el traslado en la madrugada del Jueves Santo.",
+    "source": "https://lalaguna.es/CDN/files/servicios/servicios-sociales/.galleries/DOCUMENTOS-Discapacidad/historia-y-fiestas2.pdf"
   },
   {
-    "id": 10,
-    "title": "Gran maestría cofrade",
-    "description": "Repaso final",
-    "questions": [
-      {
-        "category": "Nivel 10 · Gran maestría cofrade",
-        "question": "¿Qué significa que La Laguna sea Patrimonio Mundial?",
-        "answers": [
-          "Que su valor cultural universal ha sido reconocido por la UNESCO",
-          "Que todos sus edificios son nuevos",
-          "Que no puede recibir visitantes"
-        ],
-        "correct": 0,
-        "explanation": "La UNESCO reconoce el valor universal excepcional del conjunto histórico."
-      },
-      {
-        "category": "Nivel 10 · Gran maestría cofrade",
-        "question": "¿Qué relación existe entre una advocación y una imagen?",
-        "answers": [
-          "La advocación identifica el título devocional bajo el que se representa",
-          "Son siempre dos materiales de escultura",
-          "No tienen relación"
-        ],
-        "correct": 0,
-        "explanation": "La advocación da nombre o título a la representación religiosa."
-      },
-      {
-        "category": "Nivel 10 · Gran maestría cofrade",
-        "question": "¿Qué debe hacerse si una fuente ofrece un recorrido procesional de otro año?",
-        "answers": [
-          "Comprobar el programa oficial del año actual",
-          "Darlo por válido automáticamente",
-          "Cambiar la fecha sin consultar"
-        ],
-        "correct": 0,
-        "explanation": "Los recorridos y horarios pueden variar de un año a otro."
-      },
-      {
-        "category": "Nivel 10 · Gran maestría cofrade",
-        "question": "¿Qué combina el patrimonio cofrade?",
-        "answers": [
-          "Fe, historia, arte, música y tradición",
-          "Solo arquitectura moderna",
-          "Solo gastronomía"
-        ],
-        "correct": 0,
-        "explanation": "El patrimonio cofrade reúne distintas dimensiones culturales y religiosas."
-      },
-      {
-        "category": "Nivel 10 · Gran maestría cofrade",
-        "question": "¿Cuál es la mejor manera de disfrutar de la Semana Santa de La Laguna?",
-        "answers": [
-          "Con curiosidad, respeto y atención a la información oficial",
-          "Interrumpiendo los actos",
-          "Ignorando las indicaciones"
-        ],
-        "correct": 0,
-        "explanation": "La participación respetuosa permite valorar mejor la tradición."
-      }
-    ]
+    "level": 2,
+    "question": "¿Qué gran templo recibe al Cristo durante ese traslado?",
+    "options": [
+      "Catedral de La Laguna",
+      "Basílica de Candelaria",
+      "Iglesia de San Marcos",
+      "Parroquia de La Cuesta"
+    ],
+    "answer": 0,
+    "explanation": "El destino indicado es la Catedral de San Cristóbal de La Laguna.",
+    "source": "https://lalaguna.es/CDN/files/servicios/servicios-sociales/.galleries/DOCUMENTOS-Discapacidad/historia-y-fiestas2.pdf"
+  },
+  {
+    "level": 3,
+    "question": "¿En qué año fue tallado el Santísimo Cristo del Amor Misericordioso?",
+    "options": [
+      "1756",
+      "1828",
+      "1863",
+      "1960"
+    ],
+    "answer": 1,
+    "explanation": "El Ayuntamiento indica que Fernando Estévez talló el Cristo en 1828 para presidir las Salas Capitulares.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 3,
+    "question": "¿Quién realizó el Santísimo Cristo del Amor Misericordioso?",
+    "options": [
+      "José Luján Pérez",
+      "Fernando Estévez",
+      "Ezequiel de León",
+      "Gabriel de Astorga"
+    ],
+    "answer": 1,
+    "explanation": "La imagen del Cristo del Amor Misericordioso es obra del escultor orotavense Fernando Estévez.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 3,
+    "question": "¿En qué parroquia sale el Cristo del Amor Misericordioso el Lunes Santo, según el programa municipal de 2023?",
+    "options": [
+      "Catedral",
+      "Concepción",
+      "Santo Domingo",
+      "San Juan Bautista"
+    ],
+    "answer": 0,
+    "explanation": "El programa de 2023 sitúa su salida procesional en la Santa Iglesia Catedral.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 3,
+    "question": "¿Qué personaje aparece arrodillado a los pies del Cristo del Amor Misericordioso?",
+    "options": [
+      "Santa María Magdalena",
+      "San Pedro",
+      "San Juan Evangelista",
+      "Santa Marta"
+    ],
+    "answer": 0,
+    "explanation": "El paso incluye una imagen de María Magdalena arrodillada a los pies del Cristo.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 3,
+    "question": "¿Qué año se fecha aproximadamente la Magdalena del paso del Amor Misericordioso?",
+    "options": [
+      "c. 1600",
+      "c. 1700",
+      "c. 1809",
+      "c. 1960"
+    ],
+    "answer": 2,
+    "explanation": "El texto municipal fecha la imagen de la Magdalena alrededor de 1809.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 4,
+    "question": "¿Quién es el autor de Nuestra Señora de los Dolores, conocida como «La Predilecta»?",
+    "options": [
+      "Fernando Estévez",
+      "José Luján Pérez",
+      "Ezequiel de León",
+      "Agostino Storace"
+    ],
+    "answer": 1,
+    "explanation": "El Ayuntamiento identifica a La Predilecta como obra del escultor barroco José Luján Pérez.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Martes-Santo/"
+  },
+  {
+    "level": 4,
+    "question": "¿En qué templo sale La Predilecta el Martes Santo según el programa municipal de 2023?",
+    "options": [
+      "Parroquia Matriz de Nuestra Señora de la Concepción",
+      "Santuario del Cristo",
+      "Catedral",
+      "Santo Domingo"
+    ],
+    "answer": 0,
+    "explanation": "La procesión del Martes Santo descrita en el programa parte de la Parroquia Matriz de la Concepción.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Martes-Santo/"
+  },
+  {
+    "level": 4,
+    "question": "¿Quién realizó Nuestra Señora de las Angustias, fechada hacia 1863?",
+    "options": [
+      "Gabriel de Astorga",
+      "José Luján Pérez",
+      "Fernando Estévez",
+      "Ruy Díaz de Argumedo"
+    ],
+    "answer": 0,
+    "explanation": "La imagen de Nuestra Señora de las Angustias se atribuye a Gabriel de Astorga y se fecha hacia 1863.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Martes-Santo/"
+  },
+  {
+    "level": 4,
+    "question": "¿En qué ciudad fue ejecutada Nuestra Señora de las Angustias?",
+    "options": [
+      "La Laguna",
+      "Sevilla",
+      "Génova",
+      "Barcelona"
+    ],
+    "answer": 1,
+    "explanation": "El programa municipal señala que Gabriel de Astorga la realizó en Sevilla hacia 1863.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Martes-Santo/"
+  },
+  {
+    "level": 4,
+    "question": "¿Qué rasgo singular destaca el texto municipal de Nuestra Señora de las Angustias?",
+    "options": [
+      "Es la única Dolorosa de estilo romántico de la ciudad",
+      "Es una imagen flamenca del siglo XVI",
+      "Fue tallada en mármol",
+      "Procesiona únicamente en Navidad"
+    ],
+    "answer": 0,
+    "explanation": "El programa la describe como la única Dolorosa de estilo romántico de la ciudad.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Martes-Santo/"
+  },
+  {
+    "level": 5,
+    "question": "¿Desde qué monasterio sale La Oración en el Huerto el Lunes Santo según el programa de 2023?",
+    "options": [
+      "Santa Catalina de Siena",
+      "San Juan Bautista, conocido como las claras",
+      "Santo Domingo",
+      "Santa Clara de Asís"
+    ],
+    "answer": 1,
+    "explanation": "El programa municipal sitúa la salida en el Monasterio de San Juan Bautista, popularmente llamado de las claras.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 5,
+    "question": "¿Cuántas figuras componen el conjunto de La Oración en el Huerto?",
+    "options": [
+      "Dos",
+      "Tres",
+      "Cinco",
+      "Siete"
+    ],
+    "answer": 2,
+    "explanation": "El conjunto está formado por Jesús, el Ángel y los tres apóstoles dormidos: cinco imágenes.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 5,
+    "question": "¿Quién realizó la imagen de Jesús en La Oración en el Huerto?",
+    "options": [
+      "José Miguel Luján Pérez",
+      "Ezequiel de León",
+      "Fernando Estévez",
+      "Agostino Storace"
+    ],
+    "answer": 0,
+    "explanation": "La imagen de Jesús es obra de José Miguel Luján Pérez.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 5,
+    "question": "¿Quién realizó la imagen del Ángel del conjunto?",
+    "options": [
+      "Gabriel de Astorga",
+      "Ezequiel de León",
+      "José Luján Pérez",
+      "Ruy Díaz de Argumedo"
+    ],
+    "answer": 1,
+    "explanation": "El Ángel es obra de Ezequiel de León y está fechada en abril de 1960.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 5,
+    "question": "¿En qué año se estrenaron las imágenes genovesas de los tres apóstoles dormidos?",
+    "options": [
+      "1668",
+      "1728",
+      "1768",
+      "1868"
+    ],
+    "answer": 2,
+    "explanation": "San Juan, San Pedro y Santiago fueron adquiridos en Génova y estrenados en la Semana Santa de 1768.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 6,
+    "question": "¿Qué dos figuras forman el paso de Las Lágrimas de San Pedro?",
+    "options": [
+      "Jesús preso y San Pedro",
+      "Jesús y María Magdalena",
+      "Cristo y el Ángel",
+      "San Juan y Santiago"
+    ],
+    "answer": 0,
+    "explanation": "El conjunto muestra a Jesús preso y a San Pedro arrodillado a sus pies.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Martes-Santo/"
+  },
+  {
+    "level": 6,
+    "question": "¿Quién realizó las dos imágenes de Las Lágrimas de San Pedro?",
+    "options": [
+      "José Luján Pérez",
+      "Fernando Estévez",
+      "Ezequiel de León",
+      "Gabriel de Astorga"
+    ],
+    "answer": 1,
+    "explanation": "Ambas tallas son obra de Fernando Estévez.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Martes-Santo/"
+  },
+  {
+    "level": 6,
+    "question": "¿Cómo se conoce popularmente a Jesús preso en ese paso?",
+    "options": [
+      "El Señor de los grillos o grilletes",
+      "El Señor de la caña",
+      "El Señor de la columna",
+      "El Señor de la noche"
+    ],
+    "answer": 0,
+    "explanation": "El texto municipal recoge los nombres populares de Señor de los grillos o de los grilletes.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Martes-Santo/"
+  },
+  {
+    "level": 6,
+    "question": "¿En qué día procesionan Las Lágrimas de San Pedro y La Predilecta según el programa de 2023?",
+    "options": [
+      "Lunes Santo",
+      "Martes Santo",
+      "Miércoles Santo",
+      "Viernes Santo"
+    ],
+    "answer": 1,
+    "explanation": "El programa municipal de 2023 las incluye en la tarde del Martes Santo.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Martes-Santo/"
+  },
+  {
+    "level": 6,
+    "question": "¿Desde qué parroquia parte esa procesión del Martes Santo?",
+    "options": [
+      "Parroquia Matriz de Nuestra Señora de la Concepción",
+      "Parroquia de San Juan Bautista",
+      "Catedral",
+      "Parroquia de La Candelaria"
+    ],
+    "answer": 0,
+    "explanation": "El recorrido descrito sale de la Parroquia Matriz de Nuestra Señora de la Concepción.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Martes-Santo/"
+  },
+  {
+    "level": 7,
+    "question": "¿Qué hermandad acompaña el paso de La Oración en el Huerto?",
+    "options": [
+      "Hermandad Franciscana de la Oración en el Huerto",
+      "Cofradía de la Misericordia",
+      "Hermandad del Rosario únicamente",
+      "Cofradía de las Angustias"
+    ],
+    "answer": 0,
+    "explanation": "El programa cita a la Hermandad Franciscana de la Oración en el Huerto y a la Venerable Orden Tercera Franciscana.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 7,
+    "question": "¿Qué cofradía acompaña a las Insignias de la Pasión y Nuestra Señora de la Soledad?",
+    "options": [
+      "Cofradía de las Insignias de la Pasión y Soledad de María Santísima",
+      "Cofradía del Cristo del Rescate",
+      "Hermandad de San Benito",
+      "Cofradía de la Unción y Mortaja"
+    ],
+    "answer": 0,
+    "explanation": "Ese es el nombre de la cofradía que acompaña el paso en la información municipal del Lunes Santo.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 7,
+    "question": "¿Qué entidad acompaña el paso del Cristo del Amor Misericordioso?",
+    "options": [
+      "Hermandad del Santísimo Cristo del Amor Misericordioso y Servidores del Templo",
+      "Cofradía de las Angustias",
+      "Hermandad de San Juan Bautista",
+      "Cofradía de la Soledad"
+    ],
+    "answer": 0,
+    "explanation": "El programa municipal recoge el nombre completo de esta hermandad.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 7,
+    "question": "¿Qué cofradía acompaña a Nuestra Señora de las Angustias?",
+    "options": [
+      "Cofradía de Nuestra Señora de las Angustias",
+      "Hermandad Franciscana de la Oración en el Huerto",
+      "Cofradía del Cristo Difunto",
+      "Hermandad del Rosario"
+    ],
+    "answer": 0,
+    "explanation": "La imagen de las Angustias cuenta con su propia cofradía; el programa municipal la incluye en el cortejo del Martes Santo.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Martes-Santo/"
+  },
+  {
+    "level": 7,
+    "question": "¿Qué organismo coordina y representa a las hermandades y cofradías de la ciudad?",
+    "options": [
+      "Junta de Hermandades y Cofradías",
+      "Cabildo Insular",
+      "Universidad de La Laguna",
+      "Consejo Escolar"
+    ],
+    "answer": 0,
+    "explanation": "La Junta de Hermandades y Cofradías de San Cristóbal de La Laguna se creó en 1953.",
+    "source": "https://www.lalaguna.es/CDN/files/ayuntamiento/.galleries/DOCUMENTOS-Organos-de-Gobierno/DOCUMENTOS-Plenos-municipales/2022/PDF/5-PL-2022-04-21-ORDINARIO-ACTA-TRANSPARENCIA.pdf"
+  },
+  {
+    "level": 8,
+    "question": "¿Qué procesión lagunera se celebra en la madrugada del Jueves Santo?",
+    "options": [
+      "Procesión del Silencio",
+      "Traslado del Cristo de La Laguna a la Catedral",
+      "Procesión Magna",
+      "Procesión de La Predilecta"
+    ],
+    "answer": 1,
+    "explanation": "La guía municipal sitúa en la madrugada del Jueves Santo el traslado del Cristo desde su Santuario a la Catedral.",
+    "source": "https://lalaguna.es/CDN/files/servicios/servicios-sociales/.galleries/DOCUMENTOS-Discapacidad/historia-y-fiestas2.pdf"
+  },
+  {
+    "level": 8,
+    "question": "¿Qué procesión se celebra en la noche del Viernes Santo con el Cristo Difunto?",
+    "options": [
+      "Procesión del Silencio",
+      "Procesión de la Oración en el Huerto",
+      "Procesión de las Lágrimas",
+      "Procesión de la Soledad del Lunes"
+    ],
+    "answer": 0,
+    "explanation": "La guía municipal describe la Procesión del Silencio con el Cristo Difunto hacia Santo Domingo.",
+    "source": "https://lalaguna.es/CDN/files/servicios/servicios-sociales/.galleries/DOCUMENTOS-Discapacidad/historia-y-fiestas2.pdf"
+  },
+  {
+    "level": 8,
+    "question": "¿En qué año nació la Procesión del Silencio?",
+    "options": [
+      "1927",
+      "1933",
+      "1949",
+      "1953"
+    ],
+    "answer": 1,
+    "explanation": "La documentación histórica municipal sitúa su creación en 1933.",
+    "source": "https://www.lalaguna.es/CDN/files/ayuntamiento/.galleries/DOCUMENTOS-Organos-de-Gobierno/DOCUMENTOS-Plenos-municipales/2022/PDF/5-PL-2022-04-21-ORDINARIO-ACTA-TRANSPARENCIA.pdf"
+  },
+  {
+    "level": 8,
+    "question": "¿En qué año se creó la Procesión Magna?",
+    "options": [
+      "1927",
+      "1933",
+      "1949",
+      "1953"
+    ],
+    "answer": 0,
+    "explanation": "La Procesión Magna fue creada en 1927.",
+    "source": "https://www.lalaguna.es/CDN/files/ayuntamiento/.galleries/DOCUMENTOS-Organos-de-Gobierno/DOCUMENTOS-Plenos-municipales/2022/PDF/5-PL-2022-04-21-ORDINARIO-ACTA-TRANSPARENCIA.pdf"
+  },
+  {
+    "level": 8,
+    "question": "¿Qué imagen protagoniza el traslado de madrugada desde el Santuario hasta la Catedral?",
+    "options": [
+      "Cristo del Amor Misericordioso",
+      "Cristo de La Laguna",
+      "Cristo del Rescate",
+      "Cristo de las Caídas"
+    ],
+    "answer": 1,
+    "explanation": "Ese traslado tradicional corresponde al Santísimo Cristo de La Laguna.",
+    "source": "https://lalaguna.es/CDN/files/servicios/servicios-sociales/.galleries/DOCUMENTOS-Discapacidad/historia-y-fiestas2.pdf"
+  },
+  {
+    "level": 9,
+    "question": "¿Qué escultor canario realizó el Ángel de La Oración en el Huerto en 1960?",
+    "options": [
+      "Ezequiel de León",
+      "Fernando Estévez",
+      "José Luján Pérez",
+      "Gabriel de Astorga"
+    ],
+    "answer": 0,
+    "explanation": "El Ángel del conjunto es obra de Ezequiel de León, fechada en abril de 1960.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 9,
+    "question": "¿Qué escultor está vinculado a la imagen de Jesús en La Oración en el Huerto?",
+    "options": [
+      "José Miguel Luján Pérez",
+      "Ruy Díaz de Argumedo",
+      "Gabriel de Astorga",
+      "Pietro Galleano"
+    ],
+    "answer": 0,
+    "explanation": "La imagen de Jesús es de José Miguel Luján Pérez.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Lunes-Santo/"
+  },
+  {
+    "level": 9,
+    "question": "¿Qué escultor realizó el Señor atado a la columna, según la atribución recogida en el programa?",
+    "options": [
+      "Pietro Galleano",
+      "Fernando Estévez",
+      "Ezequiel de León",
+      "José Luján Pérez"
+    ],
+    "answer": 0,
+    "explanation": "El programa explica que la atribución se vinculó a Pietro Galleano, tras revisiones de catalogación anteriores.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Martes-Santo/"
+  },
+  {
+    "level": 9,
+    "question": "¿De qué procedencia artística es el Señor atado a la columna?",
+    "options": [
+      "Flamenca",
+      "Genovesa",
+      "Andaluza",
+      "Mallorquina"
+    ],
+    "answer": 1,
+    "explanation": "El texto municipal describe la imagen como una obra genovesa.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Martes-Santo/"
+  },
+  {
+    "level": 9,
+    "question": "¿Qué platero realizó en 1670 la cruz de plata del Cristo de los Remedios?",
+    "options": [
+      "Juan Ignacio de Estrada",
+      "Ventura Alemán",
+      "Agustín Guerra Molina",
+      "Manuel Dapelo"
+    ],
+    "answer": 0,
+    "explanation": "La cruz de plata calada del Cristo de los Remedios se atribuye al platero Juan Ignacio de Estrada y está fechada en 1670.",
+    "source": "https://lalaguna.es/servicios/fiestas/Semana-Santa-2023/Martes-Santo/"
+  },
+  {
+    "level": 10,
+    "question": "¿En qué año se fundó la Cofradía del Santísimo Cristo de las Caídas?",
+    "options": [
+      "1927",
+      "1933",
+      "1953",
+      "1955"
+    ],
+    "answer": 3,
+    "explanation": "La ficha de la Junta de Hermandades sitúa su fundación el 27 de septiembre de 1955.",
+    "source": "https://juntahermandadeslaguna.com/"
+  },
+  {
+    "level": 10,
+    "question": "¿En qué año se realizó el conjunto escultórico del Cristo de las Caídas, según la ficha de la Junta?",
+    "options": [
+      "1928",
+      "1949",
+      "1953",
+      "1960"
+    ],
+    "answer": 2,
+    "explanation": "La ficha de la cofradía indica que el conjunto fue realizado en 1953 por El Arte Católico / Casa Bochaca, en Barcelona.",
+    "source": "https://juntahermandadeslaguna.com/"
+  },
+  {
+    "level": 10,
+    "question": "¿Qué día procesionaba originalmente el Cristo de las Caídas antes del cambio indicado en su historia?",
+    "options": [
+      "Domingo de Ramos",
+      "Jueves Santo",
+      "Viernes Santo",
+      "Sábado Santo"
+    ],
+    "answer": 1,
+    "explanation": "La historia de la cofradía explica que originalmente procesionaba el Jueves Santo y que después pasó al Domingo de Ramos.",
+    "source": "https://juntahermandadeslaguna.com/"
+  },
+  {
+    "level": 10,
+    "question": "¿Qué día pasó a procesionar por la tarde el Cristo de las Caídas desde comienzos de los años sesenta?",
+    "options": [
+      "Domingo de Ramos",
+      "Lunes Santo",
+      "Miércoles Santo",
+      "Viernes Santo"
+    ],
+    "answer": 0,
+    "explanation": "La ficha histórica señala el cambio a la tarde del Domingo de Ramos desde comienzos de los años sesenta.",
+    "source": "https://juntahermandadeslaguna.com/"
+  },
+  {
+    "level": 10,
+    "question": "¿Qué lugar ocupa la Semana Santa lagunera en el patrimonio de la ciudad?",
+    "options": [
+      "Es una tradición artística e histórica vinculada a la identidad local",
+      "Es una fiesta importada recientemente",
+      "Solo tiene interés deportivo",
+      "No cuenta con hermandades"
+    ],
+    "answer": 0,
+    "explanation": "El Ayuntamiento destaca su imaginería histórica, el papel de las cofradías y su relación con la identidad cultural de La Laguna.",
+    "source": "https://www.lalaguna.es/CDN/files/ayuntamiento/.galleries/DOCUMENTOS-Organos-de-Gobierno/DOCUMENTOS-Plenos-municipales/2022/PDF/5-PL-2022-04-21-ORDINARIO-ACTA-TRANSPARENCIA.pdf"
   }
 ];

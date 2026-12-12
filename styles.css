@@ -56,56 +56,86 @@
 @media(max-width:680px){.welcome:before{background:linear-gradient(90deg,rgba(25,22,34,.91),rgba(25,22,34,.55)),url("https://www.webtenerife.com/elblog/wp-content/uploads/2019/04/Semana-Santa-La-Laguna.jpg") center/cover no-repeat}.gallery-stage{height:250px}.gallery-arrow{width:34px;height:34px}}
 
 
-/* AJUSTE DE PROPORCIONES: imágenes compactas y equilibradas */
-.question-gallery{
-  width:100%;
-  max-width:620px;
-  margin:14px auto 18px;
+/* CORRECCIÓN DEFINITIVA: galería compacta en preguntas */
+#questionGallery.question-gallery{
+  width:100% !important;
+  max-width:460px !important;
+  margin:12px auto 16px !important;
+  border-radius:6px !important;
 }
-.gallery-stage{
-  height:clamp(125px, 24vw, 205px);
-  max-height:205px;
-  padding:0;
-  overflow:hidden;
+#questionGallery .gallery-stage{
+  width:100% !important;
+  height:140px !important;
+  max-height:140px !important;
+  overflow:hidden !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
 }
-.gallery-stage img{
-  width:100%;
-  height:100%;
-  object-fit:contain;
-  object-position:center;
+#questionGallery .gallery-stage img#photo{
+  display:block !important;
+  width:100% !important;
+  height:100% !important;
+  max-height:140px !important;
+  object-fit:contain !important;
+  object-position:center !important;
 }
-.question-gallery .photo{
-  height:clamp(125px, 24vw, 205px);
-  max-height:205px;
+#questionGallery .gallery-arrow{
+  width:28px !important;
+  height:28px !important;
+  font-size:20px !important;
 }
-.question-gallery .photo img{
-  width:100%;
-  height:100%;
-  object-fit:contain;
+#questionGallery .gallery-caption{
+  padding:5px 9px !important;
+  font-size:9px !important;
 }
-.gallery-controls{margin-top:6px;gap:14px}
-.gallery-controls button,.gallery-arrow{width:30px;height:30px;font-size:19px}
-.photo-dots{padding:0 10px 8px;margin-top:5px}
-.photo-dot{width:6px;height:6px}
-.gallery{
-  width:100%;
-  max-width:620px;
-  grid-template-columns:repeat(auto-fit,minmax(90px,1fr));
-  gap:8px;
-  margin:12px auto;
+#questionGallery .photo-dots{
+  padding:0 8px 7px !important;
+  margin:0 !important;
 }
-.gallery-item{width:auto;min-width:0}
-.gallery-item img{height:76px;max-height:76px;object-fit:cover}
-.gallery-item figcaption{font-size:8px;line-height:1.3}
-.card{min-width:0}
-.card h3{margin-top:12px}
+#questionGallery .photo-dot{
+  width:6px !important;
+  height:6px !important;
+}
+#gallery.gallery{
+  width:100% !important;
+  max-width:460px !important;
+  display:grid !important;
+  grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+  gap:7px !important;
+  margin:12px auto !important;
+}
+#gallery .gallery-item{
+  width:auto !important;
+  min-width:0 !important;
+  margin:0 !important;
+}
+#gallery .gallery-item img{
+  display:block !important;
+  width:100% !important;
+  height:58px !important;
+  max-height:58px !important;
+  object-fit:cover !important;
+}
+#gallery .gallery-item figcaption{
+  font-size:7px !important;
+  padding:4px !important;
+}
 @media(max-width:700px){
-  .question-gallery{max-width:100%;margin:10px auto 14px}
-  .gallery-stage,.question-gallery .photo{
-    height:160px;
-    max-height:160px;
+  #questionGallery.question-gallery{
+    max-width:100% !important;
+    margin:9px auto 12px !important;
   }
-  .gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
-  .gallery-item img{height:62px;max-height:62px}
-  .gallery-item figcaption{font-size:7px;padding:5px}
+  #questionGallery .gallery-stage{
+    height:105px !important;
+    max-height:105px !important;
+  }
+  #questionGallery .gallery-stage img#photo{
+    height:105px !important;
+    max-height:105px !important;
+  }
+  #gallery .gallery-item img{
+    height:48px !important;
+    max-height:48px !important;
+  }
 }

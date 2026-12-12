@@ -1,61 +1,53 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#201b25">
-  <title>El Mirador Cofrade · Semana Santa de La Laguna</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#191622">
+<title>El Mirador Cofrade</title><link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="brand-mark">✦</div>
-    <div><p class="eyebrow">SAN CRISTÓBAL DE LA LAGUNA</p><h1>El Mirador Cofrade</h1></div>
-    <div class="top-tag">Edición lagunera</div>
-  </header>
+<header class="topbar">
+  <a class="brand" href="#" id="home"><span class="mc-logo">MC</span><span><b>EL MIRADOR COFRADE</b><small>EDICIÓN LAGUNERA · TENERIFE</small></span></a>
+  <span class="edition">EDICIÓN LAGUNERA</span>
+</header>
+<main class="wrap">
+  <section id="welcome" class="screen welcome">
+    <p class="eyebrow">TRADICIÓN · PATRIMONIO · DEVOCIÓN</p>
+    <h1>Descubre la<br><em>Semana Santa</em><br>lagunera.</h1>
+    <p class="intro">Diez retos para recorrer los Cristos, las Vírgenes, los pasos y las cofradías de San Cristóbal de La Laguna.</p>
+    <button id="start" class="primary">Comenzar el recorrido <span>→</span></button>
+    <div class="welcome-mark">MC <small>EL MIRADOR COFRADE</small></div>
+  </section>
 
-  <main class="shell">
-    <section id="welcome" class="panel welcome">
-      <p class="eyebrow">UN RECORRIDO POR NUESTRA TRADICIÓN</p>
-      <h2>¿Cuánto conoces la Semana Santa de La Laguna?</h2>
-      <p class="intro">Diez niveles para descubrir sus imágenes, pasos, imagineros, hermandades y procesiones. Cada respuesta incluye una pequeña explicación y su fuente.</p>
-      <div class="welcome-stats"><span>10 niveles</span><span>50 preguntas</span><span>4 opciones por pregunta</span></div>
-      <button id="startBtn" class="primary">Comenzar el recorrido <span>→</span></button>
-      <p class="fineprint">Las fechas e itinerarios pueden cambiar según el programa de cada año. Las preguntas históricas se basan en documentación municipal.</p>
-    </section>
-
-    <section id="game" class="panel hidden">
-      <div class="game-head">
-        <div><p class="eyebrow" id="levelKicker">NIVEL 1 DE 10</p><h2 id="levelTitle">Primeras huellas laguneras</h2><p id="levelSubtitle" class="muted"></p></div>
-        <div class="score-pill">Puntos <strong id="score">0</strong></div>
-      </div>
-      <div class="progress-track"><div id="progressBar" class="progress-fill"></div></div>
-      <div class="question-meta"><span id="questionCount">Pregunta 1 de 5</span><span id="levelProgress">0 / 5 correctas</span></div>
-      <article class="question-card">
-        <div id="questionImageWrap" class="image-wrap hidden"><img id="questionImage" alt="Imagen de patrimonio cofrade de La Laguna"><span id="imageCaption"></span></div>
-        <h3 id="questionText"></h3>
-        <div id="answers" class="answers"></div>
-        <div id="feedback" class="feedback hidden" aria-live="polite"></div>
-        <div class="question-actions"><button id="nextBtn" class="primary hidden">Siguiente pregunta →</button></div>
+  <section id="quiz" class="screen hidden">
+    <div class="heading"><div><p class="eyebrow" id="levelNo">RETO 01</p><h2 id="levelTitle"></h2></div><div class="counter" id="counter"></div></div>
+    <div class="track"><div id="bar"></div></div>
+    <div class="layout">
+      <aside><p class="aside-title">TU RECORRIDO</p><ol id="levelList"></ol><p class="aside-note">Supera cada reto y consigue sus insignias cofrades.</p></aside>
+      <article class="card">
+        <div class="meta"><span id="category"></span><span id="qnum"></span></div>
+        <figure id="photoBox" class="photo hidden"><img id="photo" alt=""><figcaption id="credit"></figcaption></figure>
+        <h3 id="question"></h3><div id="answers" class="answers"></div>
+        <div id="feedback" class="feedback hidden"></div>
+        <div class="card-foot"><span>EL MIRADOR COFRADE</span><span id="score"></span></div>
       </article>
-    </section>
+    </div>
+  </section>
 
-    <section id="result" class="panel hidden">
-      <p class="eyebrow">RECORRIDO COMPLETADO</p>
-      <h2 id="resultTitle">¡Buen trabajo!</h2>
-      <p id="resultText" class="intro"></p>
-      <div class="result-score"><strong id="finalScore">0</strong><span>puntos de 50</span></div>
-      <button id="restartBtn" class="primary">Volver a jugar ↻</button>
-    </section>
+  <section id="break" class="screen hidden celebration">
+    <div class="medal" id="medal">✝</div><p class="eyebrow">RETO SUPERADO</p>
+    <h2 id="breakTitle">¡Nivel completado!</h2><p id="breakText" class="intro"></p>
+    <div class="award"><small>INSIGNIA CONSEGUIDA</small><b id="awardName"></b></div>
+    <div id="gallery" class="gallery"></div>
+    <button id="next" class="primary">Continuar el recorrido <span>→</span></button>
+  </section>
 
-    <section class="level-list-wrap">
-      <h2 class="section-title">Los diez niveles</h2>
-      <div id="levelList" class="level-list"></div>
-    </section>
-  </main>
-
-  <footer><p>El Mirador Cofrade · Proyecto cultural y educativo sobre la Semana Santa de San Cristóbal de La Laguna.</p></footer>
-  <script src="questions.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
+  <section id="finish" class="screen hidden celebration">
+    <div class="medal">MC</div><p class="eyebrow">RECORRIDO COMPLETADO</p>
+    <h2>¡Gran Cofrade<br><em>lagunero!</em></h2><p id="finalText" class="intro"></p>
+    <button id="again" class="primary">Volver a recorrer <span>↻</span></button>
+  </section>
+</main>
+<footer><span>MC · EL MIRADOR COFRADE</span><span>San Cristóbal de La Laguna · Tenerife</span></footer>
+<script src="questions.js"></script><script src="app.js"></script>
+</body></html>

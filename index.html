@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17120f">
+  <title>El Mirador Cofrade · Semana Santa de La Laguna</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="El Mirador Cofrade, inicio">
+      <span class="brand-mark">✦</span>
+      <span><small>JUEGO COFRADE</small><strong>El Mirador Cofrade</strong></span>
+    </a>
+    <div class="top-stats">
+      <span>⭐ <b id="score">0</b></span>
+      <span>🏅 <b id="medals">0</b></span>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">SAN CRISTÓBAL DE LA LAGUNA · TENERIFE</p>
+      <h1>Semana Santa<br><em>de La Laguna</em></h1>
+      <p class="hero-copy">Historia, imaginería, templos y hermandades de nuestra ciudad.</p>
+      <div class="hero-rule"><span></span> ✦ <span></span></div>
+    </section>
+
+    <section class="intro-row">
+      <div>
+        <p class="eyebrow">TU CAMINO COFRADE</p>
+        <h2>Elige un nivel</h2>
+        <p class="muted">Supera los retos para desbloquear el siguiente capítulo.</p>
+      </div>
+      <button class="text-button" id="resetProgress" type="button">Reiniciar progreso</button>
+    </section>
+
+    <section id="levels" class="levels-grid" aria-label="Niveles del juego"></section>
+
+    <section class="game-panel hidden" id="gamePanel" aria-live="polite">
+      <div class="game-head">
+        <button class="back-button" id="backToLevels" type="button">← Niveles</button>
+        <div class="progress-label"><span id="levelLabel">Nivel 1</span><span id="questionCount">Pregunta 1/5</span></div>
+        <div class="progress-track"><span id="progressBar"></span></div>
+      </div>
+      <div class="question-area">
+        <p class="eyebrow" id="category">CULTURA COFRADE</p>
+        <h2 id="questionText">Cargando pregunta…</h2>
+        <div id="photoFrame" class="photo-frame hidden">
+          <img id="questionImage" alt="Fotografía cofrade relacionada con la pregunta">
+          <div id="photoFallback" class="photo-fallback">
+            <span>✦</span>
+            <b>Fotografía pendiente de añadir</b>
+            <small>Consulta la carpeta assets/fotos y el archivo LEEME.txt</small>
+          </div>
+          <small class="photo-credit" id="photoCredit"></small>
+        </div>
+        <div id="answers" class="answers"></div>
+        <div id="feedback" class="feedback hidden"></div>
+        <button id="nextQuestion" class="primary-button hidden" type="button">Continuar →</button>
+      </div>
+    </section>
+
+    <section class="about">
+      <p class="eyebrow">APRENDER CON RESPETO</p>
+      <h2>Un recorrido por nuestro patrimonio</h2>
+      <p>Este juego es un proyecto cultural y educativo. Los datos históricos se han preparado tomando como referencia fuentes institucionales; las fotografías deben incorporarse respetando sus licencias y créditos.</p>
+      <a href="https://hermandadeslalaguna.com/" target="_blank" rel="noopener">Junta de Hermandades y Cofradías de La Laguna ↗</a>
+      <a href="https://turismo.aytolalaguna.es/semana-santa/" target="_blank" rel="noopener">Turismo de La Laguna · Semana Santa ↗</a>
+    </section>
+  </main>
+
+  <footer>EL MIRADOR COFRADE <span>·</span> HECHO PARA APRENDER Y DISFRUTAR CON RESPETO</footer>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,2 +1,2 @@
-# el-mirador-cofrade-gamme-2.7
+# el-mirador-cofrade-gamme-2
 Juego cofrade de la Semana Santa Tenrife

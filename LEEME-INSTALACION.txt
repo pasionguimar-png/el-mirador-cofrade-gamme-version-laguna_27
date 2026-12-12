@@ -1,22 +1,24 @@
 EL MIRADOR COFRADE — EL JUEGO · EDICIÓN LAGUNA
 
-CAMBIOS DE ESTA VERSIÓN
-- La portada incorpora directamente la fotografía original del Señor de la Sentencia como capa de fondo de pantalla completa, con transparencia y un velo oscuro para mantener la lectura del título.
-- Se mantiene la identidad visual violeta, oro y negro.
-- Las preguntas con fotografía muestran la imagen adaptada al ancho de pantalla sin deformarla; las preguntas sin fotografía muestran el logotipo oficial MC.
-- Las cinco insignias se muestran al completar las diez preguntas de cada nivel, independientemente de la puntuación. Los aciertos suman puntos.
-- La pantalla de niveles incluye una colección visual de las cinco insignias y marca cuáles se han conseguido.
-- El progreso se conserva en el navegador y se migra desde la versión anterior.
+PAQUETE CORREGIDO: imágenes, logotipo e insignias
 
-PUBLICAR EN GITHUB PAGES
-1. Descarga y descomprime el ZIP.
-2. Sube index.html, styles.css, app.js, questions.js y la carpeta assets al mismo nivel de la raíz del repositorio.
-3. No cambies los nombres ni la estructura de los archivos de assets.
-4. Confirma los cambios (Commit changes) y espera a que GitHub Pages actualice la página.
+CORRECCIONES
+- El logotipo MC original se muestra en la cabecera y como imagen de apoyo en las preguntas sin fotografía. El logo de apoyo está integrado en el código para que no dependa de una ruta externa.
+- Las cinco insignias se integran en el JavaScript como ilustraciones autónomas. Aparecen en la colección, en las tarjetas de nivel completado y al finalizar cada nivel.
+- Las fotografías de Semana Santa alojadas en Wikimedia usan el dominio correcto upload.wikimedia.org. Si una fotografía remota no carga, aparece el logotipo MC en su lugar.
+- Las rutas locales se resuelven desde app.js, por lo que funcionan también en direcciones de GitHub Pages con subcarpeta de proyecto.
+- Se mantiene la portada con la fotografía del Señor de la Sentencia, el diseño violeta, oro y negro, y el juego de 50 preguntas / 5 niveles.
+
+CÓMO SUBIRLO A GITHUB PAGES
+1. Descarga y descomprime este ZIP.
+2. Abre la carpeta descomprimida.
+3. Sube TODO su contenido directamente a la raíz del repositorio: index.html, styles.css, app.js, questions.js, LEEME-INSTALACION.txt, CREDITOS-FOTOGRAFIAS.txt y la carpeta assets.
+4. Si GitHub pregunta si debe reemplazar archivos, acepta el reemplazo.
+5. Haz Commit changes y espera a que Pages publique los cambios.
+6. En el móvil, abre la web y actualiza la página borrando la caché o usando una pestaña privada para evitar que el navegador conserve el JavaScript antiguo.
 
 IMPORTANTE
-- La portada utiliza assets/senor-sentencia-portada.webp.
-- El logotipo para preguntas sin foto utiliza assets/logo-mirador-cofrade.webp.
-- Las insignias están en assets/insignias/.
-- Las fotografías de las preguntas conservan su proporción y se adaptan al móvil.
-- Si quieres probar desde cero, usa el botón «Reiniciar progreso» dentro del juego.
+No subas únicamente los cuatro archivos HTML/CSS/JS: incluye también la carpeta assets completa. Aunque el logo de las preguntas y las insignias ya llevan una alternativa integrada, la carpeta assets contiene la fotografía de portada y otros recursos.
+
+CRÉDITOS
+Las fotografías externas de Semana Santa se atribuyen en CREDITOS-FOTOGRAFIAS.txt y en los pies de foto del juego. Las fotografías del Señor de la Sentencia y el logotipo MC fueron aportados por la responsable del proyecto.

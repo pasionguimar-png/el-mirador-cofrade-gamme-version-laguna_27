@@ -12,7 +12,24 @@ window.GAME_LEVELS = [
           "1975"
         ],
         "correct": 1,
-        "why": "La Junta de Hermandades y Cofradías se constituyó el 2 de enero de 1953."
+        "why": "La Junta de Hermandades y Cofradías se constituyó el 2 de enero de 1953.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
+            "alt": "Semana Santa La Laguna 71.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
+            "alt": "Semana Santa La Laguna 72.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
+            "alt": "Semana Santa La Laguna 73.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué institución coordina las hermandades y cofradías penitenciales de la ciudad?",
@@ -22,7 +39,24 @@ window.GAME_LEVELS = [
           "La Universidad"
         ],
         "correct": 0,
-        "why": "La Junta de Hermandades y Cofradías reúne y coordina las corporaciones de la Semana Santa lagunera."
+        "why": "La Junta de Hermandades y Cofradías reúne y coordina las corporaciones de la Semana Santa lagunera.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
+            "alt": "Semana Santa La Laguna 74.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
+            "alt": "Semana Santa La Laguna 75.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
+            "alt": "Semana Santa La Laguna 76.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
+          }
+        ]
       },
       {
         "q": "¿En qué isla se encuentra San Cristóbal de La Laguna?",
@@ -32,7 +66,24 @@ window.GAME_LEVELS = [
           "Gran Canaria"
         ],
         "correct": 1,
-        "why": "La Laguna está situada en Tenerife."
+        "why": "La Laguna está situada en Tenerife.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
+            "alt": "Semana Santa La Laguna 77.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
+            "alt": "Semana Santa La Laguna 78.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
+            "alt": "Semana Santa La Laguna 79.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué distingue especialmente a la Semana Santa lagunera?",
@@ -42,7 +93,24 @@ window.GAME_LEVELS = [
           "Las carreras populares"
         ],
         "correct": 0,
-        "why": "La imaginería, los templos históricos y las corporaciones forman parte de su identidad."
+        "why": "La imaginería, los templos históricos y las corporaciones forman parte de su identidad.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
+            "alt": "Semana Santa La Laguna 80.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
+            "alt": "Semana Santa La Laguna 81.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
+            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
+          }
+        ]
       },
       {
         "q": "¿En qué zona se desarrolla buena parte de sus recorridos procesionales?",
@@ -52,28 +120,45 @@ window.GAME_LEVELS = [
           "En el Parque Nacional del Teide"
         ],
         "correct": 0,
-        "why": "El casco histórico es uno de los escenarios principales de las procesiones."
+        "why": "El casco histórico es uno de los escenarios principales de las procesiones.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
+            "alt": "Procesión del Silencio La laguna.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
+            "alt": "Procesión del Silencio antigua.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+            "alt": "SantaCenalalagunatenerife.JPG",
+            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
+          }
+        ]
       }
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_51.jpg",
-    "caption": "Semana Santa La Laguna 51",
-    "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
+    "caption": "Semana Santa de San Cristóbal de La Laguna",
+    "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg",
     "badgeImage": "insignias/insignia-01.svg",
     "galleryImages": [
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_51.jpg",
-        "alt": "Semana Santa La Laguna 51.jpg",
-        "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
+        "alt": "Semana Santa La Laguna 71.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/CristodeLaLaguna.JPG",
-        "alt": "CristodeLaLaguna.JPG",
-        "credit": "Santísimo Cristo de La Laguna — José1989, licencia indicada en Wikimedia Commons"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
+        "alt": "Semana Santa La Laguna 72.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_de_La_Laguna%2C_Tenerife.jpg",
-        "alt": "Catedral de La Laguna, Tenerife.jpg",
-        "credit": "Catedral de La Laguna — DailosTamanca, CC BY-SA 2.0"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
+        "alt": "Semana Santa La Laguna 73.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
       }
     ]
   },
@@ -90,7 +175,24 @@ window.GAME_LEVELS = [
           "Basílica de Candelaria"
         ],
         "correct": 0,
-        "why": "Su sede es el Real Santuario del Santísimo Cristo de La Laguna."
+        "why": "Su sede es el Real Santuario del Santísimo Cristo de La Laguna.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
+            "alt": "Semana Santa La Laguna 71.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
+            "alt": "Semana Santa La Laguna 72.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
+            "alt": "Semana Santa La Laguna 73.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
+          }
+        ]
       },
       {
         "q": "¿En qué jornada tiene lugar la tradicional Procesión de Madrugada del Cristo?",
@@ -100,7 +202,24 @@ window.GAME_LEVELS = [
           "Viernes Santo"
         ],
         "correct": 2,
-        "why": "La Procesión de Madrugada del Cristo de La Laguna se celebra tradicionalmente el Viernes Santo."
+        "why": "La Procesión de Madrugada del Cristo de La Laguna se celebra tradicionalmente el Viernes Santo.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
+            "alt": "Semana Santa La Laguna 74.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
+            "alt": "Semana Santa La Laguna 75.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
+            "alt": "Semana Santa La Laguna 76.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué canto tradicional acompaña parte del recorrido de Madrugada?",
@@ -110,7 +229,24 @@ window.GAME_LEVELS = [
           "Folías de carnaval"
         ],
         "correct": 0,
-        "why": "Las malagueñas forman parte de la tradición musical asociada a este recorrido."
+        "why": "Las malagueñas forman parte de la tradición musical asociada a este recorrido.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
+            "alt": "Semana Santa La Laguna 77.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
+            "alt": "Semana Santa La Laguna 78.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
+            "alt": "Semana Santa La Laguna 79.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
+          }
+        ]
       },
       {
         "q": "¿Desde qué templo parte el Cristo en la Procesión de Madrugada?",
@@ -120,7 +256,24 @@ window.GAME_LEVELS = [
           "Iglesia de Santo Domingo"
         ],
         "correct": 0,
-        "why": "La salida se realiza desde el Real Santuario."
+        "why": "La salida se realiza desde el Real Santuario.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
+            "alt": "Semana Santa La Laguna 80.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
+            "alt": "Semana Santa La Laguna 81.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
+            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué representa el Cristo para la ciudad?",
@@ -130,28 +283,45 @@ window.GAME_LEVELS = [
           "Un símbolo deportivo"
         ],
         "correct": 0,
-        "why": "Es una de las devociones más arraigadas y reconocibles de La Laguna."
+        "why": "Es una de las devociones más arraigadas y reconocibles de La Laguna.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
+            "alt": "Procesión del Silencio La laguna.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
+            "alt": "Procesión del Silencio antigua.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+            "alt": "SantaCenalalagunatenerife.JPG",
+            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
+          }
+        ]
       }
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CristodeLaLaguna.JPG",
-    "caption": "CristodeLaLaguna",
-    "credit": "Santísimo Cristo de La Laguna — José1989, licencia indicada en Wikimedia Commons",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
+    "caption": "Semana Santa de San Cristóbal de La Laguna",
+    "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg",
     "badgeImage": "insignias/insignia-02.svg",
     "galleryImages": [
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/CristodeLaLaguna.JPG",
-        "alt": "CristodeLaLaguna.JPG",
-        "credit": "Santísimo Cristo de La Laguna — José1989, licencia indicada en Wikimedia Commons"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
+        "alt": "Semana Santa La Laguna 73.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_56.jpg",
-        "alt": "Semana Santa La Laguna 56.jpg",
-        "credit": "Paso del Ecce Homo — Koppchen, CC BY 3.0"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
+        "alt": "Semana Santa La Laguna 74.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_50.jpg",
-        "alt": "Semana Santa La Laguna 50.jpg",
-        "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
+        "alt": "Semana Santa La Laguna 75.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
       }
     ]
   },
@@ -168,7 +338,24 @@ window.GAME_LEVELS = [
           "La Concepción"
         ],
         "correct": 0,
-        "why": "La sede de la cofradía se encuentra en la Parroquia de San Juan Bautista."
+        "why": "La sede de la cofradía se encuentra en la Parroquia de San Juan Bautista.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
+            "alt": "Semana Santa La Laguna 71.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
+            "alt": "Semana Santa La Laguna 72.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
+            "alt": "Semana Santa La Laguna 73.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
+          }
+        ]
       },
       {
         "q": "¿En qué año se fundó esta cofradía?",
@@ -178,7 +365,24 @@ window.GAME_LEVELS = [
           "1968"
         ],
         "correct": 1,
-        "why": "La Cofradía del Santísimo Cristo de las Caídas se fundó el 27 de septiembre de 1955."
+        "why": "La Cofradía del Santísimo Cristo de las Caídas se fundó el 27 de septiembre de 1955.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
+            "alt": "Semana Santa La Laguna 74.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
+            "alt": "Semana Santa La Laguna 75.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
+            "alt": "Semana Santa La Laguna 76.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué día procesiona el paso según la reseña histórica de la Junta?",
@@ -188,7 +392,24 @@ window.GAME_LEVELS = [
           "Sábado Santo"
         ],
         "correct": 0,
-        "why": "La reseña histórica indica que desde comienzos de los años sesenta procesiona en la tarde del Domingo de Ramos."
+        "why": "La reseña histórica indica que desde comienzos de los años sesenta procesiona en la tarde del Domingo de Ramos.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
+            "alt": "Semana Santa La Laguna 77.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
+            "alt": "Semana Santa La Laguna 78.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
+            "alt": "Semana Santa La Laguna 79.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
+          }
+        ]
       },
       {
         "q": "¿En qué año fue realizado el grupo escultórico del paso?",
@@ -198,7 +419,24 @@ window.GAME_LEVELS = [
           "1973"
         ],
         "correct": 1,
-        "why": "La reseña histórica de la Junta sitúa su realización en 1953."
+        "why": "La reseña histórica de la Junta sitúa su realización en 1953.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
+            "alt": "Semana Santa La Laguna 80.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
+            "alt": "Semana Santa La Laguna 81.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
+            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué tipo de entidad es una cofradía penitencial?",
@@ -208,28 +446,45 @@ window.GAME_LEVELS = [
           "Una asociación comercial"
         ],
         "correct": 0,
-        "why": "Las cofradías organizan el culto, la vida corporativa y la participación procesional."
+        "why": "Las cofradías organizan el culto, la vida corporativa y la participación procesional.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
+            "alt": "Procesión del Silencio La laguna.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
+            "alt": "Procesión del Silencio antigua.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+            "alt": "SantaCenalalagunatenerife.JPG",
+            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
+          }
+        ]
       }
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_56.jpg",
-    "caption": "Semana Santa La Laguna 56",
-    "credit": "Paso del Ecce Homo — Koppchen, CC BY 3.0",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
+    "caption": "Semana Santa de San Cristóbal de La Laguna",
+    "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg",
     "badgeImage": "insignias/insignia-03.svg",
     "galleryImages": [
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_56.jpg",
-        "alt": "Semana Santa La Laguna 56.jpg",
-        "credit": "Paso del Ecce Homo — Koppchen, CC BY 3.0"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
+        "alt": "Semana Santa La Laguna 75.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_de_La_Laguna%2C_Tenerife.jpg",
-        "alt": "Catedral de La Laguna, Tenerife.jpg",
-        "credit": "Catedral de La Laguna — DailosTamanca, CC BY-SA 2.0"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
+        "alt": "Semana Santa La Laguna 76.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_73.jpg",
-        "alt": "Semana Santa La Laguna 73.jpg",
-        "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
+        "alt": "Semana Santa La Laguna 77.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
       }
     ]
   },
@@ -246,7 +501,24 @@ window.GAME_LEVELS = [
           "Nuestra Señora de la Soledad"
         ],
         "correct": 0,
-        "why": "Nuestra Señora de los Dolores es conocida como La Predilecta."
+        "why": "Nuestra Señora de los Dolores es conocida como La Predilecta.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
+            "alt": "Semana Santa La Laguna 71.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
+            "alt": "Semana Santa La Laguna 72.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
+            "alt": "Semana Santa La Laguna 73.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué escultor se vincula a La Predilecta?",
@@ -256,7 +528,24 @@ window.GAME_LEVELS = [
           "Juan de Mesa"
         ],
         "correct": 0,
-        "why": "La imagen se atribuye al escultor José Luján Pérez."
+        "why": "La imagen se atribuye al escultor José Luján Pérez.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
+            "alt": "Semana Santa La Laguna 74.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
+            "alt": "Semana Santa La Laguna 75.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
+            "alt": "Semana Santa La Laguna 76.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué advocación mariana participa en el Encuentro de La Cuesta junto a Jesús Cautivo ante Caifás?",
@@ -266,7 +555,24 @@ window.GAME_LEVELS = [
           "Nuestra Señora de los Remedios"
         ],
         "correct": 0,
-        "why": "En el Encuentro de La Cuesta participan Jesús Cautivo ante Caifás y María Santísima de los Dolores."
+        "why": "En el Encuentro de La Cuesta participan Jesús Cautivo ante Caifás y María Santísima de los Dolores.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
+            "alt": "Semana Santa La Laguna 77.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
+            "alt": "Semana Santa La Laguna 78.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
+            "alt": "Semana Santa La Laguna 79.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué significa la advocación «Dolores» en la tradición cristiana?",
@@ -276,7 +582,24 @@ window.GAME_LEVELS = [
           "La visita de los Reyes"
         ],
         "correct": 0,
-        "why": "La advocación recuerda los sufrimientos de la Virgen María."
+        "why": "La advocación recuerda los sufrimientos de la Virgen María.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
+            "alt": "Semana Santa La Laguna 80.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
+            "alt": "Semana Santa La Laguna 81.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
+            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué templo lagunero está asociado a Nuestra Señora de los Remedios?",
@@ -286,28 +609,45 @@ window.GAME_LEVELS = [
           "San Benito Abad"
         ],
         "correct": 0,
-        "why": "La Catedral de La Laguna está dedicada a Nuestra Señora de los Remedios."
+        "why": "La Catedral de La Laguna está dedicada a Nuestra Señora de los Remedios.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
+            "alt": "Procesión del Silencio La laguna.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
+            "alt": "Procesión del Silencio antigua.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+            "alt": "SantaCenalalagunatenerife.JPG",
+            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
+          }
+        ]
       }
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_de_La_Laguna%2C_Tenerife.jpg",
-    "caption": "Catedral de La Laguna, Tenerife",
-    "credit": "Catedral de La Laguna — DailosTamanca, CC BY-SA 2.0",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
+    "caption": "Semana Santa de San Cristóbal de La Laguna",
+    "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg",
     "badgeImage": "insignias/insignia-04.svg",
     "galleryImages": [
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Catedral_de_La_Laguna%2C_Tenerife.jpg",
-        "alt": "Catedral de La Laguna, Tenerife.jpg",
-        "credit": "Catedral de La Laguna — DailosTamanca, CC BY-SA 2.0"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
+        "alt": "Semana Santa La Laguna 77.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_50.jpg",
-        "alt": "Semana Santa La Laguna 50.jpg",
-        "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
+        "alt": "Semana Santa La Laguna 78.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-        "alt": "SantaCenalalagunatenerife.JPG",
-        "credit": "Paso de la Santa Cena — Wikimedia Commons; comprobar ficha de autor/licencia"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
+        "alt": "Semana Santa La Laguna 79.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
       }
     ]
   },
@@ -324,7 +664,24 @@ window.GAME_LEVELS = [
           "Cristo de La Laguna"
         ],
         "correct": 0,
-        "why": "El Santísimo Cristo del Rescate está vinculado a los actos del Lunes Santo."
+        "why": "El Santísimo Cristo del Rescate está vinculado a los actos del Lunes Santo.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
+            "alt": "Semana Santa La Laguna 71.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
+            "alt": "Semana Santa La Laguna 72.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
+            "alt": "Semana Santa La Laguna 73.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué parroquia está vinculada al Cristo del Rescate?",
@@ -334,7 +691,24 @@ window.GAME_LEVELS = [
           "San Juan Bautista"
         ],
         "correct": 0,
-        "why": "El Cristo del Rescate está vinculado a la Parroquia Matriz de Nuestra Señora de la Concepción."
+        "why": "El Cristo del Rescate está vinculado a la Parroquia Matriz de Nuestra Señora de la Concepción.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
+            "alt": "Semana Santa La Laguna 74.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
+            "alt": "Semana Santa La Laguna 75.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
+            "alt": "Semana Santa La Laguna 76.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué se recuerda durante el Lunes Santo?",
@@ -344,7 +718,24 @@ window.GAME_LEVELS = [
           "La Resurrección"
         ],
         "correct": 0,
-        "why": "El Lunes Santo forma parte de la conmemoración de la Pasión."
+        "why": "El Lunes Santo forma parte de la conmemoración de la Pasión.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
+            "alt": "Semana Santa La Laguna 77.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
+            "alt": "Semana Santa La Laguna 78.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
+            "alt": "Semana Santa La Laguna 79.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué elementos suelen acompañar a las imágenes en procesión?",
@@ -354,7 +745,24 @@ window.GAME_LEVELS = [
           "Comparsas"
         ],
         "correct": 0,
-        "why": "Las corporaciones acompañan sus imágenes con hábitos, insignias y otros elementos propios."
+        "why": "Las corporaciones acompañan sus imágenes con hábitos, insignias y otros elementos propios.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
+            "alt": "Semana Santa La Laguna 80.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
+            "alt": "Semana Santa La Laguna 81.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
+            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
+          }
+        ]
       },
       {
         "q": "¿Por qué conviene consultar el programa oficial cada año?",
@@ -364,28 +772,45 @@ window.GAME_LEVELS = [
           "No hay procesiones todos los años"
         ],
         "correct": 0,
-        "why": "Los horarios e itinerarios pueden variar en cada edición."
+        "why": "Los horarios e itinerarios pueden variar en cada edición.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
+            "alt": "Procesión del Silencio La laguna.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
+            "alt": "Procesión del Silencio antigua.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+            "alt": "SantaCenalalagunatenerife.JPG",
+            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
+          }
+        ]
       }
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_50.jpg",
-    "caption": "Semana Santa La Laguna 50",
-    "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
+    "caption": "Semana Santa de San Cristóbal de La Laguna",
+    "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg",
     "badgeImage": "insignias/insignia-05.svg",
     "galleryImages": [
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_50.jpg",
-        "alt": "Semana Santa La Laguna 50.jpg",
-        "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
+        "alt": "Semana Santa La Laguna 79.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_73.jpg",
-        "alt": "Semana Santa La Laguna 73.jpg",
-        "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
+        "alt": "Semana Santa La Laguna 80.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_76.jpg",
-        "alt": "Semana Santa La Laguna 76.jpg",
-        "credit": "Paso del Viernes Santo — Wikimedia Commons; comprobar ficha de autor/licencia"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
+        "alt": "Semana Santa La Laguna 81.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
       }
     ]
   },
@@ -402,7 +827,24 @@ window.GAME_LEVELS = [
           "La Última Cena"
         ],
         "correct": 0,
-        "why": "El acto reúne las imágenes de Jesús Cautivo ante Caifás y María Santísima de los Dolores."
+        "why": "El acto reúne las imágenes de Jesús Cautivo ante Caifás y María Santísima de los Dolores.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
+            "alt": "Semana Santa La Laguna 71.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
+            "alt": "Semana Santa La Laguna 72.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
+            "alt": "Semana Santa La Laguna 73.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué imagen masculina participa en el Encuentro de La Cuesta?",
@@ -412,7 +854,24 @@ window.GAME_LEVELS = [
           "Señor Difunto"
         ],
         "correct": 0,
-        "why": "La imagen es Nuestro Padre Jesús Cautivo ante Caifás."
+        "why": "La imagen es Nuestro Padre Jesús Cautivo ante Caifás.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
+            "alt": "Semana Santa La Laguna 74.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
+            "alt": "Semana Santa La Laguna 75.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
+            "alt": "Semana Santa La Laguna 76.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué imagen mariana participa en ese Encuentro?",
@@ -422,7 +881,24 @@ window.GAME_LEVELS = [
           "Santa María del Mayor Amor"
         ],
         "correct": 0,
-        "why": "Participa María Santísima de los Dolores."
+        "why": "Participa María Santísima de los Dolores.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
+            "alt": "Semana Santa La Laguna 77.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
+            "alt": "Semana Santa La Laguna 78.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
+            "alt": "Semana Santa La Laguna 79.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
+          }
+        ]
       },
       {
         "q": "¿En qué zona de La Laguna se celebra este Encuentro?",
@@ -432,7 +908,24 @@ window.GAME_LEVELS = [
           "Valle de Guerra"
         ],
         "correct": 0,
-        "why": "Es un acto propio del barrio de La Cuesta."
+        "why": "Es un acto propio del barrio de La Cuesta.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
+            "alt": "Semana Santa La Laguna 80.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
+            "alt": "Semana Santa La Laguna 81.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
+            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué es un encuentro procesional?",
@@ -442,28 +935,45 @@ window.GAME_LEVELS = [
           "Una exposición de tronos"
         ],
         "correct": 0,
-        "why": "En un encuentro procesional dos imágenes se reúnen en un lugar señalado."
+        "why": "En un encuentro procesional dos imágenes se reúnen en un lugar señalado.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
+            "alt": "Procesión del Silencio La laguna.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
+            "alt": "Procesión del Silencio antigua.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+            "alt": "SantaCenalalagunatenerife.JPG",
+            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
+          }
+        ]
       }
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_73.jpg",
-    "caption": "Semana Santa La Laguna 73",
-    "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
+    "caption": "Semana Santa de San Cristóbal de La Laguna",
+    "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg",
     "badgeImage": "insignias/insignia-06.svg",
     "galleryImages": [
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_73.jpg",
-        "alt": "Semana Santa La Laguna 73.jpg",
-        "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
+        "alt": "Semana Santa La Laguna 81.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-        "alt": "SantaCenalalagunatenerife.JPG",
-        "credit": "Paso de la Santa Cena — Wikimedia Commons; comprobar ficha de autor/licencia"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
+        "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
+        "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_24.jpg",
-        "alt": "Semana Santa La Laguna 24.jpg",
-        "credit": "Entrada triunfal / Domingo de Ramos — Wikimedia Commons; comprobar ficha de autor/licencia"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
+        "alt": "Procesión del Silencio La laguna.jpg",
+        "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
       }
     ]
   },
@@ -480,7 +990,24 @@ window.GAME_LEVELS = [
           "Cristo del Rescate"
         ],
         "correct": 0,
-        "why": "El Señor de Humildad y Paciencia forma parte de la tradición procesional lagunera."
+        "why": "El Señor de Humildad y Paciencia forma parte de la tradición procesional lagunera.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
+            "alt": "Semana Santa La Laguna 71.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
+            "alt": "Semana Santa La Laguna 72.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
+            "alt": "Semana Santa La Laguna 73.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué virtud se asocia a la advocación «Humildad y Paciencia»?",
@@ -490,7 +1017,24 @@ window.GAME_LEVELS = [
           "La abundancia"
         ],
         "correct": 0,
-        "why": "La advocación invita a contemplar la humildad y paciencia de Cristo."
+        "why": "La advocación invita a contemplar la humildad y paciencia de Cristo.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
+            "alt": "Semana Santa La Laguna 74.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
+            "alt": "Semana Santa La Laguna 75.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
+            "alt": "Semana Santa La Laguna 76.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué es un paso procesional?",
@@ -500,7 +1044,24 @@ window.GAME_LEVELS = [
           "Un tipo de campana"
         ],
         "correct": 0,
-        "why": "El paso es la imagen o conjunto escultórico que se lleva en procesión."
+        "why": "El paso es la imagen o conjunto escultórico que se lleva en procesión.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
+            "alt": "Semana Santa La Laguna 77.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
+            "alt": "Semana Santa La Laguna 78.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
+            "alt": "Semana Santa La Laguna 79.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué función cumplen los cargadores o costaleros?",
@@ -510,7 +1071,24 @@ window.GAME_LEVELS = [
           "Diseñar el itinerario"
         ],
         "correct": 0,
-        "why": "Son las personas que llevan el paso durante la procesión, según la tradición de cada lugar."
+        "why": "Son las personas que llevan el paso durante la procesión, según la tradición de cada lugar.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
+            "alt": "Semana Santa La Laguna 80.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
+            "alt": "Semana Santa La Laguna 81.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
+            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué debe consultarse para confirmar la salida de una imagen en un año concreto?",
@@ -520,28 +1098,45 @@ window.GAME_LEVELS = [
           "Una guía turística antigua"
         ],
         "correct": 0,
-        "why": "Las salidas, horas y recorridos se deben confirmar en el programa actualizado."
+        "why": "Las salidas, horas y recorridos se deben confirmar en el programa actualizado.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
+            "alt": "Procesión del Silencio La laguna.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
+            "alt": "Procesión del Silencio antigua.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+            "alt": "SantaCenalalagunatenerife.JPG",
+            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
+          }
+        ]
       }
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-    "caption": "SantaCenalalagunatenerife",
-    "credit": "Paso de la Santa Cena — Wikimedia Commons; comprobar ficha de autor/licencia",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
+    "caption": "Semana Santa de San Cristóbal de La Laguna",
+    "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg",
     "badgeImage": "insignias/insignia-07.svg",
     "galleryImages": [
       {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
+        "alt": "Procesión del Silencio La laguna.jpg",
+        "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
+      },
+      {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
+        "alt": "Procesión del Silencio antigua.jpg",
+        "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
+      },
+      {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
         "alt": "SantaCenalalagunatenerife.JPG",
-        "credit": "Paso de la Santa Cena — Wikimedia Commons; comprobar ficha de autor/licencia"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_76.jpg",
-        "alt": "Semana Santa La Laguna 76.jpg",
-        "credit": "Paso del Viernes Santo — Wikimedia Commons; comprobar ficha de autor/licencia"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_79.jpg",
-        "alt": "Semana Santa La Laguna 79.jpg",
-        "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia"
+        "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
       }
     ]
   },
@@ -558,7 +1153,24 @@ window.GAME_LEVELS = [
           "La Resurrección"
         ],
         "correct": 0,
-        "why": "La Santa Cena conmemora la última cena de Jesús con sus discípulos."
+        "why": "La Santa Cena conmemora la última cena de Jesús con sus discípulos.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
+            "alt": "Semana Santa La Laguna 71.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
+            "alt": "Semana Santa La Laguna 72.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
+            "alt": "Semana Santa La Laguna 73.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué sacramento se relaciona especialmente con la institución de la Eucaristía?",
@@ -568,7 +1180,24 @@ window.GAME_LEVELS = [
           "La confirmación"
         ],
         "correct": 0,
-        "why": "La tradición cristiana vincula la Última Cena con la institución de la Eucaristía."
+        "why": "La tradición cristiana vincula la Última Cena con la institución de la Eucaristía.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
+            "alt": "Semana Santa La Laguna 74.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
+            "alt": "Semana Santa La Laguna 75.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
+            "alt": "Semana Santa La Laguna 76.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué templo es el principal templo catedralicio de La Laguna?",
@@ -578,7 +1207,24 @@ window.GAME_LEVELS = [
           "Santuario del Cristo"
         ],
         "correct": 0,
-        "why": "La Santa Iglesia Catedral se encuentra en el centro histórico lagunero."
+        "why": "La Santa Iglesia Catedral se encuentra en el centro histórico lagunero.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
+            "alt": "Semana Santa La Laguna 77.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
+            "alt": "Semana Santa La Laguna 78.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
+            "alt": "Semana Santa La Laguna 79.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué significa «procesión del Silencio»?",
@@ -588,7 +1234,24 @@ window.GAME_LEVELS = [
           "Una carrera nocturna"
         ],
         "correct": 0,
-        "why": "El silencio y el recogimiento son rasgos propios de este tipo de acto."
+        "why": "El silencio y el recogimiento son rasgos propios de este tipo de acto.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
+            "alt": "Semana Santa La Laguna 80.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
+            "alt": "Semana Santa La Laguna 81.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
+            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
+          }
+        ]
       },
       {
         "q": "¿Por qué las procesiones del Jueves Santo tienen especial relevancia?",
@@ -598,28 +1261,45 @@ window.GAME_LEVELS = [
           "Por la llegada de los Reyes Magos"
         ],
         "correct": 0,
-        "why": "El Jueves Santo recuerda la Última Cena y da comienzo al Triduo Pascual."
+        "why": "El Jueves Santo recuerda la Última Cena y da comienzo al Triduo Pascual.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
+            "alt": "Procesión del Silencio La laguna.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
+            "alt": "Procesión del Silencio antigua.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+            "alt": "SantaCenalalagunatenerife.JPG",
+            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
+          }
+        ]
       }
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_76.jpg",
-    "caption": "Semana Santa La Laguna 76",
-    "credit": "Paso del Viernes Santo — Wikimedia Commons; comprobar ficha de autor/licencia",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+    "caption": "Semana Santa de San Cristóbal de La Laguna",
+    "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG",
     "badgeImage": "insignias/insignia-08.svg",
     "galleryImages": [
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_76.jpg",
-        "alt": "Semana Santa La Laguna 76.jpg",
-        "credit": "Paso del Viernes Santo — Wikimedia Commons; comprobar ficha de autor/licencia"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+        "alt": "SantaCenalalagunatenerife.JPG",
+        "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_24.jpg",
-        "alt": "Semana Santa La Laguna 24.jpg",
-        "credit": "Entrada triunfal / Domingo de Ramos — Wikimedia Commons; comprobar ficha de autor/licencia"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
+        "alt": "Semana Santa La Laguna 71.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_51.jpg",
-        "alt": "Semana Santa La Laguna 51.jpg",
-        "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
+        "alt": "Semana Santa La Laguna 72.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
       }
     ]
   },
@@ -636,7 +1316,24 @@ window.GAME_LEVELS = [
           "Romería de San Benito"
         ],
         "correct": 0,
-        "why": "La Procesión Magna es uno de los actos más destacados del Viernes Santo."
+        "why": "La Procesión Magna es uno de los actos más destacados del Viernes Santo.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
+            "alt": "Semana Santa La Laguna 71.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
+            "alt": "Semana Santa La Laguna 72.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
+            "alt": "Semana Santa La Laguna 73.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
+          }
+        ]
       },
       {
         "q": "¿En qué año se creó la Procesión Magna de La Laguna?",
@@ -646,7 +1343,24 @@ window.GAME_LEVELS = [
           "1978"
         ],
         "correct": 0,
-        "why": "La documentación municipal sitúa el origen de la Procesión Magna en 1927."
+        "why": "La documentación municipal sitúa el origen de la Procesión Magna en 1927.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
+            "alt": "Semana Santa La Laguna 74.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
+            "alt": "Semana Santa La Laguna 75.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
+            "alt": "Semana Santa La Laguna 76.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué imagen acompaña al Cristo en la procesión de Madrugada?",
@@ -656,7 +1370,24 @@ window.GAME_LEVELS = [
           "Señor Difunto"
         ],
         "correct": 0,
-        "why": "La Procesión de Madrugada está protagonizada por el Santísimo Cristo de La Laguna."
+        "why": "La Procesión de Madrugada está protagonizada por el Santísimo Cristo de La Laguna.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
+            "alt": "Semana Santa La Laguna 77.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
+            "alt": "Semana Santa La Laguna 78.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
+            "alt": "Semana Santa La Laguna 79.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué se conmemora especialmente el Viernes Santo?",
@@ -666,7 +1397,24 @@ window.GAME_LEVELS = [
           "La Resurrección"
         ],
         "correct": 0,
-        "why": "El Viernes Santo está dedicado a la conmemoración de la Pasión y muerte de Jesús."
+        "why": "El Viernes Santo está dedicado a la conmemoración de la Pasión y muerte de Jesús.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
+            "alt": "Semana Santa La Laguna 80.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
+            "alt": "Semana Santa La Laguna 81.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
+            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué actitud caracteriza los actos del Viernes Santo?",
@@ -676,28 +1424,45 @@ window.GAME_LEVELS = [
           "La celebración de una romería"
         ],
         "correct": 0,
-        "why": "La jornada se vive con solemnidad y recogimiento."
+        "why": "La jornada se vive con solemnidad y recogimiento.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
+            "alt": "Procesión del Silencio La laguna.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
+            "alt": "Procesión del Silencio antigua.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+            "alt": "SantaCenalalagunatenerife.JPG",
+            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
+          }
+        ]
       }
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_24.jpg",
-    "caption": "Semana Santa La Laguna 24",
-    "credit": "Entrada triunfal / Domingo de Ramos — Wikimedia Commons; comprobar ficha de autor/licencia",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
+    "caption": "Semana Santa de San Cristóbal de La Laguna",
+    "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg",
     "badgeImage": "insignias/insignia-09.svg",
     "galleryImages": [
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_24.jpg",
-        "alt": "Semana Santa La Laguna 24.jpg",
-        "credit": "Entrada triunfal / Domingo de Ramos — Wikimedia Commons; comprobar ficha de autor/licencia"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
+        "alt": "Semana Santa La Laguna 72.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_79.jpg",
-        "alt": "Semana Santa La Laguna 79.jpg",
-        "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
+        "alt": "Semana Santa La Laguna 73.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/CristodeLaLaguna.JPG",
-        "alt": "CristodeLaLaguna.JPG",
-        "credit": "Santísimo Cristo de La Laguna — José1989, licencia indicada en Wikimedia Commons"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
+        "alt": "Semana Santa La Laguna 74.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
       }
     ]
   },
@@ -714,7 +1479,24 @@ window.GAME_LEVELS = [
           "Cofradía del Rescate"
         ],
         "correct": 0,
-        "why": "La Cofradía Penitencial de la Unción y Mortaja de Cristo acompaña ese conjunto procesional."
+        "why": "La Cofradía Penitencial de la Unción y Mortaja de Cristo acompaña ese conjunto procesional.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
+            "alt": "Semana Santa La Laguna 71.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
+            "alt": "Semana Santa La Laguna 72.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
+            "alt": "Semana Santa La Laguna 73.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué advocación acompaña al conjunto de la Unción y Mortaja en la reseña del Viernes Santo?",
@@ -724,7 +1506,24 @@ window.GAME_LEVELS = [
           "La Predilecta"
         ],
         "correct": 0,
-        "why": "El conjunto procesional incluye a Santa María del Mayor Amor."
+        "why": "El conjunto procesional incluye a Santa María del Mayor Amor.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
+            "alt": "Semana Santa La Laguna 74.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
+            "alt": "Semana Santa La Laguna 75.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
+            "alt": "Semana Santa La Laguna 76.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué se entiende por imaginería procesional?",
@@ -734,7 +1533,24 @@ window.GAME_LEVELS = [
           "Pintura de paisajes"
         ],
         "correct": 0,
-        "why": "La imaginería procesional comprende las esculturas religiosas que forman parte de los pasos."
+        "why": "La imaginería procesional comprende las esculturas religiosas que forman parte de los pasos.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
+            "alt": "Semana Santa La Laguna 77.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
+            "alt": "Semana Santa La Laguna 78.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
+            "alt": "Semana Santa La Laguna 79.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué dato es importante incluir al publicar una fotografía de una imagen?",
@@ -744,7 +1560,24 @@ window.GAME_LEVELS = [
           "Ninguno, si aparece en internet"
         ],
         "correct": 0,
-        "why": "Hay que respetar los derechos y condiciones de uso y acreditar al autor."
+        "why": "Hay que respetar los derechos y condiciones de uso y acreditar al autor.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
+            "alt": "Semana Santa La Laguna 80.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
+            "alt": "Semana Santa La Laguna 81.jpg",
+            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
+            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
+          }
+        ]
       },
       {
         "q": "¿Qué debes consultar para conocer horarios e itinerarios actualizados?",
@@ -754,28 +1587,45 @@ window.GAME_LEVELS = [
           "Una publicación sin fecha"
         ],
         "correct": 0,
-        "why": "Los programas oficiales son la referencia para confirmar horarios e itinerarios de cada edición."
+        "why": "Los programas oficiales son la referencia para confirmar horarios e itinerarios de cada edición.",
+        "images": [
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
+            "alt": "Procesión del Silencio La laguna.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
+            "alt": "Procesión del Silencio antigua.jpg",
+            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
+          },
+          {
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
+            "alt": "SantaCenalalagunatenerife.JPG",
+            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
+          }
+        ]
       }
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_79.jpg",
-    "caption": "Semana Santa La Laguna 79",
-    "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
+    "caption": "Semana Santa de San Cristóbal de La Laguna",
+    "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg",
     "badgeImage": "insignias/insignia-10.svg",
     "galleryImages": [
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_79.jpg",
-        "alt": "Semana Santa La Laguna 79.jpg",
-        "credit": "Viernes Santo en La Laguna — Wikimedia Commons; comprobar ficha de autor/licencia"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
+        "alt": "Semana Santa La Laguna 74.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_51.jpg",
-        "alt": "Semana Santa La Laguna 51.jpg",
-        "credit": "Procesión de la Verónica y la Santa Faz — Koppchen, CC BY 3.0"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
+        "alt": "Semana Santa La Laguna 75.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana_Santa_La_Laguna_56.jpg",
-        "alt": "Semana Santa La Laguna 56.jpg",
-        "credit": "Paso del Ecce Homo — Koppchen, CC BY 3.0"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
+        "alt": "Semana Santa La Laguna 76.jpg",
+        "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
       }
     ]
   }

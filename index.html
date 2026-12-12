@@ -4,27 +4,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#100817">
-  <meta name="description" content="Juego cultural de 50 preguntas sobre la Semana Santa de San Cristóbal de La Laguna.">
+  <meta name="description" content="El Mirador Cofrade · El juego · Edición Laguna. 50 preguntas sobre la Semana Santa de San Cristóbal de La Laguna.">
   <title>El Mirador Cofrade · El juego · Edición Laguna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#inicio" aria-label="El Mirador Cofrade, inicio">
-      <span class="brand-mark">✦</span>
-      <span><small>EL JUEGO · EDICIÓN LAGUNA</small><strong>El Mirador Cofrade</strong></span>
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span class="brand-name"><small>EL JUEGO · EDICIÓN LAGUNA</small><strong>El Mirador Cofrade</strong></span>
     </a>
-    <div class="top-stats" aria-label="Tu progreso"><span>✧ <b id="score">0</b> puntos</span><span>🏅 <b id="medals">0</b> insignias</span></div>
+    <div class="top-stats" aria-label="Tu progreso">
+      <span class="stat"><b class="stat-icon">✧</b><span><b id="score">0</b><small>puntos</small></span></span>
+      <span class="stat"><b class="stat-icon">🏅</b><span><b id="medals">0</b><small>insignias</small></span></span>
+    </div>
   </header>
-  <main class="shell">
+
+  <main class="shell" id="inicio">
     <section class="landing" id="landing" aria-labelledby="mainTitle">
       <div class="landing-content">
         <p class="eyebrow">SAN CRISTÓBAL DE LA LAGUNA · TENERIFE</p>
-        <div class="ornament">✦ ━━━━━━━━━ ✦</div>
+        <div class="ornament" aria-hidden="true"><span></span>✦<span></span></div>
         <p class="edition-kicker">EL JUEGO · EDICIÓN LAGUNA</p>
         <h1 id="mainTitle">El Mirador<br><em>Cofrade</em></h1>
         <p class="hero-copy">Un recorrido por la historia, las imágenes, las hermandades y las procesiones de nuestra Semana Santa.</p>
-        <p class="landing-note">50 preguntas · 5 niveles · 5 insignias</p>
+        <p class="landing-note">50 preguntas <i>·</i> 5 niveles <i>·</i> 5 insignias</p>
         <button id="startGame" class="primary-button start-button" type="button">Comenzar <span aria-hidden="true">→</span></button>
         <p class="landing-foot">UNA MIRADA A LA SEMANA SANTA LAGUNERA</p>
       </div>
@@ -35,7 +42,10 @@
         <div><p class="eyebrow">TU CAMINO COFRADE</p><h2>Elige un nivel</h2><p class="muted">Supera cada capítulo con al menos 6 aciertos de 10 y consigue su insignia.</p></div>
         <button class="text-button" id="resetProgress" type="button">Reiniciar progreso</button>
       </section>
-      <section class="overall-progress" aria-label="Avance total"><div class="overall-label"><span>Tu avance</span><strong id="overallProgressText">0 de 5 niveles</strong></div><div class="progress-track"><span id="overallProgressBar"></span></div></section>
+      <section class="overall-progress" aria-label="Avance total">
+        <div class="overall-label"><span>Tu avance</span><strong id="overallProgressText">0 de 5 niveles</strong></div>
+        <div class="progress-track"><span id="overallProgressBar"></span></div>
+      </section>
       <section id="levels" class="levels-grid" aria-label="Niveles del juego"></section>
       <section class="game-panel hidden" id="gamePanel" aria-live="polite">
         <div class="game-head">
@@ -44,17 +54,32 @@
           <div class="progress-track"><span id="progressBar"></span></div>
         </div>
         <div class="question-area">
+          <div id="photoFrame" class="photo-frame hidden">
+            <img id="questionImage" alt="Fotografía cofrade relacionada con la pregunta" loading="eager" decoding="async">
+            <div id="photoFallback" class="photo-fallback hidden">
+              <img src="assets/logo-mirador-cofrade.webp" alt="Logotipo de El Mirador Cofrade">
+              <span>EL MIRADOR COFRADE · EDICIÓN LAGUNA</span>
+            </div>
+            <small class="photo-credit hidden" id="photoCredit"></small>
+          </div>
           <p class="eyebrow" id="category">SEMANA SANTA DE LA LAGUNA</p>
           <h2 id="questionText">Cargando pregunta…</h2>
-          <div id="photoFrame" class="photo-frame hidden"><img id="questionImage" alt="Fotografía cofrade relacionada con la pregunta"><div id="photoFallback" class="photo-fallback"><span>✦</span><b>Fotografía no disponible</b></div><small class="photo-credit" id="photoCredit"></small></div>
-          <div id="answers" class="answers"></div><div id="badgeAward" class="badge-award hidden"></div><div id="feedback" class="feedback hidden"></div>
+          <div id="answers" class="answers"></div>
+          <div id="feedback" class="feedback hidden"></div>
+          <div id="badgeAward" class="badge-award hidden" role="status" aria-live="polite"></div>
           <button id="nextQuestion" class="primary-button hidden" type="button">Continuar →</button>
         </div>
       </section>
-      <section class="about"><p class="eyebrow">APRENDER CON RESPETO</p><h2>Nuestro patrimonio cofrade</h2><p>Este juego está dedicado exclusivamente a la Semana Santa de San Cristóbal de La Laguna. Los horarios y recorridos pueden variar; consulta el programa oficial de cada año.</p><a href="https://hermandadeslalaguna.com/" target="_blank" rel="noopener">Junta de Hermandades y Cofradías de La Laguna ↗</a><a href="https://turismo.aytolalaguna.es/semana-santa/" target="_blank" rel="noopener">Turismo de La Laguna · Semana Santa ↗</a></section>
+      <section class="about">
+        <p class="eyebrow">APRENDER CON RESPETO</p><h2>Nuestro patrimonio cofrade</h2>
+        <p>Este juego está dedicado exclusivamente a la Semana Santa de San Cristóbal de La Laguna. Los horarios y recorridos pueden variar; consulta el programa oficial de cada año.</p>
+        <a href="https://hermandadeslalaguna.com/" target="_blank" rel="noopener">Junta de Hermandades y Cofradías de La Laguna ↗</a>
+        <a href="https://turismo.aytolalaguna.es/semana-santa/" target="_blank" rel="noopener">Turismo de La Laguna · Semana Santa ↗</a>
+      </section>
     </section>
   </main>
   <footer>EL MIRADOR COFRADE <span>·</span> SAN CRISTÓBAL DE LA LAGUNA</footer>
-  <script src="questions.js"></script><script src="app.js"></script>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

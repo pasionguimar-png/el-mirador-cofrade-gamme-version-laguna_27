@@ -299,7 +299,7 @@ window.COFRADE_LEVELS = [
         ],
         "correct": 0,
         "explanation": "La procesión de Nuestro Padre Jesús de la Sentencia va vinculada a María Santísima de la Amargura.",
-        "image": "assets/senor-sentencia.jpg",
+        "image": "assets/senor-sentencia-pregunta.webp",
         "imageAlt": "Nuestro Padre Jesús de la Sentencia, fotografía aportada para El Mirador Cofrade",
         "credit": "Fotografía aportada para este proyecto: Señor de la Sentencia"
       },

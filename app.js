@@ -2,23 +2,230 @@
   "use strict";
   const levels = window.COFRADE_LEVELS || [];
   const $ = (id) => document.getElementById(id);
-  const elements = {score:$("score"),medals:$("medals"),reset:$("resetProgress"),levels:$("levels"),panel:$("gamePanel"),back:$("backToLevels"),levelLabel:$("levelLabel"),questionCount:$("questionCount"),progressBar:$("progressBar"),category:$("category"),questionText:$("questionText"),answers:$("answers"),feedback:$("feedback"),next:$("nextQuestion"),photoFrame:$("photoFrame"),questionImage:$("questionImage"),photoFallback:$("photoFallback"),photoCredit:$("photoCredit"),badgeAward:$("badgeAward"),landing:$("landing"),gameContent:$("gameContent"),start:$("startGame"),overallBar:$("overallProgressBar"),overallText:$("overallProgressText")};
-  const STORAGE_KEY="miradorCofradeProgressV3";
-  let progress=loadProgress(),activeLevel=null,questionIndex=0,answered=false,correctInLevel=0;
-  function loadProgress(){try{const s=JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}");return{score:Number(s.score)||0,completed:Array.isArray(s.completed)?s.completed:[],unlocked:Math.max(1,Number(s.unlocked)||1)}}catch(_){return{score:0,completed:[],unlocked:1}}}
-  function saveProgress(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(progress))}catch(_){}}
-  function escapeHTML(v){return String(v).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-  function updateStats(){elements.score.textContent=progress.score;elements.medals.textContent=progress.completed.length;if(elements.overallBar)elements.overallBar.style.width=`${progress.completed.length/levels.length*100}%`;if(elements.overallText)elements.overallText.textContent=`${progress.completed.length} de ${levels.length} niveles`}
-  function renderLevels(){elements.levels.innerHTML="";levels.forEach(level=>{const unlocked=level.id<=progress.unlocked||progress.completed.includes(level.id),completed=progress.completed.includes(level.id),card=document.createElement("button");card.type="button";card.className="level-card";card.disabled=!unlocked;card.innerHTML=`<span class="level-number">${String(level.id).padStart(2,"0")}</span><span class="level-content"><strong>${escapeHTML(level.title)}</strong><small>${escapeHTML(level.description)}</small>${completed&&level.badge?`<img class="level-badge-mini" src="${escapeHTML(level.badge.image)}" alt="${escapeHTML(level.badge.name)}">`:""}</span><span class="level-status">${completed?"✦":unlocked?"→":"🔒"}</span>`;card.addEventListener("click",()=>startLevel(level.id));elements.levels.appendChild(card)});updateStats()}
-  function startLevel(id){activeLevel=levels.find(l=>l.id===id);if(!activeLevel)return;questionIndex=0;correctInLevel=0;answered=false;elements.panel.classList.remove("hidden");elements.levels.classList.add("hidden");document.querySelector(".intro-row").classList.add("hidden");document.querySelector(".overall-progress").classList.add("hidden");renderQuestion();elements.panel.scrollIntoView({behavior:"smooth",block:"start"})}
-  function renderQuestion(){const q=activeLevel.questions[questionIndex];answered=false;elements.levelLabel.textContent=`Nivel ${activeLevel.id}: ${activeLevel.title}`;elements.questionCount.textContent=`Pregunta ${questionIndex+1}/${activeLevel.questions.length}`;elements.progressBar.style.width=`${questionIndex/activeLevel.questions.length*100}%`;elements.category.textContent=q.category||"SEMANA SANTA DE LA LAGUNA";elements.questionText.textContent=q.question;elements.answers.innerHTML="";elements.feedback.className="feedback hidden";elements.feedback.textContent="";elements.next.classList.add("hidden");elements.next.textContent=questionIndex===activeLevel.questions.length-1?"Terminar nivel →":"Continuar →";
-    if(q.image){elements.photoFrame.classList.remove("hidden");elements.questionImage.src=q.image;elements.questionImage.alt=q.imageAlt||"Imagen relacionada con la pregunta";elements.questionImage.classList.remove("hidden");elements.photoFallback.classList.add("hidden");if(q.credit&&q.sourceUrl){elements.photoCredit.innerHTML=`${escapeHTML(q.credit)} · <a href="${escapeHTML(q.sourceUrl)}" target="_blank" rel="noopener">fuente</a> · <a href="${escapeHTML(q.licenseUrl||"https://creativecommons.org/licenses/by/3.0/")}" target="_blank" rel="noopener">licencia</a>`;elements.photoCredit.classList.remove("hidden")}else{elements.photoCredit.textContent=q.credit||"";elements.photoCredit.classList.toggle("hidden",!q.credit)}elements.questionImage.onerror=()=>{elements.questionImage.classList.add("hidden");elements.photoFallback.classList.remove("hidden")}}else{elements.photoFrame.classList.add("hidden");elements.questionImage.removeAttribute("src");elements.photoCredit.textContent=""}
-    elements.badgeAward.classList.add("hidden");q.answers.forEach((answer,i)=>{const b=document.createElement("button");b.type="button";b.className="answer-button";b.textContent=answer;b.addEventListener("click",()=>chooseAnswer(i));elements.answers.appendChild(b)})}
-  function chooseAnswer(index){if(answered)return;answered=true;const q=activeLevel.questions[questionIndex],buttons=[...elements.answers.querySelectorAll("button")];buttons.forEach((b,i)=>{b.disabled=true;if(i===q.correct)b.classList.add("correct");if(i===index&&index!==q.correct)b.classList.add("incorrect")});if(index===q.correct){correctInLevel++;progress.score+=10;elements.feedback.textContent=`¡Correcto! ${q.explanation||""}`;elements.feedback.className="feedback correct-feedback"}else{elements.feedback.textContent=`No es esa respuesta. ${q.explanation||""}`;elements.feedback.className="feedback incorrect-feedback"}saveProgress();updateStats();elements.progressBar.style.width=`${(questionIndex+1)/activeLevel.questions.length*100}%`;elements.next.classList.remove("hidden")}
-  function nextQuestion(){if(!answered)return;if(questionIndex<activeLevel.questions.length-1){questionIndex++;renderQuestion()}else finishLevel()}
-  function finishLevel(){const passed=correctInLevel>=Math.ceil(activeLevel.questions.length*.6);if(passed){if(!progress.completed.includes(activeLevel.id))progress.completed.push(activeLevel.id);progress.unlocked=Math.max(progress.unlocked,Math.min(levels.length,activeLevel.id+1));saveProgress()}elements.questionText.textContent=passed?"¡Nivel superado!":"¡Buen intento!";elements.category.textContent="RESULTADO DEL NIVEL";elements.answers.innerHTML="";elements.photoFrame.classList.add("hidden");elements.feedback.textContent=passed?`Has acertado ${correctInLevel} de ${activeLevel.questions.length}. ¡Has conseguido la insignia y desbloqueado el siguiente nivel!`:`Has acertado ${correctInLevel} de ${activeLevel.questions.length}. Necesitas al menos 6 aciertos para conseguir la insignia. Puedes intentarlo de nuevo.`;elements.feedback.className=`feedback ${passed?"correct-feedback":"incorrect-feedback"}`;elements.next.classList.add("hidden");elements.badgeAward.classList.toggle("hidden",!passed);if(passed&&activeLevel.badge){elements.badgeAward.innerHTML=`<p class="badge-kicker">INSIGNIA COFRADE CONSEGUIDA</p><img src="${escapeHTML(activeLevel.badge.image)}" alt="${escapeHTML(activeLevel.badge.name)}"><h3>${escapeHTML(activeLevel.badge.name)}</h3><p>${escapeHTML(activeLevel.badge.description||"Has superado este nivel.")}</p><span class="badge-ribbon">NIVEL ${activeLevel.id} SUPERADO</span>`}else elements.badgeAward.innerHTML="";const b=document.createElement("button");b.type="button";b.className="primary-button";b.textContent=passed&&activeLevel.id<levels.length?"Continuar al siguiente nivel →":"Volver a los niveles";b.addEventListener("click",backToLevels);elements.answers.appendChild(b);updateStats()}
-  function backToLevels(){activeLevel=null;elements.panel.classList.add("hidden");elements.badgeAward.classList.add("hidden");elements.levels.classList.remove("hidden");document.querySelector(".intro-row").classList.remove("hidden");document.querySelector(".overall-progress").classList.remove("hidden");renderLevels();window.scrollTo({top:0,behavior:"smooth"})}
-  function resetProgress(){if(!window.confirm("¿Seguro que quieres reiniciar todos tus puntos, insignias y niveles desbloqueados?"))return;progress={score:0,completed:[],unlocked:1};saveProgress();if(activeLevel)backToLevels();else renderLevels()}
-  if(!elements.levels||!elements.panel||!elements.answers||levels.length!==5||levels.some(l=>l.questions.length!==10)){console.error("No se han cargado los cinco niveles de diez preguntas.");return}
-  elements.start.addEventListener("click",()=>{elements.landing.classList.add("hidden");elements.gameContent.classList.remove("hidden");renderLevels();window.scrollTo({top:0,behavior:"smooth"})});elements.next.addEventListener("click",nextQuestion);elements.back.addEventListener("click",backToLevels);elements.reset.addEventListener("click",resetProgress);updateStats();
+  const el = {
+    score:$("score"), medals:$("medals"), reset:$("resetProgress"), levels:$("levels"),
+    panel:$("gamePanel"), back:$("backToLevels"), levelLabel:$("levelLabel"),
+    questionCount:$("questionCount"), progressBar:$("progressBar"), category:$("category"),
+    questionText:$("questionText"), answers:$("answers"), feedback:$("feedback"),
+    next:$("nextQuestion"), photoFrame:$("photoFrame"), questionImage:$("questionImage"),
+    photoFallback:$("photoFallback"), photoCredit:$("photoCredit"), badgeAward:$("badgeAward"),
+    landing:$("landing"), gameContent:$("gameContent"), start:$("startGame"),
+    overallBar:$("overallProgressBar"), overallText:$("overallProgressText")
+  };
+  const STORAGE_KEY = "miradorCofradeProgressV3";
+  let progress = loadProgress();
+  let activeLevel = null;
+  let questionIndex = 0;
+  let answered = false;
+  let correctInLevel = 0;
+
+  function loadProgress() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      return { score:Number(saved.score)||0, completed:Array.isArray(saved.completed)?saved.completed:[], unlocked:Math.max(1,Number(saved.unlocked)||1) };
+    } catch (_) { return {score:0,completed:[],unlocked:1}; }
+  }
+  function saveProgress() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(progress)); } catch (_) {} }
+  function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+  }
+  function updateStats() {
+    el.score.textContent = progress.score;
+    el.medals.textContent = progress.completed.length;
+    el.overallBar.style.width = `${progress.completed.length / levels.length * 100}%`;
+    el.overallText.textContent = `${progress.completed.length} de ${levels.length} niveles`;
+  }
+  function renderLevels() {
+    el.levels.innerHTML = "";
+    levels.forEach(level => {
+      const unlocked = level.id <= progress.unlocked || progress.completed.includes(level.id);
+      const completed = progress.completed.includes(level.id);
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = "level-card";
+      card.disabled = !unlocked;
+      card.innerHTML = `
+        <span class="level-number">${String(level.id).padStart(2,"0")}</span>
+        <span class="level-content">
+          <strong>${escapeHTML(level.title)}</strong>
+          <small>${escapeHTML(level.description)}</small>
+          ${completed && level.badge ? `<img class="level-badge-mini" src="${escapeHTML(level.badge.image)}" alt="Insignia conseguida: ${escapeHTML(level.badge.name)}">` : ""}
+        </span>
+        <span class="level-status">${completed ? "✦" : unlocked ? "→" : "🔒"}</span>`;
+      const badgeImg = card.querySelector(".level-badge-mini");
+      if (badgeImg) badgeImg.onerror = () => { badgeImg.replaceWith(document.createTextNode("✦ Insignia conseguida")); };
+      card.addEventListener("click", () => startLevel(level.id));
+      el.levels.appendChild(card);
+    });
+    updateStats();
+  }
+  function startLevel(id) {
+    activeLevel = levels.find(level => level.id === id);
+    if (!activeLevel) return;
+    questionIndex = 0; correctInLevel = 0; answered = false;
+    el.panel.classList.remove("hidden");
+    el.levels.classList.add("hidden");
+    document.querySelector(".intro-row").classList.add("hidden");
+    document.querySelector(".overall-progress").classList.add("hidden");
+    renderQuestion();
+    el.panel.scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  function showLogoFallback() {
+    el.questionImage.classList.add("hidden");
+    el.photoFallback.classList.remove("hidden");
+    el.photoFrame.classList.remove("hidden");
+    el.photoCredit.classList.add("hidden");
+  }
+  function renderQuestion() {
+    const q = activeLevel.questions[questionIndex];
+    answered = false;
+    el.levelLabel.textContent = `Nivel ${activeLevel.id}: ${activeLevel.title}`;
+    el.questionCount.textContent = `Pregunta ${questionIndex+1}/${activeLevel.questions.length}`;
+    el.progressBar.style.width = `${questionIndex / activeLevel.questions.length * 100}%`;
+    el.category.textContent = q.category || "SEMANA SANTA DE LA LAGUNA";
+    el.questionText.textContent = q.question;
+    el.answers.innerHTML = "";
+    el.feedback.className = "feedback hidden";
+    el.feedback.textContent = "";
+    el.next.classList.add("hidden");
+    el.next.textContent = questionIndex === activeLevel.questions.length-1 ? "Terminar nivel →" : "Continuar →";
+    el.badgeAward.classList.add("hidden");
+    el.badgeAward.innerHTML = "";
+    el.photoFrame.classList.remove("hidden");
+    el.questionImage.removeAttribute("src");
+    el.questionImage.classList.add("hidden");
+    el.photoFallback.classList.add("hidden");
+    el.photoCredit.classList.add("hidden");
+    el.photoCredit.textContent = "";
+
+    if (q.image) {
+      el.questionImage.alt = q.imageAlt || "Fotografía de la Semana Santa de San Cristóbal de La Laguna";
+      el.questionImage.onload = () => { el.questionImage.classList.remove("hidden"); el.photoFallback.classList.add("hidden"); };
+      el.questionImage.onerror = showLogoFallback;
+      el.questionImage.src = q.image;
+      if (q.credit && q.sourceUrl) {
+        el.photoCredit.innerHTML = `${escapeHTML(q.credit)} · <a href="${escapeHTML(q.sourceUrl)}" target="_blank" rel="noopener">fuente</a> · <a href="${escapeHTML(q.licenseUrl || "https://creativecommons.org/licenses/by/3.0/")}" target="_blank" rel="noopener">licencia</a>`;
+        el.photoCredit.classList.remove("hidden");
+      } else if (q.credit) {
+        el.photoCredit.textContent = q.credit;
+        el.photoCredit.classList.remove("hidden");
+      }
+    } else {
+      // Si la pregunta no lleva fotografía, el logotipo oficial ocupa su lugar.
+      showLogoFallback();
+    }
+
+    q.answers.forEach((answer,index) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "answer-button";
+      button.textContent = answer;
+      button.addEventListener("click", () => chooseAnswer(index));
+      el.answers.appendChild(button);
+    });
+  }
+  function chooseAnswer(index) {
+    if (answered) return;
+    answered = true;
+    const q = activeLevel.questions[questionIndex];
+    const buttons = [...el.answers.querySelectorAll("button")];
+    buttons.forEach((button,i) => {
+      button.disabled = true;
+      if (i === q.correct) button.classList.add("correct");
+      if (i === index && index !== q.correct) button.classList.add("incorrect");
+    });
+    if (index === q.correct) {
+      correctInLevel++;
+      progress.score += 10;
+      el.feedback.textContent = `¡Correcto! ${q.explanation || ""}`;
+      el.feedback.className = "feedback correct-feedback";
+    } else {
+      el.feedback.textContent = `No es esa respuesta. ${q.explanation || ""}`;
+      el.feedback.className = "feedback incorrect-feedback";
+    }
+    saveProgress(); updateStats();
+    el.progressBar.style.width = `${(questionIndex+1) / activeLevel.questions.length * 100}%`;
+    el.next.classList.remove("hidden");
+  }
+  function nextQuestion() {
+    if (!answered) return;
+    if (questionIndex < activeLevel.questions.length-1) { questionIndex++; renderQuestion(); }
+    else finishLevel();
+  }
+  function buildBadge(level) {
+    const badge = level.badge;
+    el.badgeAward.innerHTML = `
+      <p class="badge-kicker">✦ INSIGNIA COFRADE CONSEGUIDA ✦</p>
+      <img src="${escapeHTML(badge.image)}" alt="${escapeHTML(badge.name)}">
+      <h3>${escapeHTML(badge.name)}</h3>
+      <p>${escapeHTML(badge.description || "Has superado este nivel.")}</p>
+      <span class="badge-ribbon">NIVEL ${level.id} SUPERADO</span>`;
+    const img = el.badgeAward.querySelector("img");
+    img.onerror = () => {
+      const fallback = document.createElement("div");
+      fallback.className = "badge-fallback";
+      fallback.textContent = "✦";
+      img.replaceWith(fallback);
+    };
+    el.badgeAward.classList.remove("hidden");
+  }
+  function finishLevel() {
+    const passed = correctInLevel >= 6;
+    if (passed) {
+      if (!progress.completed.includes(activeLevel.id)) progress.completed.push(activeLevel.id);
+      progress.unlocked = Math.max(progress.unlocked, Math.min(levels.length, activeLevel.id+1));
+      saveProgress();
+    }
+    el.questionText.textContent = passed ? "¡Nivel superado!" : "¡Sigue intentándolo!";
+    el.category.textContent = "RESULTADO DEL NIVEL";
+    el.answers.innerHTML = "";
+    el.photoFrame.classList.add("hidden");
+    el.feedback.textContent = passed
+      ? `Has acertado ${correctInLevel} de 10 preguntas. La insignia ya forma parte de tu colección y el siguiente nivel está desbloqueado.`
+      : `Has acertado ${correctInLevel} de 10 preguntas. Necesitas al menos 6 aciertos para conseguir la insignia. Puedes repetir este nivel.`;
+    el.feedback.className = `feedback ${passed ? "correct-feedback" : "incorrect-feedback"}`;
+    el.next.classList.add("hidden");
+    if (passed && activeLevel.badge) buildBadge(activeLevel);
+    else { el.badgeAward.classList.add("hidden"); el.badgeAward.innerHTML = ""; }
+
+    const action = document.createElement("button");
+    action.type = "button";
+    action.className = "primary-button";
+    action.textContent = passed ? (activeLevel.id < levels.length ? "Ver siguiente nivel →" : "Volver a los niveles") : "Repetir este nivel ↻";
+    action.addEventListener("click", () => passed ? backToLevels() : startLevel(activeLevel.id));
+    el.answers.appendChild(action);
+    updateStats();
+    // Lleva el resultado y la insignia al centro de la pantalla en móviles.
+    (passed ? el.badgeAward : el.feedback).scrollIntoView({behavior:"smooth",block:"center"});
+  }
+  function backToLevels() {
+    activeLevel = null;
+    el.panel.classList.add("hidden");
+    el.badgeAward.classList.add("hidden");
+    el.levels.classList.remove("hidden");
+    document.querySelector(".intro-row").classList.remove("hidden");
+    document.querySelector(".overall-progress").classList.remove("hidden");
+    renderLevels();
+    window.scrollTo({top:0,behavior:"smooth"});
+  }
+  function resetProgress() {
+    if (!window.confirm("¿Seguro que quieres reiniciar todos tus puntos, insignias y niveles desbloqueados?")) return;
+    progress = {score:0,completed:[],unlocked:1};
+    saveProgress();
+    if (activeLevel) backToLevels(); else renderLevels();
+  }
+  if (!el.levels || !el.panel || !el.answers || levels.length !== 5 || levels.some(level => level.questions.length !== 10 || !level.badge || !level.badge.image)) {
+    console.error("El Mirador Cofrade: se necesitan cinco niveles, diez preguntas y una insignia por nivel.");
+    return;
+  }
+  el.start.addEventListener("click", () => {
+    el.landing.classList.add("hidden");
+    el.gameContent.classList.remove("hidden");
+    renderLevels();
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+  el.next.addEventListener("click", nextQuestion);
+  el.back.addEventListener("click", backToLevels);
+  el.reset.addEventListener("click", resetProgress);
+  updateStats();
 })();

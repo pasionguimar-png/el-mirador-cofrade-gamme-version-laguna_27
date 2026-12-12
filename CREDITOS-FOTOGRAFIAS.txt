@@ -41,3 +41,11 @@ Licencia: https://creativecommons.org/licenses/by/3.0/
 
 6) Señor de la Sentencia
 Fotografía aportada por la persona responsable del proyecto y utilizada como fondo de portada y en una pregunta relacionada.
+
+7) Logotipo «El Mirador Cofrade»
+Imagen aportada por la persona responsable del proyecto. Se utiliza como imagen de apoyo en las preguntas que no incluyen fotografía.
+
+
+RECURSOS GRÁFICOS APORTADOS PARA ESTA EDICIÓN
+- Fotografía de Nuestro Padre Jesús de la Sentencia: imagen facilitada por la persona responsable del proyecto; optimizada en WebP para portada y pregunta.
+- Logotipo MC / El Mirador Cofrade: imagen facilitada por la persona responsable del proyecto; optimizada en WebP para preguntas sin fotografía.

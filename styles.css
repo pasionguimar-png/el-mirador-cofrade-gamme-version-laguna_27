@@ -11,7 +11,46 @@
 .photo img{object-position:center}
 @media(max-width:520px){.gallery-item{width:30%;min-width:92px}.gallery-item img{height:82px}.gallery-item figcaption{font-size:7px}}
 
-/* Animación de desbloqueo de insignias */
-.badge-unlock .badge-art{animation:badge-pop .65s cubic-bezier(.2,.8,.2,1) both;filter:drop-shadow(0 0 12px #d8b87988)}
-@keyframes badge-pop{0%{transform:scale(.35) rotate(-18deg);opacity:0}70%{transform:scale(1.12) rotate(5deg);opacity:1}100%{transform:scale(1) rotate(0);opacity:1}}
-.earned-summary{color:var(--gold);font-size:13px;letter-spacing:1px;margin:-8px 0 20px}
+/* Portada fotográfica y galería interactiva por pregunta */
+.welcome{min-height:690px;isolation:isolate;overflow:hidden;padding:0;justify-content:center}
+.cover-photo{position:absolute;inset:0;z-index:-2;background:#100d17}
+.cover-photo img{width:100%;height:100%;object-fit:cover;object-position:center 42%;opacity:.62}
+.cover-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,15,24,.98) 0%,rgba(18,15,24,.82) 48%,rgba(18,15,24,.2) 100%),linear-gradient(0deg,#191622 0%,transparent 35%)}
+.welcome-content{position:relative;z-index:1;max-width:620px;padding:70px 0}
+.welcome h1{font-size:clamp(64px,10vw,112px);margin:18px 0 20px;text-shadow:0 3px 24px #0008}
+.welcome .intro{color:#f0e8dc;max-width:510px}
+.welcome-pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 25px}
+.welcome-pills span{border:1px solid #d8b87977;border-radius:30px;padding:7px 12px;color:#f2dfbd;font-size:10px;letter-spacing:.7px;background:#19162277}
+.welcome-mark{z-index:1;right:4%;top:auto;bottom:15%;border-color:#d8b87966;color:#d8b87955}
+.question-gallery{margin:0 0 20px}
+.question-gallery .photo{height:clamp(210px,34vw,330px);margin:0;position:relative;background:#110e18;border:1px solid #d8b87977;border-radius:4px;overflow:hidden}
+.question-gallery .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.question-gallery .photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:9px 12px;background:linear-gradient(transparent,#09070ddd);font-size:9px;color:#fff;line-height:1.4}
+.gallery-controls{display:flex;justify-content:center;align-items:center;gap:22px;margin-top:9px;color:var(--gold);font-size:10px;letter-spacing:1px}
+.gallery-controls button{width:30px;height:28px;border:1px solid #d8b87977;background:#d8b87912;color:var(--gold);font-size:22px;line-height:1;cursor:pointer;border-radius:2px}
+.gallery-controls button:hover{background:#d8b879;color:#191622}
+.photo-dots{display:flex;justify-content:center;gap:6px;margin-top:8px}
+.photo-dot{width:6px;height:6px;padding:0;border:0;border-radius:50%;background:#766b7b;cursor:pointer}
+.photo-dot.active{background:var(--gold);transform:scale(1.35)}
+.card h3{margin-top:20px}
+.gallery-item img{background:#17131e}
+@media(max-width:700px){.welcome{min-height:650px}.welcome-content{padding:55px 0}.cover-shade{background:linear-gradient(90deg,rgba(18,15,24,.93),rgba(18,15,24,.58)),linear-gradient(0deg,#191622 0%,transparent 50%)}.welcome-mark{width:112px;height:112px;right:2%;bottom:8%;top:auto;font-size:45px}.welcome-mark small{font-size:6px}.question-gallery .photo{height:230px}}
+
+
+/* Galería de fotografías por pregunta */
+.question-gallery{margin:18px 0 22px;border:1px solid #d8b87955;background:#17141e;border-radius:8px;overflow:hidden}
+.gallery-stage{height:clamp(210px,42vw,390px);position:relative;display:flex;align-items:center;justify-content:center;background:#100e15}
+.gallery-stage img{width:100%;height:100%;object-fit:cover;display:block}
+.gallery-arrow{position:absolute;z-index:2;top:50%;transform:translateY(-50%);width:38px;height:38px;border:1px solid #d8b87999;border-radius:50%;background:#191622dd;color:#f6efe5;font-size:28px;line-height:1;cursor:pointer}
+#photoPrev{left:12px}#photoNext{right:12px}
+.gallery-caption{display:flex;justify-content:space-between;gap:12px;padding:9px 13px;color:#c9bdab;font-size:10px;line-height:1.4}
+.photo-dots{display:flex;justify-content:center;gap:7px;padding:0 12px 12px}
+.photo-dot{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:#766b70;cursor:pointer}
+.photo-dot.active{background:#d8b879;transform:scale(1.25)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
+.gallery-item{margin:0}.gallery-item img{width:100%;height:150px;object-fit:cover;border-radius:5px}
+.gallery-item figcaption{font-size:10px;color:#b9b0c0;margin-top:6px}
+.welcome{isolation:isolate;overflow:hidden}
+.welcome:before{content:"";position:absolute;z-index:-1;inset:0 -5vw;background:linear-gradient(90deg,rgba(25,22,34,.97) 0%,rgba(25,22,34,.82) 48%,rgba(25,22,34,.28) 100%),url("https://www.webtenerife.com/elblog/wp-content/uploads/2019/04/Semana-Santa-La-Laguna.jpg") center 38%/cover no-repeat;opacity:.95}
+.welcome-mark{color:#d8b879}
+@media(max-width:680px){.welcome:before{background:linear-gradient(90deg,rgba(25,22,34,.91),rgba(25,22,34,.55)),url("https://www.webtenerife.com/elblog/wp-content/uploads/2019/04/Semana-Santa-La-Laguna.jpg") center/cover no-repeat}.gallery-stage{height:250px}.gallery-arrow{width:34px;height:34px}}

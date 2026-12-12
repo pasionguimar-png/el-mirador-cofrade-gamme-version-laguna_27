@@ -1,1631 +1,771 @@
-window.GAME_LEVELS = [
+window.COFRADE_LEVELS = [
   {
-    "title": "La historia cofrade",
-    "category": "HISTORIA",
-    "badge": "Insignia de la historia",
+    "id": 1,
+    "title": "Primeros pasos cofrades",
+    "description": "Conceptos básicos de la Semana Santa",
     "questions": [
       {
-        "q": "¿En qué año se creó la Junta de Hermandades y Cofradías de La Laguna?",
-        "a": [
-          "1927",
-          "1953",
-          "1975"
+        "category": "Nivel 1 · Primeros pasos cofrades",
+        "question": "¿Qué recuerda principalmente la Semana Santa cristiana?",
+        "answers": [
+          "Tradiciones agrícolas",
+          "La pasión, muerte y resurrección de Jesús",
+          "La llegada del verano"
         ],
         "correct": 1,
-        "why": "La Junta de Hermandades y Cofradías se constituyó el 2 de enero de 1953.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
-            "alt": "Semana Santa La Laguna 71.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
-            "alt": "Semana Santa La Laguna 72.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
-            "alt": "Semana Santa La Laguna 73.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
-          }
-        ]
+        "explanation": "La Semana Santa conmemora los acontecimientos centrales de la pasión, muerte y resurrección de Jesús.",
+        "image": "assets/fotos/pregunta-01.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 1",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué institución coordina las hermandades y cofradías penitenciales de la ciudad?",
-        "a": [
-          "La Junta de Hermandades y Cofradías",
-          "El Cabildo",
-          "La Universidad"
-        ],
-        "correct": 0,
-        "why": "La Junta de Hermandades y Cofradías reúne y coordina las corporaciones de la Semana Santa lagunera.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
-            "alt": "Semana Santa La Laguna 74.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
-            "alt": "Semana Santa La Laguna 75.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
-            "alt": "Semana Santa La Laguna 76.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
-          }
-        ]
-      },
-      {
-        "q": "¿En qué isla se encuentra San Cristóbal de La Laguna?",
-        "a": [
-          "La Palma",
-          "Tenerife",
-          "Gran Canaria"
+        "category": "Nivel 1 · Primeros pasos cofrades",
+        "question": "¿Cómo se llama el periodo de preparación de cuarenta días antes de la Semana Santa?",
+        "answers": [
+          "Adviento",
+          "Cuaresma",
+          "Pentecostés"
         ],
         "correct": 1,
-        "why": "La Laguna está situada en Tenerife.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
-            "alt": "Semana Santa La Laguna 77.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
-            "alt": "Semana Santa La Laguna 78.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
-            "alt": "Semana Santa La Laguna 79.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
-          }
-        ]
+        "explanation": "La Cuaresma es el tiempo de preparación que precede a la Semana Santa.",
+        "image": "assets/fotos/pregunta-02.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 2",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué distingue especialmente a la Semana Santa lagunera?",
-        "a": [
-          "Su patrimonio histórico-artístico",
-          "Los desfiles de carrozas",
-          "Las carreras populares"
-        ],
-        "correct": 0,
-        "why": "La imaginería, los templos históricos y las corporaciones forman parte de su identidad.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
-            "alt": "Semana Santa La Laguna 80.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
-            "alt": "Semana Santa La Laguna 81.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
-            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
-          }
-        ]
-      },
-      {
-        "q": "¿En qué zona se desarrolla buena parte de sus recorridos procesionales?",
-        "a": [
-          "En el casco histórico",
-          "En el puerto",
-          "En el Parque Nacional del Teide"
-        ],
-        "correct": 0,
-        "why": "El casco histórico es uno de los escenarios principales de las procesiones.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
-            "alt": "Procesión del Silencio La laguna.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
-            "alt": "Procesión del Silencio antigua.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-            "alt": "SantaCenalalagunatenerife.JPG",
-            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
-          }
-        ]
-      }
-    ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
-    "caption": "Semana Santa de San Cristóbal de La Laguna",
-    "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg",
-    "badgeImage": "insignias/insignia-01.svg",
-    "galleryImages": [
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
-        "alt": "Semana Santa La Laguna 71.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
-        "alt": "Semana Santa La Laguna 72.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
-        "alt": "Semana Santa La Laguna 73.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
-      }
-    ]
-  },
-  {
-    "title": "El Cristo de La Laguna",
-    "category": "EL CRISTO",
-    "badge": "Medalla del Santísimo Cristo",
-    "questions": [
-      {
-        "q": "¿Dónde se venera el Santísimo Cristo de La Laguna?",
-        "a": [
-          "Real Santuario del Cristo",
-          "Catedral de Santa Ana",
-          "Basílica de Candelaria"
-        ],
-        "correct": 0,
-        "why": "Su sede es el Real Santuario del Santísimo Cristo de La Laguna.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
-            "alt": "Semana Santa La Laguna 71.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
-            "alt": "Semana Santa La Laguna 72.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
-            "alt": "Semana Santa La Laguna 73.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
-          }
-        ]
-      },
-      {
-        "q": "¿En qué jornada tiene lugar la tradicional Procesión de Madrugada del Cristo?",
-        "a": [
+        "category": "Nivel 1 · Primeros pasos cofrades",
+        "question": "¿Qué día comienza la Semana Santa?",
+        "answers": [
           "Domingo de Ramos",
           "Jueves Santo",
           "Viernes Santo"
         ],
-        "correct": 2,
-        "why": "La Procesión de Madrugada del Cristo de La Laguna se celebra tradicionalmente el Viernes Santo.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
-            "alt": "Semana Santa La Laguna 74.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
-            "alt": "Semana Santa La Laguna 75.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
-            "alt": "Semana Santa La Laguna 76.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
-          }
-        ]
+        "correct": 0,
+        "explanation": "La Semana Santa comienza con el Domingo de Ramos.",
+        "image": "assets/fotos/pregunta-03.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 3",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué canto tradicional acompaña parte del recorrido de Madrugada?",
-        "a": [
-          "Malagueñas",
-          "Isa marinera",
-          "Folías de carnaval"
+        "category": "Nivel 1 · Primeros pasos cofrades",
+        "question": "¿Qué se conmemora el Domingo de Ramos?",
+        "answers": [
+          "La entrada de Jesús en Jerusalén",
+          "La Última Cena",
+          "La Resurrección"
         ],
         "correct": 0,
-        "why": "Las malagueñas forman parte de la tradición musical asociada a este recorrido.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
-            "alt": "Semana Santa La Laguna 77.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
-            "alt": "Semana Santa La Laguna 78.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
-            "alt": "Semana Santa La Laguna 79.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
-          }
-        ]
+        "explanation": "El Domingo de Ramos recuerda la entrada de Jesús en Jerusalén.",
+        "image": "assets/fotos/pregunta-04.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 4",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Desde qué templo parte el Cristo en la Procesión de Madrugada?",
-        "a": [
-          "Real Santuario del Cristo",
-          "Parroquia de San Juan",
-          "Iglesia de Santo Domingo"
-        ],
-        "correct": 0,
-        "why": "La salida se realiza desde el Real Santuario.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
-            "alt": "Semana Santa La Laguna 80.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
-            "alt": "Semana Santa La Laguna 81.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
-            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
-          }
-        ]
-      },
-      {
-        "q": "¿Qué representa el Cristo para la ciudad?",
-        "a": [
-          "Una devoción histórica y emblemática",
-          "Una imagen de carnaval",
-          "Un símbolo deportivo"
-        ],
-        "correct": 0,
-        "why": "Es una de las devociones más arraigadas y reconocibles de La Laguna.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
-            "alt": "Procesión del Silencio La laguna.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
-            "alt": "Procesión del Silencio antigua.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-            "alt": "SantaCenalalagunatenerife.JPG",
-            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
-          }
-        ]
-      }
-    ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
-    "caption": "Semana Santa de San Cristóbal de La Laguna",
-    "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg",
-    "badgeImage": "insignias/insignia-02.svg",
-    "galleryImages": [
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
-        "alt": "Semana Santa La Laguna 73.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
-        "alt": "Semana Santa La Laguna 74.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
-        "alt": "Semana Santa La Laguna 75.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
-      }
-    ]
-  },
-  {
-    "title": "La Cofradía de las Caídas",
-    "category": "COFRADÍAS",
-    "badge": "Cruz de las Caídas",
-    "questions": [
-      {
-        "q": "¿En qué parroquia tiene su sede la Cofradía del Santísimo Cristo de las Caídas?",
-        "a": [
-          "San Juan Bautista",
-          "San Benito Abad",
-          "La Concepción"
-        ],
-        "correct": 0,
-        "why": "La sede de la cofradía se encuentra en la Parroquia de San Juan Bautista.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
-            "alt": "Semana Santa La Laguna 71.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
-            "alt": "Semana Santa La Laguna 72.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
-            "alt": "Semana Santa La Laguna 73.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
-          }
-        ]
-      },
-      {
-        "q": "¿En qué año se fundó esta cofradía?",
-        "a": [
-          "1927",
-          "1955",
-          "1968"
+        "category": "Nivel 1 · Primeros pasos cofrades",
+        "question": "¿Cómo se llama el conjunto de actos y procesiones de una hermandad?",
+        "answers": [
+          "Estación meteorológica",
+          "Estación de penitencia",
+          "Cabildo insular"
         ],
         "correct": 1,
-        "why": "La Cofradía del Santísimo Cristo de las Caídas se fundó el 27 de septiembre de 1955.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
-            "alt": "Semana Santa La Laguna 74.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
-            "alt": "Semana Santa La Laguna 75.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
-            "alt": "Semana Santa La Laguna 76.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
-          }
-        ]
-      },
+        "explanation": "La estación de penitencia es el recorrido procesional de una cofradía.",
+        "image": "assets/fotos/pregunta-05.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 5",
+        "credit": "Añadir autor y licencia de la fotografía"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "La Laguna y sus templos",
+    "description": "Patrimonio religioso de la ciudad",
+    "questions": [
       {
-        "q": "¿Qué día procesiona el paso según la reseña histórica de la Junta?",
-        "a": [
-          "Domingo de Ramos",
-          "Martes Santo",
-          "Sábado Santo"
-        ],
-        "correct": 0,
-        "why": "La reseña histórica indica que desde comienzos de los años sesenta procesiona en la tarde del Domingo de Ramos.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
-            "alt": "Semana Santa La Laguna 77.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
-            "alt": "Semana Santa La Laguna 78.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
-            "alt": "Semana Santa La Laguna 79.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
-          }
-        ]
-      },
-      {
-        "q": "¿En qué año fue realizado el grupo escultórico del paso?",
-        "a": [
-          "1933",
-          "1953",
-          "1973"
+        "category": "Nivel 2 · La Laguna y sus templos",
+        "question": "¿En qué isla canaria se encuentra San Cristóbal de La Laguna?",
+        "answers": [
+          "Gran Canaria",
+          "Tenerife",
+          "La Palma"
         ],
         "correct": 1,
-        "why": "La reseña histórica de la Junta sitúa su realización en 1953.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
-            "alt": "Semana Santa La Laguna 80.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
-            "alt": "Semana Santa La Laguna 81.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
-            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
-          }
-        ]
+        "explanation": "San Cristóbal de La Laguna está en la isla de Tenerife.",
+        "image": "assets/fotos/pregunta-06.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 6",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué tipo de entidad es una cofradía penitencial?",
-        "a": [
-          "Una asociación religiosa vinculada a la devoción y procesiones",
-          "Un grupo deportivo",
-          "Una asociación comercial"
+        "category": "Nivel 2 · La Laguna y sus templos",
+        "question": "¿Qué reconocimiento internacional tiene el casco histórico de La Laguna?",
+        "answers": [
+          "Patrimonio Mundial de la UNESCO",
+          "Reserva de la Biosfera completa",
+          "Patrimonio submarino"
         ],
         "correct": 0,
-        "why": "Las cofradías organizan el culto, la vida corporativa y la participación procesional.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
-            "alt": "Procesión del Silencio La laguna.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
-            "alt": "Procesión del Silencio antigua.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-            "alt": "SantaCenalalagunatenerife.JPG",
-            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
-          }
-        ]
-      }
-    ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
-    "caption": "Semana Santa de San Cristóbal de La Laguna",
-    "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg",
-    "badgeImage": "insignias/insignia-03.svg",
-    "galleryImages": [
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
-        "alt": "Semana Santa La Laguna 75.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
+        "explanation": "El casco histórico de La Laguna fue inscrito en la Lista del Patrimonio Mundial de la UNESCO.",
+        "image": "assets/fotos/pregunta-07.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 7",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
-        "alt": "Semana Santa La Laguna 76.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
+        "category": "Nivel 2 · La Laguna y sus templos",
+        "question": "¿Qué edificio religioso es la catedral de la ciudad?",
+        "answers": [
+          "Catedral de San Cristóbal de La Laguna",
+          "Basílica de Candelaria",
+          "Iglesia de la Concepción de Santa Cruz"
+        ],
+        "correct": 0,
+        "explanation": "La Catedral de San Cristóbal de La Laguna es la sede catedralicia de la diócesis.",
+        "image": "assets/fotos/pregunta-08.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 8",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
-        "alt": "Semana Santa La Laguna 77.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
+        "category": "Nivel 2 · La Laguna y sus templos",
+        "question": "¿Qué templo lagunero es conocido como la Iglesia de la Concepción?",
+        "answers": [
+          "Parroquia de Nuestra Señora de la Concepción",
+          "Santuario del Cristo de Tacoronte",
+          "Basílica de San Juan"
+        ],
+        "correct": 0,
+        "explanation": "La Iglesia de Nuestra Señora de la Concepción es uno de los templos históricos de La Laguna.",
+        "image": "assets/fotos/pregunta-09.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 9",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 2 · La Laguna y sus templos",
+        "question": "¿Qué elemento suele ayudar a identificar un templo histórico?",
+        "answers": [
+          "Su campanario y arquitectura",
+          "Su código postal únicamente",
+          "El color de los coches cercanos"
+        ],
+        "correct": 0,
+        "explanation": "La arquitectura, las torres y los elementos artísticos ayudan a reconocer los templos.",
+        "image": "assets/fotos/pregunta-10.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 10",
+        "credit": "Añadir autor y licencia de la fotografía"
       }
     ]
   },
   {
-    "title": "Las Vírgenes laguneras",
-    "category": "MARIANO",
-    "badge": "Medalla mariana",
+    "id": 3,
+    "title": "Símbolos y tradiciones",
+    "description": "Vocabulario cofrade",
     "questions": [
       {
-        "q": "¿Qué imagen es conocida popularmente como «La Predilecta»?",
-        "a": [
-          "Nuestra Señora de los Dolores",
-          "Nuestra Señora de los Remedios",
-          "Nuestra Señora de la Soledad"
+        "category": "Nivel 3 · Símbolos y tradiciones",
+        "question": "¿Cómo se llama la imagen que representa a Jesús o a María en una procesión?",
+        "answers": [
+          "Paso o imagen procesional",
+          "Trono deportivo",
+          "Estandarte civil"
         ],
         "correct": 0,
-        "why": "Nuestra Señora de los Dolores es conocida como La Predilecta.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
-            "alt": "Semana Santa La Laguna 71.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
-            "alt": "Semana Santa La Laguna 72.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
-            "alt": "Semana Santa La Laguna 73.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
-          }
-        ]
+        "explanation": "Las imágenes procesionales forman parte central de los pasos de Semana Santa.",
+        "image": "assets/fotos/pregunta-11.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 11",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué escultor se vincula a La Predilecta?",
-        "a": [
-          "José Luján Pérez",
-          "Fernando Estévez",
-          "Juan de Mesa"
+        "category": "Nivel 3 · Símbolos y tradiciones",
+        "question": "¿Qué es un palio en una procesión?",
+        "answers": [
+          "Un tipo de incienso",
+          "Dosel sostenido por varales sobre una imagen mariana",
+          "Una campana del templo"
+        ],
+        "correct": 1,
+        "explanation": "El palio es un dosel que cubre algunas imágenes de la Virgen.",
+        "image": "assets/fotos/pregunta-12.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 12",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 3 · Símbolos y tradiciones",
+        "question": "¿Qué suele indicar el estandarte de una cofradía?",
+        "answers": [
+          "Su identidad y advocación",
+          "El recorrido del tranvía",
+          "La hora del amanecer"
         ],
         "correct": 0,
-        "why": "La imagen se atribuye al escultor José Luján Pérez.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
-            "alt": "Semana Santa La Laguna 74.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
-            "alt": "Semana Santa La Laguna 75.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
-            "alt": "Semana Santa La Laguna 76.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
-          }
-        ]
+        "explanation": "Los estandartes identifican a la hermandad o cofradía.",
+        "image": "assets/fotos/pregunta-13.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 13",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué advocación mariana participa en el Encuentro de La Cuesta junto a Jesús Cautivo ante Caifás?",
-        "a": [
-          "María Santísima de los Dolores",
-          "Nuestra Señora de la Soledad",
-          "Nuestra Señora de los Remedios"
+        "category": "Nivel 3 · Símbolos y tradiciones",
+        "question": "¿Qué es una advocación mariana?",
+        "answers": [
+          "Un título o forma de veneración de la Virgen María",
+          "Una técnica de restauración",
+          "Un instrumento musical"
         ],
         "correct": 0,
-        "why": "En el Encuentro de La Cuesta participan Jesús Cautivo ante Caifás y María Santísima de los Dolores.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
-            "alt": "Semana Santa La Laguna 77.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
-            "alt": "Semana Santa La Laguna 78.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
-            "alt": "Semana Santa La Laguna 79.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
-          }
-        ]
+        "explanation": "Las advocaciones identifican distintas formas de veneración a María.",
+        "image": "assets/fotos/pregunta-14.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 14",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué significa la advocación «Dolores» en la tradición cristiana?",
-        "a": [
-          "Los sufrimientos de María",
-          "La alegría de la Resurrección",
-          "La visita de los Reyes"
+        "category": "Nivel 3 · Símbolos y tradiciones",
+        "question": "¿Qué función tiene el incienso en muchas celebraciones?",
+        "answers": [
+          "Acompañar la liturgia con su aroma",
+          "Iluminar las calles",
+          "Marcar el ritmo de los pasos"
         ],
         "correct": 0,
-        "why": "La advocación recuerda los sufrimientos de la Virgen María.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
-            "alt": "Semana Santa La Laguna 80.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
-            "alt": "Semana Santa La Laguna 81.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
-            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
-          }
-        ]
-      },
-      {
-        "q": "¿Qué templo lagunero está asociado a Nuestra Señora de los Remedios?",
-        "a": [
-          "La Catedral",
-          "San Juan Bautista",
-          "San Benito Abad"
-        ],
-        "correct": 0,
-        "why": "La Catedral de La Laguna está dedicada a Nuestra Señora de los Remedios.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
-            "alt": "Procesión del Silencio La laguna.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
-            "alt": "Procesión del Silencio antigua.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-            "alt": "SantaCenalalagunatenerife.JPG",
-            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
-          }
-        ]
-      }
-    ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
-    "caption": "Semana Santa de San Cristóbal de La Laguna",
-    "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg",
-    "badgeImage": "insignias/insignia-04.svg",
-    "galleryImages": [
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
-        "alt": "Semana Santa La Laguna 77.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
-        "alt": "Semana Santa La Laguna 78.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
-        "alt": "Semana Santa La Laguna 79.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
+        "explanation": "El incienso se utiliza en diversas celebraciones litúrgicas como signo ritual.",
+        "image": "assets/fotos/pregunta-15.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 15",
+        "credit": "Añadir autor y licencia de la fotografía"
       }
     ]
   },
   {
-    "title": "Lunes Santo",
-    "category": "CALENDARIO",
-    "badge": "Insignia del Lunes Santo",
+    "id": 4,
+    "title": "Días de la Semana Santa",
+    "description": "Del Domingo de Ramos al Domingo de Pascua",
     "questions": [
       {
-        "q": "¿Qué imagen da nombre a la procesión del Rescate?",
-        "a": [
-          "Santísimo Cristo del Rescate",
-          "Cristo de las Caídas",
-          "Cristo de La Laguna"
-        ],
-        "correct": 0,
-        "why": "El Santísimo Cristo del Rescate está vinculado a los actos del Lunes Santo.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
-            "alt": "Semana Santa La Laguna 71.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
-            "alt": "Semana Santa La Laguna 72.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
-            "alt": "Semana Santa La Laguna 73.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
-          }
-        ]
-      },
-      {
-        "q": "¿Qué parroquia está vinculada al Cristo del Rescate?",
-        "a": [
-          "Nuestra Señora de la Concepción",
-          "San Benito Abad",
-          "San Juan Bautista"
-        ],
-        "correct": 0,
-        "why": "El Cristo del Rescate está vinculado a la Parroquia Matriz de Nuestra Señora de la Concepción.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
-            "alt": "Semana Santa La Laguna 74.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
-            "alt": "Semana Santa La Laguna 75.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
-            "alt": "Semana Santa La Laguna 76.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
-          }
-        ]
-      },
-      {
-        "q": "¿Qué se recuerda durante el Lunes Santo?",
-        "a": [
-          "La Pasión de Cristo en su camino hacia la Cruz",
-          "La entrada en Jerusalén exclusivamente",
-          "La Resurrección"
-        ],
-        "correct": 0,
-        "why": "El Lunes Santo forma parte de la conmemoración de la Pasión.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
-            "alt": "Semana Santa La Laguna 77.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
-            "alt": "Semana Santa La Laguna 78.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
-            "alt": "Semana Santa La Laguna 79.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
-          }
-        ]
-      },
-      {
-        "q": "¿Qué elementos suelen acompañar a las imágenes en procesión?",
-        "a": [
-          "Cofradías, hábitos e insignias",
-          "Carrozas festivas",
-          "Comparsas"
-        ],
-        "correct": 0,
-        "why": "Las corporaciones acompañan sus imágenes con hábitos, insignias y otros elementos propios.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
-            "alt": "Semana Santa La Laguna 80.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
-            "alt": "Semana Santa La Laguna 81.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
-            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
-          }
-        ]
-      },
-      {
-        "q": "¿Por qué conviene consultar el programa oficial cada año?",
-        "a": [
-          "Los horarios e itinerarios pueden cambiar",
-          "Las imágenes cambian de nombre cada año",
-          "No hay procesiones todos los años"
-        ],
-        "correct": 0,
-        "why": "Los horarios e itinerarios pueden variar en cada edición.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
-            "alt": "Procesión del Silencio La laguna.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
-            "alt": "Procesión del Silencio antigua.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-            "alt": "SantaCenalalagunatenerife.JPG",
-            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
-          }
-        ]
-      }
-    ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
-    "caption": "Semana Santa de San Cristóbal de La Laguna",
-    "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg",
-    "badgeImage": "insignias/insignia-05.svg",
-    "galleryImages": [
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
-        "alt": "Semana Santa La Laguna 79.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
-        "alt": "Semana Santa La Laguna 80.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
-        "alt": "Semana Santa La Laguna 81.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
-      }
-    ]
-  },
-  {
-    "title": "Martes Santo",
-    "category": "ENCUENTROS",
-    "badge": "Cruz del Encuentro",
-    "questions": [
-      {
-        "q": "¿Qué escena representa el Encuentro de La Cuesta?",
-        "a": [
-          "El encuentro procesional de Jesús Cautivo y la Virgen de los Dolores",
+        "category": "Nivel 4 · Días de la Semana Santa",
+        "question": "¿Qué se recuerda el Jueves Santo?",
+        "answers": [
+          "La Última Cena",
           "La entrada en Jerusalén",
-          "La Última Cena"
+          "La llegada de los Reyes Magos"
         ],
         "correct": 0,
-        "why": "El acto reúne las imágenes de Jesús Cautivo ante Caifás y María Santísima de los Dolores.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
-            "alt": "Semana Santa La Laguna 71.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
-            "alt": "Semana Santa La Laguna 72.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
-            "alt": "Semana Santa La Laguna 73.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
-          }
-        ]
+        "explanation": "El Jueves Santo recuerda la Última Cena.",
+        "image": "assets/fotos/pregunta-16.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 16",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué imagen masculina participa en el Encuentro de La Cuesta?",
-        "a": [
-          "Nuestro Padre Jesús Cautivo ante Caifás",
-          "Cristo de las Caídas",
-          "Señor Difunto"
+        "category": "Nivel 4 · Días de la Semana Santa",
+        "question": "¿Qué se conmemora el Viernes Santo?",
+        "answers": [
+          "La Resurrección",
+          "La pasión y muerte de Jesús",
+          "La Ascensión"
+        ],
+        "correct": 1,
+        "explanation": "El Viernes Santo está dedicado a la pasión y muerte de Jesús.",
+        "image": "assets/fotos/pregunta-17.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 17",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 4 · Días de la Semana Santa",
+        "question": "¿Qué celebra el Domingo de Resurrección?",
+        "answers": [
+          "La Resurrección de Jesús",
+          "La presentación en el templo",
+          "El bautismo de Jesús"
         ],
         "correct": 0,
-        "why": "La imagen es Nuestro Padre Jesús Cautivo ante Caifás.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
-            "alt": "Semana Santa La Laguna 74.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
-            "alt": "Semana Santa La Laguna 75.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
-            "alt": "Semana Santa La Laguna 76.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
-          }
-        ]
+        "explanation": "El Domingo de Resurrección celebra la resurrección de Jesús.",
+        "image": "assets/fotos/pregunta-18.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 18",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué imagen mariana participa en ese Encuentro?",
-        "a": [
-          "María Santísima de los Dolores",
-          "Nuestra Señora de la Soledad",
-          "Santa María del Mayor Amor"
+        "category": "Nivel 4 · Días de la Semana Santa",
+        "question": "¿Cómo se conoce también al Domingo de Resurrección?",
+        "answers": [
+          "Domingo de Pascua",
+          "Domingo de Adviento",
+          "Domingo de Ceniza"
         ],
         "correct": 0,
-        "why": "Participa María Santísima de los Dolores.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
-            "alt": "Semana Santa La Laguna 77.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
-            "alt": "Semana Santa La Laguna 78.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
-            "alt": "Semana Santa La Laguna 79.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
-          }
-        ]
+        "explanation": "Domingo de Pascua es otro nombre habitual para el Domingo de Resurrección.",
+        "image": "assets/fotos/pregunta-19.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 19",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿En qué zona de La Laguna se celebra este Encuentro?",
-        "a": [
-          "La Cuesta",
-          "Tejina",
-          "Valle de Guerra"
+        "category": "Nivel 4 · Días de la Semana Santa",
+        "question": "¿Qué día precede al Domingo de Ramos?",
+        "answers": [
+          "Sábado anterior",
+          "Miércoles de Ceniza",
+          "Jueves Santo"
         ],
         "correct": 0,
-        "why": "Es un acto propio del barrio de La Cuesta.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
-            "alt": "Semana Santa La Laguna 80.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
-            "alt": "Semana Santa La Laguna 81.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
-            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
-          }
-        ]
-      },
-      {
-        "q": "¿Qué es un encuentro procesional?",
-        "a": [
-          "Un acto en que dos imágenes coinciden en un punto del recorrido",
-          "Una reunión de músicos",
-          "Una exposición de tronos"
-        ],
-        "correct": 0,
-        "why": "En un encuentro procesional dos imágenes se reúnen en un lugar señalado.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
-            "alt": "Procesión del Silencio La laguna.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
-            "alt": "Procesión del Silencio antigua.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-            "alt": "SantaCenalalagunatenerife.JPG",
-            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
-          }
-        ]
-      }
-    ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
-    "caption": "Semana Santa de San Cristóbal de La Laguna",
-    "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg",
-    "badgeImage": "insignias/insignia-06.svg",
-    "galleryImages": [
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
-        "alt": "Semana Santa La Laguna 81.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
-        "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
-        "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
-        "alt": "Procesión del Silencio La laguna.jpg",
-        "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
+        "explanation": "El Domingo de Ramos llega después del sábado que lo precede.",
+        "image": "assets/fotos/pregunta-20.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 20",
+        "credit": "Añadir autor y licencia de la fotografía"
       }
     ]
   },
   {
-    "title": "Miércoles Santo",
-    "category": "PASOS",
-    "badge": "Medalla de los pasos",
+    "id": 5,
+    "title": "Hermandades y cofradías",
+    "description": "Organización y vida cofrade",
     "questions": [
       {
-        "q": "¿Qué advocación aparece en el programa lagunero del Miércoles Santo como Señor de Humildad y Paciencia?",
-        "a": [
-          "Señor de Humildad y Paciencia",
-          "Cristo de La Laguna",
-          "Cristo del Rescate"
+        "category": "Nivel 5 · Hermandades y cofradías",
+        "question": "¿Qué es una hermandad o cofradía?",
+        "answers": [
+          "Una asociación de fieles con fines religiosos y culturales",
+          "Un equipo de atletismo",
+          "Una oficina municipal"
         ],
         "correct": 0,
-        "why": "El Señor de Humildad y Paciencia forma parte de la tradición procesional lagunera.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
-            "alt": "Semana Santa La Laguna 71.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
-            "alt": "Semana Santa La Laguna 72.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
-            "alt": "Semana Santa La Laguna 73.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
-          }
-        ]
+        "explanation": "Las hermandades y cofradías son asociaciones vinculadas a la vida religiosa y devocional.",
+        "image": "assets/fotos/pregunta-21.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 21",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué virtud se asocia a la advocación «Humildad y Paciencia»?",
-        "a": [
-          "La serenidad y la aceptación",
-          "La victoria militar",
-          "La abundancia"
+        "category": "Nivel 5 · Hermandades y cofradías",
+        "question": "¿Quién suele dirigir una hermandad?",
+        "answers": [
+          "Un órgano de gobierno elegido según sus estatutos",
+          "El director del colegio",
+          "El conductor del tranvía"
         ],
         "correct": 0,
-        "why": "La advocación invita a contemplar la humildad y paciencia de Cristo.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
-            "alt": "Semana Santa La Laguna 74.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
-            "alt": "Semana Santa La Laguna 75.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
-            "alt": "Semana Santa La Laguna 76.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
-          }
-        ]
+        "explanation": "La organización concreta depende de los estatutos de cada hermandad.",
+        "image": "assets/fotos/pregunta-22.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 22",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué es un paso procesional?",
-        "a": [
-          "Una imagen o conjunto escultórico que desfila en procesión",
-          "Un tramo de escalera",
-          "Un tipo de campana"
+        "category": "Nivel 5 · Hermandades y cofradías",
+        "question": "¿Qué es un hermano o hermana de una cofradía?",
+        "answers": [
+          "Una persona que pertenece a ella",
+          "Un visitante ocasional necesariamente",
+          "Un músico contratado siempre"
         ],
         "correct": 0,
-        "why": "El paso es la imagen o conjunto escultórico que se lleva en procesión.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
-            "alt": "Semana Santa La Laguna 77.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
-            "alt": "Semana Santa La Laguna 78.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
-            "alt": "Semana Santa La Laguna 79.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
-          }
-        ]
+        "explanation": "Los miembros forman parte de la vida y actividades de la hermandad.",
+        "image": "assets/fotos/pregunta-23.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 23",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué función cumplen los cargadores o costaleros?",
-        "a": [
-          "Portar el paso durante el recorrido",
-          "Tocar las campanas desde el campanario",
-          "Diseñar el itinerario"
+        "category": "Nivel 5 · Hermandades y cofradías",
+        "question": "¿Qué es una procesión?",
+        "answers": [
+          "Un recorrido religioso organizado",
+          "Una exposición de coches",
+          "Un desfile deportivo"
         ],
         "correct": 0,
-        "why": "Son las personas que llevan el paso durante la procesión, según la tradición de cada lugar.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
-            "alt": "Semana Santa La Laguna 80.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
-            "alt": "Semana Santa La Laguna 81.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
-            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
-          }
-        ]
+        "explanation": "Una procesión es un acto público de carácter religioso.",
+        "image": "assets/fotos/pregunta-24.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 24",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué debe consultarse para confirmar la salida de una imagen en un año concreto?",
-        "a": [
-          "El programa oficial de ese año",
-          "Un calendario de hace diez años",
-          "Una guía turística antigua"
+        "category": "Nivel 5 · Hermandades y cofradías",
+        "question": "¿Por qué es importante respetar las procesiones?",
+        "answers": [
+          "Porque son actos religiosos y patrimonio cultural de la comunidad",
+          "Porque no se puede caminar por la ciudad nunca",
+          "Porque son competiciones"
         ],
         "correct": 0,
-        "why": "Las salidas, horas y recorridos se deben confirmar en el programa actualizado.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
-            "alt": "Procesión del Silencio La laguna.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
-            "alt": "Procesión del Silencio antigua.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-            "alt": "SantaCenalalagunatenerife.JPG",
-            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
-          }
-        ]
-      }
-    ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
-    "caption": "Semana Santa de San Cristóbal de La Laguna",
-    "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg",
-    "badgeImage": "insignias/insignia-07.svg",
-    "galleryImages": [
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
-        "alt": "Procesión del Silencio La laguna.jpg",
-        "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
-        "alt": "Procesión del Silencio antigua.jpg",
-        "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-        "alt": "SantaCenalalagunatenerife.JPG",
-        "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
+        "explanation": "El respeto permite que participantes y público vivan el acto adecuadamente.",
+        "image": "assets/fotos/pregunta-25.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 25",
+        "credit": "Añadir autor y licencia de la fotografía"
       }
     ]
   },
   {
-    "title": "Jueves Santo",
-    "category": "SAGRARIO",
-    "badge": "Insignia del Jueves Santo",
+    "id": 6,
+    "title": "Arte e imaginería",
+    "description": "Escultura, pintura y conservación",
     "questions": [
       {
-        "q": "¿Qué episodio recuerda la celebración de la Santa Cena?",
-        "a": [
-          "La última cena de Jesús con sus discípulos",
-          "La entrada en Jerusalén",
-          "La Resurrección"
+        "category": "Nivel 6 · Arte e imaginería",
+        "question": "¿Qué estudia la imaginería religiosa?",
+        "answers": [
+          "La creación de imágenes de temática religiosa",
+          "La fabricación de instrumentos de viento",
+          "La cartografía"
         ],
         "correct": 0,
-        "why": "La Santa Cena conmemora la última cena de Jesús con sus discípulos.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
-            "alt": "Semana Santa La Laguna 71.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
-            "alt": "Semana Santa La Laguna 72.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
-            "alt": "Semana Santa La Laguna 73.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
-          }
-        ]
+        "explanation": "La imaginería es el arte de realizar imágenes, especialmente de carácter religioso.",
+        "image": "assets/fotos/pregunta-26.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 26",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué sacramento se relaciona especialmente con la institución de la Eucaristía?",
-        "a": [
-          "La Eucaristía",
-          "El bautismo",
-          "La confirmación"
+        "category": "Nivel 6 · Arte e imaginería",
+        "question": "¿Qué material se ha utilizado tradicionalmente en muchas esculturas religiosas?",
+        "answers": [
+          "Madera policromada",
+          "Cartón de embalaje exclusivamente",
+          "Acero inoxidable siempre"
         ],
         "correct": 0,
-        "why": "La tradición cristiana vincula la Última Cena con la institución de la Eucaristía.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
-            "alt": "Semana Santa La Laguna 74.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
-            "alt": "Semana Santa La Laguna 75.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
-            "alt": "Semana Santa La Laguna 76.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
-          }
-        ]
+        "explanation": "La madera policromada es frecuente en la escultura religiosa histórica.",
+        "image": "assets/fotos/pregunta-27.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 27",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué templo es el principal templo catedralicio de La Laguna?",
-        "a": [
-          "Santa Iglesia Catedral",
-          "Iglesia de San Juan",
-          "Santuario del Cristo"
+        "category": "Nivel 6 · Arte e imaginería",
+        "question": "¿Qué significa policromía?",
+        "answers": [
+          "Aplicación de varios colores",
+          "Tallado de piedra sin color",
+          "Uso de una sola pieza de metal"
         ],
         "correct": 0,
-        "why": "La Santa Iglesia Catedral se encuentra en el centro histórico lagunero.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
-            "alt": "Semana Santa La Laguna 77.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
-            "alt": "Semana Santa La Laguna 78.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
-            "alt": "Semana Santa La Laguna 79.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
-          }
-        ]
+        "explanation": "La policromía consiste en aplicar color a una superficie.",
+        "image": "assets/fotos/pregunta-28.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 28",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué significa «procesión del Silencio»?",
-        "a": [
-          "Un recorrido procesional caracterizado por el recogimiento",
-          "Un desfile con bandas de carnaval",
-          "Una carrera nocturna"
+        "category": "Nivel 6 · Arte e imaginería",
+        "question": "¿Quién se encarga profesionalmente de conservar y restaurar obras de arte?",
+        "answers": [
+          "Un conservador-restaurador",
+          "Un árbitro",
+          "Un meteorólogo"
         ],
         "correct": 0,
-        "why": "El silencio y el recogimiento son rasgos propios de este tipo de acto.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
-            "alt": "Semana Santa La Laguna 80.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
-            "alt": "Semana Santa La Laguna 81.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
-            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
-          }
-        ]
+        "explanation": "La conservación y restauración requiere conocimientos técnicos especializados.",
+        "image": "assets/fotos/pregunta-29.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 29",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Por qué las procesiones del Jueves Santo tienen especial relevancia?",
-        "a": [
-          "Por los acontecimientos de la Última Cena y la Pasión",
-          "Por la festividad de San Benito",
-          "Por la llegada de los Reyes Magos"
+        "category": "Nivel 6 · Arte e imaginería",
+        "question": "¿Por qué no se deben tocar las imágenes antiguas?",
+        "answers": [
+          "Para evitar daños en materiales y superficies delicadas",
+          "Porque cambian de color al instante",
+          "Porque pesan demasiado"
         ],
         "correct": 0,
-        "why": "El Jueves Santo recuerda la Última Cena y da comienzo al Triduo Pascual.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
-            "alt": "Procesión del Silencio La laguna.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
-            "alt": "Procesión del Silencio antigua.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-            "alt": "SantaCenalalagunatenerife.JPG",
-            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
-          }
-        ]
-      }
-    ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-    "caption": "Semana Santa de San Cristóbal de La Laguna",
-    "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG",
-    "badgeImage": "insignias/insignia-08.svg",
-    "galleryImages": [
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-        "alt": "SantaCenalalagunatenerife.JPG",
-        "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
-        "alt": "Semana Santa La Laguna 71.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
-        "alt": "Semana Santa La Laguna 72.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
+        "explanation": "El contacto puede deteriorar materiales, policromías y acabados.",
+        "image": "assets/fotos/pregunta-30.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 30",
+        "credit": "Añadir autor y licencia de la fotografía"
       }
     ]
   },
   {
-    "title": "Viernes Santo",
-    "category": "MAGNA",
-    "badge": "Medalla del Viernes Santo",
+    "id": 7,
+    "title": "La Laguna cofrade",
+    "description": "Conocer y valorar la tradición local",
     "questions": [
       {
-        "q": "¿Qué gran procesión reúne numerosos pasos de la Semana Santa lagunera?",
-        "a": [
-          "Procesión Magna",
-          "Procesión del Corpus",
-          "Romería de San Benito"
+        "category": "Nivel 7 · La Laguna cofrade",
+        "question": "¿Qué entidad agrupa a hermandades y cofradías de La Laguna?",
+        "answers": [
+          "Junta de Hermandades y Cofradías de La Laguna",
+          "Federación de deportes acuáticos",
+          "Cabildo de otra isla"
         ],
         "correct": 0,
-        "why": "La Procesión Magna es uno de los actos más destacados del Viernes Santo.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
-            "alt": "Semana Santa La Laguna 71.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
-            "alt": "Semana Santa La Laguna 72.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
-            "alt": "Semana Santa La Laguna 73.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
-          }
-        ]
+        "explanation": "La Junta de Hermandades y Cofradías es una referencia organizativa de la Semana Santa lagunera.",
+        "image": "assets/fotos/pregunta-31.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 31",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿En qué año se creó la Procesión Magna de La Laguna?",
-        "a": [
-          "1927",
-          "1953",
-          "1978"
+        "category": "Nivel 7 · La Laguna cofrade",
+        "question": "¿En qué municipio se desarrolla la Semana Santa lagunera?",
+        "answers": [
+          "San Cristóbal de La Laguna",
+          "Adeje",
+          "Arona"
         ],
         "correct": 0,
-        "why": "La documentación municipal sitúa el origen de la Procesión Magna en 1927.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
-            "alt": "Semana Santa La Laguna 74.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
-            "alt": "Semana Santa La Laguna 75.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
-            "alt": "Semana Santa La Laguna 76.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
-          }
-        ]
+        "explanation": "La Semana Santa lagunera tiene como escenario principal el municipio de San Cristóbal de La Laguna.",
+        "image": "assets/fotos/pregunta-32.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 32",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué imagen acompaña al Cristo en la procesión de Madrugada?",
-        "a": [
-          "Santísimo Cristo de La Laguna",
-          "Cristo del Rescate",
-          "Señor Difunto"
+        "category": "Nivel 7 · La Laguna cofrade",
+        "question": "¿Qué espacio urbano destaca por su relación con los templos históricos?",
+        "answers": [
+          "El casco histórico",
+          "Una zona industrial portuaria",
+          "Un parque temático"
         ],
         "correct": 0,
-        "why": "La Procesión de Madrugada está protagonizada por el Santísimo Cristo de La Laguna.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
-            "alt": "Semana Santa La Laguna 77.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
-            "alt": "Semana Santa La Laguna 78.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
-            "alt": "Semana Santa La Laguna 79.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
-          }
-        ]
+        "explanation": "El casco histórico concentra numerosos edificios patrimoniales y religiosos.",
+        "image": "assets/fotos/pregunta-33.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 33",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué se conmemora especialmente el Viernes Santo?",
-        "a": [
-          "La Pasión y muerte de Jesús",
-          "La entrada en Jerusalén",
-          "La Resurrección"
+        "category": "Nivel 7 · La Laguna cofrade",
+        "question": "¿Qué fuente es adecuada para confirmar horarios y recorridos procesionales actuales?",
+        "answers": [
+          "La información oficial de las hermandades y del Ayuntamiento",
+          "Un comentario anónimo antiguo",
+          "Un horario de otro municipio"
         ],
         "correct": 0,
-        "why": "El Viernes Santo está dedicado a la conmemoración de la Pasión y muerte de Jesús.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
-            "alt": "Semana Santa La Laguna 80.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
-            "alt": "Semana Santa La Laguna 81.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
-            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
-          }
-        ]
+        "explanation": "Los horarios y recorridos pueden cambiar; conviene consultar fuentes oficiales actualizadas.",
+        "image": "assets/fotos/pregunta-34.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 34",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué actitud caracteriza los actos del Viernes Santo?",
-        "a": [
-          "El recogimiento y la solemnidad",
-          "El ambiente de carnaval",
-          "La celebración de una romería"
+        "category": "Nivel 7 · La Laguna cofrade",
+        "question": "¿Qué actitud ayuda a cuidar el patrimonio cofrade?",
+        "answers": [
+          "Respetar las imágenes, templos y normas de visita",
+          "Subirse a los pasos para hacer fotos",
+          "Tocar las piezas expuestas"
         ],
         "correct": 0,
-        "why": "La jornada se vive con solemnidad y recogimiento.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
-            "alt": "Procesión del Silencio La laguna.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
-            "alt": "Procesión del Silencio antigua.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-            "alt": "SantaCenalalagunatenerife.JPG",
-            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
-          }
-        ]
-      }
-    ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
-    "caption": "Semana Santa de San Cristóbal de La Laguna",
-    "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg",
-    "badgeImage": "insignias/insignia-09.svg",
-    "galleryImages": [
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
-        "alt": "Semana Santa La Laguna 72.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
-        "alt": "Semana Santa La Laguna 73.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
-      },
-      {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
-        "alt": "Semana Santa La Laguna 74.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
+        "explanation": "El respeto y el cuidado contribuyen a conservar el patrimonio.",
+        "image": "assets/fotos/pregunta-35.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 35",
+        "credit": "Añadir autor y licencia de la fotografía"
       }
     ]
   },
   {
-    "title": "Hermandades y patrimonio",
-    "category": "GRAN RETO",
-    "badge": "Gran insignia del Mirador Cofrade",
+    "id": 8,
+    "title": "Música y cortejos",
+    "description": "Sonidos y elementos de la procesión",
     "questions": [
       {
-        "q": "¿Qué cofradía está vinculada al paso de la Unción y Mortaja de Cristo?",
-        "a": [
-          "Cofradía Penitencial de la Unción y Mortaja de Cristo",
-          "Cofradía del Cristo de las Caídas",
-          "Cofradía del Rescate"
+        "category": "Nivel 8 · Música y cortejos",
+        "question": "¿Qué instrumento es habitual en bandas que acompañan procesiones?",
+        "answers": [
+          "Corneta",
+          "Piano de cola",
+          "Arpa eléctrica"
         ],
         "correct": 0,
-        "why": "La Cofradía Penitencial de la Unción y Mortaja de Cristo acompaña ese conjunto procesional.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2071.jpg",
-            "alt": "Semana Santa La Laguna 71.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 71.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2072.jpg",
-            "alt": "Semana Santa La Laguna 72.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 72.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2073.jpg",
-            "alt": "Semana Santa La Laguna 73.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 73.jpg"
-          }
-        ]
+        "explanation": "Las cornetas y tambores son habituales en algunas formaciones procesionales.",
+        "image": "assets/fotos/pregunta-36.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 36",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué advocación acompaña al conjunto de la Unción y Mortaja en la reseña del Viernes Santo?",
-        "a": [
-          "Santa María del Mayor Amor",
-          "Nuestra Señora de los Remedios",
-          "La Predilecta"
+        "category": "Nivel 8 · Música y cortejos",
+        "question": "¿Qué marca normalmente el ritmo de una marcha procesional?",
+        "answers": [
+          "La música de la banda",
+          "El tráfico",
+          "Las campanas de un reloj digital"
         ],
         "correct": 0,
-        "why": "El conjunto procesional incluye a Santa María del Mayor Amor.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
-            "alt": "Semana Santa La Laguna 74.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
-            "alt": "Semana Santa La Laguna 75.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
-            "alt": "Semana Santa La Laguna 76.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
-          }
-        ]
+        "explanation": "Las marchas procesionales acompañan y marcan el ambiente del cortejo.",
+        "image": "assets/fotos/pregunta-37.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 37",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué se entiende por imaginería procesional?",
-        "a": [
-          "Escultura religiosa destinada al culto y a las procesiones",
-          "Decoración de edificios civiles",
-          "Pintura de paisajes"
+        "category": "Nivel 8 · Música y cortejos",
+        "question": "¿Qué es un cirial?",
+        "answers": [
+          "Un soporte alto para una vela",
+          "Un tipo de tambor",
+          "Un estandarte bordado"
         ],
         "correct": 0,
-        "why": "La imaginería procesional comprende las esculturas religiosas que forman parte de los pasos.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2077.jpg",
-            "alt": "Semana Santa La Laguna 77.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 77.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2078.jpg",
-            "alt": "Semana Santa La Laguna 78.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 78.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2079.jpg",
-            "alt": "Semana Santa La Laguna 79.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 79.jpg"
-          }
-        ]
+        "explanation": "Los ciriales son grandes candeleros que se llevan en determinadas ceremonias.",
+        "image": "assets/fotos/pregunta-38.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 38",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué dato es importante incluir al publicar una fotografía de una imagen?",
-        "a": [
-          "El nombre del fotógrafo y la licencia o permiso",
-          "Solo el nombre del archivo",
-          "Ninguno, si aparece en internet"
+        "category": "Nivel 8 · Música y cortejos",
+        "question": "¿Qué es un incensario?",
+        "answers": [
+          "Un recipiente para quemar incienso",
+          "Una caja para guardar partituras",
+          "Un instrumento de cuerda"
         ],
         "correct": 0,
-        "why": "Hay que respetar los derechos y condiciones de uso y acreditar al autor.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2080.jpg",
-            "alt": "Semana Santa La Laguna 80.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 80.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2081.jpg",
-            "alt": "Semana Santa La Laguna 81.jpg",
-            "credit": "Wikimedia Commons · Semana Santa La Laguna 81.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna%2C%20Rigoberto%20Rodr%C3%ADguez.jpg",
-            "alt": "Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna, Rigoberto Rodríguez.jpg"
-          }
-        ]
+        "explanation": "El incensario es el recipiente donde se quema el incienso.",
+        "image": "assets/fotos/pregunta-39.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 39",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "q": "¿Qué debes consultar para conocer horarios e itinerarios actualizados?",
-        "a": [
-          "El programa oficial de la Junta y del Ayuntamiento",
-          "Un programa de otro municipio",
-          "Una publicación sin fecha"
+        "category": "Nivel 8 · Música y cortejos",
+        "question": "¿Qué función tiene el silencio del público durante ciertos momentos?",
+        "answers": [
+          "Facilitar el recogimiento y el respeto",
+          "Acelerar la procesión",
+          "Sustituir a la banda"
         ],
         "correct": 0,
-        "why": "Los programas oficiales son la referencia para confirmar horarios e itinerarios de cada edición.",
-        "images": [
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20La%20laguna.jpg",
-            "alt": "Procesión del Silencio La laguna.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio La laguna.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Procesi%C3%B3n%20del%20Silencio%20antigua.jpg",
-            "alt": "Procesión del Silencio antigua.jpg",
-            "credit": "Wikimedia Commons · Procesión del Silencio antigua.jpg"
-          },
-          {
-            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/SantaCenalalagunatenerife.JPG",
-            "alt": "SantaCenalalagunatenerife.JPG",
-            "credit": "Wikimedia Commons · SantaCenalalagunatenerife.JPG"
-          }
-        ]
+        "explanation": "El silencio puede formar parte del carácter solemne de algunos momentos.",
+        "image": "assets/fotos/pregunta-40.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 40",
+        "credit": "Añadir autor y licencia de la fotografía"
       }
-    ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
-    "caption": "Semana Santa de San Cristóbal de La Laguna",
-    "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg",
-    "badgeImage": "insignias/insignia-10.svg",
-    "galleryImages": [
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Semana Santa para todos",
+    "description": "Participación, respeto y cultura",
+    "questions": [
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2074.jpg",
-        "alt": "Semana Santa La Laguna 74.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 74.jpg"
+        "category": "Nivel 9 · Semana Santa para todos",
+        "question": "¿Cómo debe comportarse el público durante una procesión?",
+        "answers": [
+          "Con respeto y sin obstaculizar el cortejo",
+          "Cruzando continuamente delante de los pasos",
+          "Gritando para llamar la atención"
+        ],
+        "correct": 0,
+        "explanation": "El respeto y dejar libre el recorrido ayuda a participantes y espectadores.",
+        "image": "assets/fotos/pregunta-41.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 41",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2075.jpg",
-        "alt": "Semana Santa La Laguna 75.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 75.jpg"
+        "category": "Nivel 9 · Semana Santa para todos",
+        "question": "¿Qué conviene hacer antes de fotografiar dentro de un templo?",
+        "answers": [
+          "Comprobar las normas del lugar",
+          "Usar siempre flash",
+          "Mover los objetos para mejorar la foto"
+        ],
+        "correct": 0,
+        "explanation": "Cada templo puede tener normas específicas sobre fotografía.",
+        "image": "assets/fotos/pregunta-42.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 42",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Semana%20Santa%20La%20Laguna%2076.jpg",
-        "alt": "Semana Santa La Laguna 76.jpg",
-        "credit": "Wikimedia Commons · Semana Santa La Laguna 76.jpg"
+        "category": "Nivel 9 · Semana Santa para todos",
+        "question": "¿Qué aporta la Semana Santa a la cultura local?",
+        "answers": [
+          "Tradición, arte, música, historia y participación comunitaria",
+          "Solo actividad comercial",
+          "Únicamente competiciones deportivas"
+        ],
+        "correct": 0,
+        "explanation": "La Semana Santa reúne expresiones religiosas, artísticas y culturales.",
+        "image": "assets/fotos/pregunta-43.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 43",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 9 · Semana Santa para todos",
+        "question": "¿Por qué es importante verificar los datos históricos?",
+        "answers": [
+          "Para difundir información rigurosa y evitar errores",
+          "Para que las preguntas sean más difíciles sin motivo",
+          "Porque todas las fuentes dicen lo mismo"
+        ],
+        "correct": 0,
+        "explanation": "La consulta de fuentes fiables ayuda a comunicar la historia con rigor.",
+        "image": "assets/fotos/pregunta-44.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 44",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 9 · Semana Santa para todos",
+        "question": "¿Qué hacer si no conoces el significado de una tradición?",
+        "answers": [
+          "Preguntar a fuentes oficiales o personas conocedoras",
+          "Inventar una explicación",
+          "Difundir el primer rumor"
+        ],
+        "correct": 0,
+        "explanation": "Consultar fuentes fiables es la mejor manera de aprender.",
+        "image": "assets/fotos/pregunta-45.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 45",
+        "credit": "Añadir autor y licencia de la fotografía"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Gran maestría cofrade",
+    "description": "Repaso final",
+    "questions": [
+      {
+        "category": "Nivel 10 · Gran maestría cofrade",
+        "question": "¿Qué significa que La Laguna sea Patrimonio Mundial?",
+        "answers": [
+          "Que su valor cultural universal ha sido reconocido por la UNESCO",
+          "Que todos sus edificios son nuevos",
+          "Que no puede recibir visitantes"
+        ],
+        "correct": 0,
+        "explanation": "La UNESCO reconoce el valor universal excepcional del conjunto histórico.",
+        "image": "assets/fotos/pregunta-46.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 46",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 10 · Gran maestría cofrade",
+        "question": "¿Qué relación existe entre una advocación y una imagen?",
+        "answers": [
+          "La advocación identifica el título devocional bajo el que se representa",
+          "Son siempre dos materiales de escultura",
+          "No tienen relación"
+        ],
+        "correct": 0,
+        "explanation": "La advocación da nombre o título a la representación religiosa.",
+        "image": "assets/fotos/pregunta-47.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 47",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 10 · Gran maestría cofrade",
+        "question": "¿Qué debe hacerse si una fuente ofrece un recorrido procesional de otro año?",
+        "answers": [
+          "Comprobar el programa oficial del año actual",
+          "Darlo por válido automáticamente",
+          "Cambiar la fecha sin consultar"
+        ],
+        "correct": 0,
+        "explanation": "Los recorridos y horarios pueden variar de un año a otro.",
+        "image": "assets/fotos/pregunta-48.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 48",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 10 · Gran maestría cofrade",
+        "question": "¿Qué combina el patrimonio cofrade?",
+        "answers": [
+          "Fe, historia, arte, música y tradición",
+          "Solo arquitectura moderna",
+          "Solo gastronomía"
+        ],
+        "correct": 0,
+        "explanation": "El patrimonio cofrade reúne distintas dimensiones culturales y religiosas.",
+        "image": "assets/fotos/pregunta-49.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 49",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 10 · Gran maestría cofrade",
+        "question": "¿Cuál es la mejor manera de disfrutar de la Semana Santa de La Laguna?",
+        "answers": [
+          "Con curiosidad, respeto y atención a la información oficial",
+          "Interrumpiendo los actos",
+          "Ignorando las indicaciones"
+        ],
+        "correct": 0,
+        "explanation": "La participación respetuosa permite valorar mejor la tradición.",
+        "image": "assets/fotos/pregunta-50.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 50",
+        "credit": "Añadir autor y licencia de la fotografía"
       }
     ]
   }

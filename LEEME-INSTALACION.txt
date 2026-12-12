@@ -1,27 +1,22 @@
 EL MIRADOR COFRADE — EL JUEGO · EDICIÓN LAGUNA
 
-DISEÑO Y CONTENIDO
-- Portada con la fotografía aportada del Señor de la Sentencia como fondo a pantalla completa.
-- Identidad visual violeta, oro y negro, con el estilo de portada de la imagen de ejemplo.
-- Título «El Mirador Cofrade» y subtítulo «El juego · Edición Laguna».
-- 5 niveles con 10 preguntas cada uno (50 preguntas en total), dedicados exclusivamente a la Semana Santa de San Cristóbal de La Laguna.
-- Las preguntas con fotografía muestran la imagen y sus créditos cuando están disponibles.
-- Las preguntas sin fotografía muestran el logotipo oficial de El Mirador Cofrade.
-- Cada nivel superado con al menos 6 respuestas correctas de 10 entrega una insignia visible en pantalla y la incorpora a la tarjeta del nivel.
-- Si una insignia no pudiera cargarse, se muestra un distintivo de reserva para que el resultado no quede vacío.
-- Puntuación, niveles desbloqueados e insignias guardados en el navegador (clave de progreso V3).
+CAMBIOS DE ESTA VERSIÓN
+- La portada incorpora directamente la fotografía original del Señor de la Sentencia como capa de fondo de pantalla completa, con transparencia y un velo oscuro para mantener la lectura del título.
+- Se mantiene la identidad visual violeta, oro y negro.
+- Las preguntas con fotografía muestran la imagen adaptada al ancho de pantalla sin deformarla; las preguntas sin fotografía muestran el logotipo oficial MC.
+- Las cinco insignias se muestran al completar las diez preguntas de cada nivel, independientemente de la puntuación. Los aciertos suman puntos.
+- La pantalla de niveles incluye una colección visual de las cinco insignias y marca cuáles se han conseguido.
+- El progreso se conserva en el navegador y se migra desde la versión anterior.
 
 PUBLICAR EN GITHUB PAGES
-1. Haz una copia de seguridad del repositorio.
-2. Descomprime este ZIP.
-3. Sustituye index.html, styles.css, app.js y questions.js en el repositorio.
-4. Sube también la carpeta assets completa.
-5. Haz Commit changes y espera a que GitHub Pages publique la web.
+1. Descarga y descomprime el ZIP.
+2. Sube index.html, styles.css, app.js, questions.js y la carpeta assets al mismo nivel de la raíz del repositorio.
+3. No cambies los nombres ni la estructura de los archivos de assets.
+4. Confirma los cambios (Commit changes) y espera a que GitHub Pages actualice la página.
 
 IMPORTANTE
-- Mantén la estructura de carpetas: las imágenes y las insignias deben permanecer dentro de assets.
-- La fotografía del Señor de la Sentencia para la portada está en assets/senor-sentencia-portada.webp (optimizada para cubrir la pantalla con baja opacidad).
-- La imagen del Señor adaptada para pregunta está en assets/senor-sentencia-pregunta.webp.
-- El logotipo oficial para preguntas sin fotografía está en assets/logo-mirador-cofrade.webp.
-- Las fotografías de las preguntas se ajustan automáticamente al ancho disponible, conservando su proporción; en móviles reducen su altura para evitar desbordamientos.
-- El progreso es local a cada navegador y dispositivo.
+- La portada utiliza assets/senor-sentencia-portada.webp.
+- El logotipo para preguntas sin foto utiliza assets/logo-mirador-cofrade.webp.
+- Las insignias están en assets/insignias/.
+- Las fotografías de las preguntas conservan su proporción y se adaptan al móvil.
+- Si quieres probar desde cero, usa el botón «Reiniciar progreso» dentro del juego.

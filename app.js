@@ -10,9 +10,11 @@
     next:$("nextQuestion"), photoFrame:$("photoFrame"), questionImage:$("questionImage"),
     photoFallback:$("photoFallback"), photoCredit:$("photoCredit"), badgeAward:$("badgeAward"),
     landing:$("landing"), gameContent:$("gameContent"), start:$("startGame"),
-    overallBar:$("overallProgressBar"), overallText:$("overallProgressText")
+    overallBar:$("overallProgressBar"), overallText:$("overallProgressText"),
+    collectionItems:$("collectionItems"), collectionCount:$("collectionCount")
   };
-  const STORAGE_KEY = "miradorCofradeProgressV3";
+  const STORAGE_KEY = "miradorCofradeProgressV4";
+  const LEGACY_STORAGE_KEY = "miradorCofradeProgressV3";
   let progress = loadProgress();
   let activeLevel = null;
   let questionIndex = 0;
@@ -21,7 +23,7 @@
 
   function loadProgress() {
     try {
-      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY) || "{}");
       return { score:Number(saved.score)||0, completed:Array.isArray(saved.completed)?saved.completed:[], unlocked:Math.max(1,Number(saved.unlocked)||1) };
     } catch (_) { return {score:0,completed:[],unlocked:1}; }
   }
@@ -34,6 +36,19 @@
     el.medals.textContent = progress.completed.length;
     el.overallBar.style.width = `${progress.completed.length / levels.length * 100}%`;
     el.overallText.textContent = `${progress.completed.length} de ${levels.length} niveles`;
+    if (el.collectionCount) el.collectionCount.textContent = `${progress.completed.length} de ${levels.length} insignias conseguidas`;
+    if (el.collectionItems) {
+      el.collectionItems.innerHTML = "";
+      levels.forEach(level => {
+        const earned = progress.completed.includes(level.id);
+        const item = document.createElement("div");
+        item.className = `collection-medal ${earned ? "earned" : "locked"}`;
+        item.innerHTML = `<img src="${escapeHTML(level.badge.image)}" alt="${earned ? "Insignia conseguida" : "Insignia pendiente"}: ${escapeHTML(level.badge.name)}"><span>${escapeHTML(level.badge.name)}</span>`;
+        const img = item.querySelector("img");
+        img.onerror = () => { img.remove(); const symbol = document.createElement("strong"); symbol.className = "badge-fallback"; symbol.textContent = earned ? "✦" : "·"; item.prepend(symbol); };
+        el.collectionItems.appendChild(item);
+      });
+    }
   }
   function renderLevels() {
     el.levels.innerHTML = "";
@@ -168,25 +183,24 @@
       img.replaceWith(fallback);
     };
     el.badgeAward.classList.remove("hidden");
+    el.badgeAward.style.display = "block";
+    el.badgeAward.setAttribute("aria-hidden", "false");
   }
   function finishLevel() {
-    const passed = correctInLevel >= 6;
-    if (passed) {
-      if (!progress.completed.includes(activeLevel.id)) progress.completed.push(activeLevel.id);
-      progress.unlocked = Math.max(progress.unlocked, Math.min(levels.length, activeLevel.id+1));
-      saveProgress();
-    }
+    // La insignia se entrega al completar las diez preguntas, tal como indica el juego.
+    const passed = true;
+    if (!progress.completed.includes(activeLevel.id)) progress.completed.push(activeLevel.id);
+    progress.unlocked = Math.max(progress.unlocked, Math.min(levels.length, activeLevel.id+1));
+    saveProgress();
     el.questionText.textContent = passed ? "¡Nivel superado!" : "¡Sigue intentándolo!";
     el.category.textContent = "RESULTADO DEL NIVEL";
     el.answers.innerHTML = "";
     el.photoFrame.classList.add("hidden");
-    el.feedback.textContent = passed
-      ? `Has acertado ${correctInLevel} de 10 preguntas. La insignia ya forma parte de tu colección y el siguiente nivel está desbloqueado.`
-      : `Has acertado ${correctInLevel} de 10 preguntas. Necesitas al menos 6 aciertos para conseguir la insignia. Puedes repetir este nivel.`;
+    el.feedback.textContent = `Has acertado ${correctInLevel} de 10 preguntas. ¡Has completado el nivel y conseguido su insignia! ${activeLevel.id < levels.length ? "El siguiente nivel está desbloqueado." : "Has completado todos los niveles."}`;
     el.feedback.className = `feedback ${passed ? "correct-feedback" : "incorrect-feedback"}`;
     el.next.classList.add("hidden");
-    if (passed && activeLevel.badge) buildBadge(activeLevel);
-    else { el.badgeAward.classList.add("hidden"); el.badgeAward.innerHTML = ""; }
+    if (activeLevel.badge) buildBadge(activeLevel);
+    updateStats();
 
     const action = document.createElement("button");
     action.type = "button";
@@ -196,12 +210,13 @@
     el.answers.appendChild(action);
     updateStats();
     // Lleva el resultado y la insignia al centro de la pantalla en móviles.
-    (passed ? el.badgeAward : el.feedback).scrollIntoView({behavior:"smooth",block:"center"});
+    requestAnimationFrame(() => el.badgeAward.scrollIntoView({behavior:"smooth",block:"center"}));
   }
   function backToLevels() {
     activeLevel = null;
     el.panel.classList.add("hidden");
     el.badgeAward.classList.add("hidden");
+    el.badgeAward.setAttribute("aria-hidden", "true");
     el.levels.classList.remove("hidden");
     document.querySelector(".intro-row").classList.remove("hidden");
     document.querySelector(".overall-progress").classList.remove("hidden");

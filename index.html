@@ -25,6 +25,7 @@
 
   <main class="shell" id="inicio">
     <section class="landing" id="landing" aria-labelledby="mainTitle">
+      <img class="landing-bg" src="./assets/senor-sentencia-portada.webp" alt="" aria-hidden="true" fetchpriority="high">
       <div class="landing-content">
         <p class="eyebrow">SAN CRISTÓBAL DE LA LAGUNA · TENERIFE</p>
         <div class="ornament" aria-hidden="true"><span></span>✦<span></span></div>
@@ -41,6 +42,10 @@
       <section class="intro-row">
         <div><p class="eyebrow">TU CAMINO COFRADE</p><h2>Elige un nivel</h2><p class="muted">Supera cada capítulo con al menos 6 aciertos de 10 y consigue su insignia.</p></div>
         <button class="text-button" id="resetProgress" type="button">Reiniciar progreso</button>
+      </section>
+      <section class="badge-collection" id="badgeCollection" aria-label="Colección de insignias">
+        <div class="collection-heading"><span>✦</span><div><strong>Tu colección cofrade</strong><small id="collectionCount">0 de 5 insignias conseguidas</small></div></div>
+        <div class="collection-items" id="collectionItems"></div>
       </section>
       <section class="overall-progress" aria-label="Avance total">
         <div class="overall-label"><span>Tu avance</span><strong id="overallProgressText">0 de 5 niveles</strong></div>

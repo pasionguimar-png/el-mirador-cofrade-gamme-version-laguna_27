@@ -1,7 +1,0 @@
-RESTAURACIÓN VISUAL DE EL MIRADOR COFRADE
-
-Este paquete restaura la portada de la captura enviada, repone styles.css (que faltaba), elimina cualquier reproductor/control de música al usar el index.html sin audio, y conserva las 50 preguntas originales organizadas en 5 niveles de 10 preguntas.
-
-Para publicar: sustituye en la raíz del repositorio index.html, styles.css, app.js y questions.js, y sube la carpeta assets/insignias completa. No borres otros recursos del repositorio que ya uses. Después haz Commit changes y recarga GitHub Pages borrando la caché.
-
-Nota: no se ha modificado la web publicada directamente; este paquete está preparado para subirlo al repositorio.

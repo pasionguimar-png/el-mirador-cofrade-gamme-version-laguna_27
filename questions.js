@@ -5,7 +5,7 @@ window.COFRADE_LEVELS = [
     "description": "Orígenes, memoria y patrimonio de la tradición lagunera",
     "badge": {
       "name": "Insignia de la Historia",
-      "image": "assets/insignias/historia.svg",
+      "image": "assets/insignias/insignia-historia.jpg",
       "description": "Sello dorado del patrimonio lagunero"
     },
     "questions": [
@@ -142,7 +142,7 @@ window.COFRADE_LEVELS = [
     "description": "El calendario de las procesiones de La Laguna",
     "badge": {
       "name": "Insignia de los Días",
-      "image": "assets/insignias/dias-santos.svg",
+      "image": "assets/insignias/insignia-de-los-dias.jpg",
       "description": "Cruz dorada del calendario de Semana Santa"
     },
     "questions": [
@@ -284,7 +284,7 @@ window.COFRADE_LEVELS = [
     "description": "Advocaciones marianas de la Semana Santa lagunera",
     "badge": {
       "name": "Insignia Mariana",
-      "image": "assets/insignias/advocaciones-marianas.svg",
+      "image": "assets/insignias/insignia-de-la-virgen.jpg",
       "description": "Emblema mariano"
     },
     "questions": [
@@ -419,7 +419,7 @@ window.COFRADE_LEVELS = [
     "description": "Cristos, pasos y escenas de la Pasión en La Laguna",
     "badge": {
       "name": "Insignia del Cristo",
-      "image": "assets/insignias/senor-y-misterios.svg",
+      "image": "assets/insignias/insignia-de-cristo.jpg",
       "description": "Emblema dedicado a los Cristos"
     },
     "questions": [
@@ -556,7 +556,7 @@ window.COFRADE_LEVELS = [
     "description": "Hermandades, cofradías y recorridos procesionales",
     "badge": {
       "name": "Insignia Cofrade de Honor",
-      "image": "assets/insignias/cofrade-de-honor.svg",
+      "image": "assets/insignias/cofrade-de-honor.jpg",
       "description": "Corona cofrade dorada"
     },
     "questions": [

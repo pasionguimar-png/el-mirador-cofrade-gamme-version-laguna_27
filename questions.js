@@ -299,9 +299,10 @@ window.COFRADE_LEVELS = [
         ],
         "correct": 0,
         "explanation": "La procesión de Nuestro Padre Jesús de la Sentencia va vinculada a María Santísima de la Amargura.",
-        "image": "assets/senor-sentencia-pregunta.webp",
-        "imageAlt": "Nuestro Padre Jesús de la Sentencia, fotografía aportada para El Mirador Cofrade",
-        "credit": "Fotografía aportada para este proyecto: Señor de la Sentencia"
+        "image": "https://upload.wikimedia.org/wikipedia/commons/2/28/Mar%C3%ADa_Sant%C3%ADsima_de_la_Amargura_2.jpg",
+        "imageAlt": "María Santísima de la Amargura",
+        "credit": "María Santísima de la Amargura",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_Sant%C3%ADsima_de_la_Amargura_2.jpg"
       },
       {
         "category": "Vírgenes de La Laguna",

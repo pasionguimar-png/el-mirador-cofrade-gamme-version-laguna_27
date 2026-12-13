@@ -356,7 +356,7 @@ window.COFRADE_LEVELS = [
       },
       {
         "category": "Vírgenes de La Laguna",
-        "question": "¿Qué imagen se cita en la procesión de la Unción junto a los Santos Varones, San Juan y Santa María Magdalena?",
+        "question": "¿Qué imagen Mariana es protagonista en el Misterio de la Unción junto a los Santos Varones, San Juan y Santa María Magdalena?",
         "answers": [
           "Nuestra Señora del Mayor Dolor",
           "Nuestra Señora de la Candelaria",

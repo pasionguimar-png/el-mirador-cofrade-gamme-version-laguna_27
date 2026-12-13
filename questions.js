@@ -125,16 +125,18 @@ window.COFRADE_LEVELS = [
         "explanation": "La Junta de Hermandades y Cofradías publica información y programas de la Semana Santa lagunera."
       },
       {
-        "category": "Historia de la Semana Santa",
-        "question": "¿Por qué conviene consultar el programa oficial del año correspondiente?",
+        "category": "Adivina la imagen",
+        "question": "Adivina la imagen: ¿qué representa el corazón de la fotografía?",
+        "image": "../cultos_semana_santa_cristo-Recuperado.jpg",
+        "imageAlt": "Detalle del corazón doloroso de una imagen de la Virgen",
         "answers": [
-          "Porque horarios y recorridos pueden variar",
-          "Porque las advocaciones cambian cada semana",
-          "Porque todas las procesiones salen siempre a la misma hora",
-          "Porque no hay procesiones todos los años"
+          "El corazón de la Virgen",
+          "El Sagrado Corazón de Jesús",
+          "La corona de espinas",
+          "El cáliz de la Última Cena"
         ],
         "correct": 0,
-        "explanation": "Los horarios, recorridos y detalles organizativos pueden cambiar de un año a otro."
+        "explanation": "La fotografía muestra el corazón doloroso de la Virgen, atravesado por una espada."
       }
     ]
   },

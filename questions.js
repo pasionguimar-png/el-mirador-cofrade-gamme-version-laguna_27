@@ -126,16 +126,16 @@ window.COFRADE_LEVELS = [
       },
       {
         "category": "Adivina la imagen",
-        "question": "Adivina la imagen: ¿qué representa el corazón de la fotografía?",
+        "question": "¿De quién es este corazón?",
         "image": "../cultos_semana_santa_cristo-Recuperado.jpg",
         "imageAlt": "Detalle del corazón doloroso de una imagen de la Virgen",
         "answers": [
-          "El corazón de la Virgen",
-          "El Sagrado Corazón de Jesús",
-          "La corona de espinas"
+          "Virgen de los Dolores del paso del Calvario",
+          "Virgen de la Soledad de Santo Domingo",
+          "Virgen de los Dolores de las Claras"
         ],
-        "correct": 0,
-        "explanation": "La fotografía muestra el corazón doloroso de la Virgen, atravesado por una espada."
+        "correct": 2,
+        "explanation": "La fotografía muestra el corazón de la Virgen de los Dolores de las Claras."
       }
     ]
   },

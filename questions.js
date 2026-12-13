@@ -48,6 +48,8 @@ window.COFRADE_LEVELS = [
       {
         "category": "Historia de la Semana Santa",
         "question": "¿Qué característica histórica destaca en la Semana Santa de La Laguna?",
+        "image": "../1997-1.jpg",
+        "imageAlt": "Visita del Santísimo Cristo de La Laguna a las parroquias",
         "answers": [
           "Una tradición procesional con raíces en siglos pasados",
           "Que comenzó en el siglo XXI",

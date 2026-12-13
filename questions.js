@@ -1,293 +1,313 @@
 window.COFRADE_LEVELS = [
   {
     "id": 1,
-    "title": "Historia de la Semana Santa",
-    "description": "Orígenes, memoria y patrimonio de la tradición lagunera",
+    "title": "La historia y los templos",
+    "description": "Primeros pasos cofrades y patrimonio de La Laguna",
     "badge": {
-      "name": "Insignia de la Historia",
-      "image": "assets/insignias/insignia-historia.jpg",
-      "description": "Sello dorado del patrimonio lagunero"
+      "name": "Cofrade de Honor",
+      "image": "assets/insignias/cofrade-de-honor.jpg"
     },
     "questions": [
       {
-        "category": "Historia de la Semana Santa",
-        "question": "¿Desde qué siglo están documentadas las procesiones de Semana Santa en La Laguna?",
+        "category": "Nivel 1 · Primeros pasos cofrades",
+        "question": "¿Qué recuerda principalmente la Semana Santa cristiana?",
         "answers": [
-          "Siglo XV",
-          "Siglo XVI",
-          "Siglo XVIII",
-          "Siglo XX"
+          "Tradiciones agrícolas",
+          "La pasión, muerte y resurrección de Jesús",
+          "La llegada del verano"
         ],
         "correct": 1,
-        "explanation": "La tradición procesional lagunera está documentada desde el siglo XVI."
+        "explanation": "La Semana Santa conmemora los acontecimientos centrales de la pasión, muerte y resurrección de Jesús.",
+        "image": "assets/fotos/pregunta-01.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 1",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Historia de la Semana Santa",
-        "question": "¿En qué año se creó la Junta de Hermandades y Cofradías de La Laguna?",
+        "category": "Nivel 1 · Primeros pasos cofrades",
+        "question": "¿Cómo se llama el periodo de preparación de cuarenta días antes de la Semana Santa?",
         "answers": [
-          "1931",
-          "1953",
-          "1975",
-          "1999"
+          "Adviento",
+          "Cuaresma",
+          "Pentecostés"
         ],
         "correct": 1,
-        "explanation": "La Junta de Hermandades y Cofradías fue creada el 2 de enero de 1953."
+        "explanation": "La Cuaresma es el tiempo de preparación que precede a la Semana Santa.",
+        "image": "assets/fotos/pregunta-02.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 2",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Historia de la Semana Santa",
-        "question": "¿Qué institución coordina y representa a las hermandades y cofradías de la ciudad?",
+        "category": "Nivel 1 · Primeros pasos cofrades",
+        "question": "¿Qué día comienza la Semana Santa?",
         "answers": [
-          "La Junta de Hermandades y Cofradías",
-          "El Cabildo Insular",
-          "La Universidad",
-          "Una asociación deportiva"
+          "Domingo de Ramos",
+          "Jueves Santo",
+          "Viernes Santo"
         ],
         "correct": 0,
-        "explanation": "La Junta de Hermandades y Cofradías coordina y representa a las corporaciones cofrades laguneras."
+        "explanation": "La Semana Santa comienza con el Domingo de Ramos.",
+        "image": "assets/fotos/pregunta-03.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 3",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Historia de la Semana Santa",
-        "question": "¿Qué característica histórica destaca en la Semana Santa de La Laguna?",
+        "category": "Nivel 1 · Primeros pasos cofrades",
+        "question": "¿Qué se conmemora el Domingo de Ramos?",
+        "answers": [
+          "La entrada de Jesús en Jerusalén",
+          "La Última Cena",
+          "La Resurrección"
+        ],
+        "correct": 0,
+        "explanation": "El Domingo de Ramos recuerda la entrada de Jesús en Jerusalén.",
         "image": "../1997-1.jpg",
         "imageAlt": "Visita del Santísimo Cristo de La Laguna a las parroquias",
-        "answers": [
-          "Una tradición procesional con raíces en siglos pasados",
-          "Que comenzó en el siglo XXI",
-          "Que solo se celebra dentro de los templos",
-          "Que no participan hermandades"
-        ],
-        "correct": 0,
-        "explanation": "La Semana Santa lagunera cuenta con una tradición procesional documentada desde hace siglos."
+        "credit": "Fotografía aportada para El Mirador Cofrade"
       },
       {
-        "category": "Historia de la Semana Santa",
-        "question": "¿Qué ciudad canaria es el escenario de este juego cofrade?",
+        "category": "Nivel 1 · Primeros pasos cofrades",
+        "question": "¿Cómo se llama el conjunto de actos y procesiones de una hermandad?",
         "answers": [
-          "San Cristóbal de La Laguna",
-          "Arucas",
-          "Puerto del Rosario",
-          "Los Llanos de Aridane"
+          "Estación meteorológica",
+          "Estación de penitencia",
+          "Cabildo insular"
         ],
-        "correct": 0,
-        "explanation": "El juego está dedicado exclusivamente a la Semana Santa de San Cristóbal de La Laguna, en Tenerife."
+        "correct": 1,
+        "explanation": "La estación de penitencia es el recorrido procesional de una cofradía.",
+        "image": "assets/fotos/pregunta-05.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 5",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Historia de la Semana Santa",
-        "question": "¿Qué tipo de patrimonio forman las imágenes y pasos procesionales?",
+        "category": "Nivel 2 · La Laguna y sus templos",
+        "question": "¿En qué isla canaria se encuentra San Cristóbal de La Laguna?",
         "answers": [
-          "Patrimonio artístico y devocional",
-          "Patrimonio industrial",
-          "Patrimonio marítimo",
-          "Patrimonio deportivo"
+          "Gran Canaria",
+          "Tenerife",
+          "La Palma"
         ],
-        "correct": 0,
-        "explanation": "Las imágenes y pasos forman parte del patrimonio artístico, histórico y devocional de la ciudad."
+        "correct": 1,
+        "explanation": "San Cristóbal de La Laguna está en la isla de Tenerife.",
+        "image": "assets/fotos/pregunta-06.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 6",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Historia de la Semana Santa",
-        "question": "¿Qué papel han tenido las hermandades y cofradías en la historia de la Semana Santa lagunera?",
+        "category": "Nivel 2 · La Laguna y sus templos",
+        "question": "¿Qué reconocimiento internacional tiene el casco histórico de La Laguna?",
         "answers": [
-          "Organizar cultos y acompañar las procesiones",
-          "Organizar únicamente conciertos",
-          "Gestionar el transporte público",
-          "Organizar competiciones deportivas"
+          "Patrimonio Mundial de la UNESCO",
+          "Reserva de la Biosfera completa",
+          "Patrimonio submarino"
         ],
         "correct": 0,
-        "explanation": "Las hermandades y cofradías mantienen el culto a sus imágenes y participan en la organización de los actos procesionales."
+        "explanation": "El casco histórico de La Laguna fue inscrito en la Lista del Patrimonio Mundial de la UNESCO.",
+        "image": "assets/fotos/pregunta-07.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 7",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Historia de la Semana Santa",
-        "question": "¿Qué elemento permite seguir la narración de la Pasión durante la Procesión Magna?",
+        "category": "Nivel 2 · La Laguna y sus templos",
+        "question": "¿Qué edificio religioso es la catedral de la ciudad?",
         "answers": [
-          "El orden de los pasos",
-          "El color de los balcones",
-          "La numeración de las calles",
-          "El orden alfabético de los barrios"
+          "Catedral de San Cristóbal de La Laguna",
+          "Basílica de Candelaria",
+          "Iglesia de la Concepción de Santa Cruz"
         ],
         "correct": 0,
-        "explanation": "La Procesión Magna presenta los pasos en un orden que ayuda a seguir los acontecimientos de la Pasión.",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Semana_Santa_La_Laguna_71.jpg/1280px-Semana_Santa_La_Laguna_71.jpg",
-        "imageAlt": "Procesión Magna de Semana Santa en San Cristóbal de La Laguna, 2014",
-        "credit": "Foto: Koppchen · CC BY 3.0 · Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Semana_Santa_La_Laguna_71.jpg",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+        "explanation": "La Catedral de San Cristóbal de La Laguna es la sede catedralicia de la diócesis.",
+        "image": "assets/fotos/pregunta-08.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 8",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Historia de la Semana Santa",
-        "question": "¿Qué organismo es una referencia para consultar el programa cofrade de cada año?",
+        "category": "Nivel 2 · La Laguna y sus templos",
+        "question": "¿Qué templo lagunero es conocido como la Iglesia de la Concepción?",
         "answers": [
-          "La Junta de Hermandades y Cofradías de La Laguna",
-          "Una guía de otra ciudad",
-          "Un calendario escolar",
-          "Una federación deportiva"
+          "Parroquia de Nuestra Señora de la Concepción",
+          "Santuario del Cristo de Tacoronte",
+          "Basílica de San Juan"
         ],
         "correct": 0,
-        "explanation": "La Junta de Hermandades y Cofradías publica información y programas de la Semana Santa lagunera."
+        "explanation": "La Iglesia de Nuestra Señora de la Concepción es uno de los templos históricos de La Laguna.",
+        "image": "assets/fotos/pregunta-09.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 9",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Historia de la Semana Santa",
-        "question": "¿Por qué conviene consultar el programa oficial del año correspondiente?",
+        "category": "Nivel 2 · La Laguna y sus templos",
+        "question": "¿Qué elemento suele ayudar a identificar un templo histórico?",
         "answers": [
-          "Porque horarios y recorridos pueden variar",
-          "Porque las advocaciones cambian cada semana",
-          "Porque todas las procesiones salen siempre a la misma hora",
-          "Porque no hay procesiones todos los años"
+          "Su campanario y arquitectura",
+          "Su código postal únicamente",
+          "El color de los coches cercanos"
         ],
         "correct": 0,
-        "explanation": "Los horarios, recorridos y detalles organizativos pueden cambiar de un año a otro."
+        "explanation": "La arquitectura, las torres y los elementos artísticos ayudan a reconocer los templos.",
+        "image": "assets/fotos/pregunta-10.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 10",
+        "credit": "Añadir autor y licencia de la fotografía"
       }
     ]
   },
   {
     "id": 2,
-    "title": "Días de la Semana Santa",
-    "description": "El calendario de las procesiones de La Laguna",
+    "title": "Tradiciones y días",
+    "description": "Símbolos y celebraciones de la Semana Santa",
     "badge": {
       "name": "Insignia de los Días",
-      "image": "assets/insignias/insignia-de-los-dias.jpg",
-      "description": "Cruz dorada del calendario de Semana Santa"
+      "image": "assets/insignias/insignia-de-los-dias.jpg"
     },
     "questions": [
       {
-        "category": "Días de la Semana Santa",
-        "question": "¿Qué procesión abre la Semana Santa con la Entrada de Jesús en Jerusalén?",
+        "category": "Nivel 3 · Símbolos y tradiciones",
+        "question": "¿Cómo se llama la imagen que representa a Jesús o a María en una procesión?",
         "answers": [
-          "La Entrada de Jesús en Jerusalén",
-          "La Procesión Magna",
-          "La Procesión del Silencio",
-          "La Procesión de la Soledad"
+          "Paso o imagen procesional",
+          "Trono deportivo",
+          "Estandarte civil"
         ],
         "correct": 0,
-        "explanation": "La Entrada de Jesús en Jerusalén se celebra el Domingo de Ramos.",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Semana_Santa_La_Laguna_24.jpg/1280px-Semana_Santa_La_Laguna_24.jpg",
-        "imageAlt": "Procesión Solemne de Ramos en San Cristóbal de La Laguna, 13 de abril de 2014",
-        "credit": "Foto: Koppchen · CC BY 3.0 · Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Semana_Santa_La_Laguna_24.jpg",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+        "explanation": "Las imágenes procesionales forman parte central de los pasos de Semana Santa.",
+        "image": "assets/fotos/pregunta-11.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 11",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Días de la Semana Santa",
-        "question": "¿En qué día se celebra la procesión de las Lágrimas de San Pedro y Nuestra Señora de los Dolores?",
+        "category": "Nivel 3 · Símbolos y tradiciones",
+        "question": "¿Qué es un palio en una procesión?",
         "answers": [
-          "Lunes Santo",
-          "Martes Santo",
-          "Miércoles Santo",
-          "Jueves Santo"
+          "Un tipo de incienso",
+          "Dosel sostenido por varales sobre una imagen mariana",
+          "Una campana del templo"
         ],
         "correct": 1,
-        "explanation": "Esta procesión figura en el programa del Martes Santo."
+        "explanation": "El palio es un dosel que cubre algunas imágenes de la Virgen.",
+        "image": "assets/fotos/pregunta-12.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 12",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Días de la Semana Santa",
-        "question": "¿Qué día se celebra la procesión de Nuestro Padre Jesús Nazareno, Nuestra Señora de la Soledad y Ecce Homo?",
+        "category": "Nivel 3 · Símbolos y tradiciones",
+        "question": "¿Qué suele indicar el estandarte de una cofradía?",
         "answers": [
-          "Domingo de Ramos",
-          "Martes Santo",
-          "Miércoles Santo",
-          "Viernes Santo"
-        ],
-        "correct": 2,
-        "explanation": "Esta procesión está programada para el Miércoles Santo.",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Semana_Santa_La_Laguna_56.jpg/960px-Semana_Santa_La_Laguna_56.jpg",
-        "imageAlt": "Procesión del paso del Ecce Homo en La Laguna, 2014",
-        "credit": "Foto: Koppchen · CC BY 3.0 · Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Semana_Santa_La_Laguna_56.jpg",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
-      },
-      {
-        "category": "Días de la Semana Santa",
-        "question": "¿En qué día se celebra la procesión de la Santa Cena?",
-        "answers": [
-          "Miércoles Santo",
-          "Jueves Santo",
-          "Viernes Santo",
-          "Sábado Santo"
-        ],
-        "correct": 1,
-        "explanation": "La procesión de la Santa Cena está incluida en los actos del Jueves Santo."
-      },
-      {
-        "category": "Días de la Semana Santa",
-        "question": "¿Qué día tiene lugar la Madrugada del Santísimo Cristo de La Laguna?",
-        "answers": [
-          "Madrugada del Viernes Santo",
-          "Madrugada del Jueves Santo",
-          "Sábado Santo",
-          "Domingo de Resurrección"
+          "Su identidad y advocación",
+          "El recorrido del tranvía",
+          "La hora del amanecer"
         ],
         "correct": 0,
-        "explanation": "La tradicional Madrugada del Santísimo Cristo de La Laguna tiene lugar en la madrugada del Viernes Santo."
+        "explanation": "Los estandartes identifican a la hermandad o cofradía.",
+        "image": "assets/fotos/pregunta-13.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 13",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Días de la Semana Santa",
-        "question": "¿En qué día se celebra la Procesión Magna?",
+        "category": "Nivel 3 · Símbolos y tradiciones",
+        "question": "¿Qué es una advocación mariana?",
         "answers": [
-          "Domingo de Ramos",
-          "Jueves Santo",
-          "Viernes Santo",
-          "Domingo de Resurrección"
+          "Un título o forma de veneración de la Virgen María",
+          "Una técnica de restauración",
+          "Un instrumento musical"
         ],
-        "correct": 2,
-        "explanation": "La Procesión Magna forma parte de los actos del Viernes Santo."
+        "correct": 0,
+        "explanation": "Las advocaciones identifican distintas formas de veneración a María.",
+        "image": "assets/fotos/pregunta-14.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 14",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Días de la Semana Santa",
-        "question": "¿Qué día se celebra la Procesión del Silencio con el Señor Difunto?",
+        "category": "Nivel 3 · Símbolos y tradiciones",
+        "question": "¿Qué función tiene el incienso en muchas celebraciones?",
         "answers": [
-          "Martes Santo",
-          "Jueves Santo",
-          "Viernes Santo",
-          "Domingo de Resurrección"
+          "Acompañar la liturgia con su aroma",
+          "Iluminar las calles",
+          "Marcar el ritmo de los pasos"
         ],
-        "correct": 2,
-        "explanation": "La Procesión del Silencio con el Señor Difunto se celebra el Viernes Santo."
+        "correct": 0,
+        "explanation": "El incienso se utiliza en diversas celebraciones litúrgicas como signo ritual.",
+        "image": "assets/fotos/pregunta-15.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 15",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Días de la Semana Santa",
-        "question": "¿Qué día se celebra la Procesión de la Soledad?",
+        "category": "Nivel 4 · Días de la Semana Santa",
+        "question": "¿Qué se recuerda el Jueves Santo?",
         "answers": [
-          "Sábado Santo",
-          "Lunes Santo",
-          "Domingo de Ramos",
+          "La Última Cena",
+          "La entrada en Jerusalén",
+          "La llegada de los Reyes Magos"
+        ],
+        "correct": 0,
+        "explanation": "El Jueves Santo recuerda la Última Cena.",
+        "image": "assets/fotos/pregunta-16.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 16",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 4 · Días de la Semana Santa",
+        "question": "¿Qué se conmemora el Viernes Santo?",
+        "answers": [
+          "La Resurrección",
+          "La pasión y muerte de Jesús",
+          "La Ascensión"
+        ],
+        "correct": 1,
+        "explanation": "El Viernes Santo está dedicado a la pasión y muerte de Jesús.",
+        "image": "assets/fotos/pregunta-17.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 17",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 4 · Días de la Semana Santa",
+        "question": "¿Qué celebra el Domingo de Resurrección?",
+        "answers": [
+          "La Resurrección de Jesús",
+          "La presentación en el templo",
+          "El bautismo de Jesús"
+        ],
+        "correct": 0,
+        "explanation": "El Domingo de Resurrección celebra la resurrección de Jesús.",
+        "image": "assets/fotos/pregunta-18.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 18",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 4 · Días de la Semana Santa",
+        "question": "¿Cómo se conoce también al Domingo de Resurrección?",
+        "answers": [
+          "Domingo de Pascua",
+          "Domingo de Adviento",
+          "Domingo de Ceniza"
+        ],
+        "correct": 0,
+        "explanation": "Domingo de Pascua es otro nombre habitual para el Domingo de Resurrección.",
+        "image": "assets/fotos/pregunta-19.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 19",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 4 · Días de la Semana Santa",
+        "question": "¿Qué día precede al Domingo de Ramos?",
+        "answers": [
+          "Sábado anterior",
+          "Miércoles de Ceniza",
           "Jueves Santo"
         ],
         "correct": 0,
-        "explanation": "La Procesión de la Soledad figura en el programa del Sábado Santo."
-      },
-      {
-        "category": "Días de la Semana Santa",
-        "question": "¿En qué día tiene lugar la procesión del Santísimo Cristo Resucitado?",
-        "answers": [
-          "Viernes Santo",
-          "Sábado Santo",
-          "Domingo de Resurrección",
-          "Martes Santo"
-        ],
-        "correct": 2,
-        "explanation": "La procesión del Santísimo Cristo Resucitado corresponde al Domingo de Resurrección."
-      },
-      {
-        "category": "Días de la Semana Santa",
-        "question": "¿Qué día de la Semana Santa precede al Domingo de Resurrección?",
-        "answers": [
-          "Jueves Santo",
-          "Viernes Santo",
-          "Sábado Santo",
-          "Domingo de Ramos"
-        ],
-        "correct": 2,
-        "explanation": "El Sábado Santo es el día que precede al Domingo de Resurrección."
+        "explanation": "El Domingo de Ramos llega después del sábado que lo precede.",
+        "image": "assets/fotos/pregunta-20.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 20",
+        "credit": "Añadir autor y licencia de la fotografía"
       }
     ]
   },
   {
     "id": 3,
-    "title": "Vírgenes de La Laguna",
-    "description": "Advocaciones marianas de la Semana Santa lagunera",
+    "title": "Hermandades e imaginería",
+    "description": "Cofradías, arte e imágenes devocionales",
     "badge": {
-      "name": "Insignia Mariana",
-      "image": "assets/insignias/insignia-de-la-virgen.jpg",
-      "description": "Emblema mariano"
+      "name": "Insignia de Historia",
+      "image": "assets/insignias/insignia-historia.jpg"
     },
     "questions": [
       {
@@ -307,386 +327,432 @@ window.COFRADE_LEVELS = [
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_Sant%C3%ADsima_de_la_Amargura_2.jpg"
       },
       {
-        "category": "Vírgenes de La Laguna",
-        "question": "¿Qué imagen mariana es conocida popularmente como «La Predilecta»?",
+        "category": "Nivel 5 · Hermandades y cofradías",
+        "question": "¿Quién suele dirigir una hermandad?",
         "answers": [
-          "Nuestra Señora de los Dolores",
-          "Nuestra Señora de la Soledad",
-          "Nuestra Señora de las Angustias",
-          "Nuestra Señora del Mayor Dolor"
+          "Un órgano de gobierno elegido según sus estatutos",
+          "El director del colegio",
+          "El conductor del tranvía"
         ],
         "correct": 0,
-        "explanation": "Nuestra Señora de los Dolores es conocida popularmente como «La Predilecta»."
+        "explanation": "La organización concreta depende de los estatutos de cada hermandad.",
+        "image": "assets/fotos/pregunta-22.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 22",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Vírgenes de La Laguna",
-        "question": "¿Qué advocación acompaña al Santísimo Cristo de las Caídas en el nombre de una de las corporaciones laguneras?",
+        "category": "Nivel 5 · Hermandades y cofradías",
+        "question": "¿Qué es un hermano o hermana de una cofradía?",
         "answers": [
-          "No aparece una advocación mariana en el nombre de esa cofradía",
-          "Nuestra Señora del Carmen",
-          "Virgen de Candelaria",
-          "Nuestra Señora de la Paz"
+          "Una persona que pertenece a ella",
+          "Un visitante ocasional necesariamente",
+          "Un músico contratado siempre"
         ],
         "correct": 0,
-        "explanation": "La Cofradía del Santísimo Cristo de las Caídas lleva ese título; no incluye una advocación mariana en su nombre."
+        "explanation": "Los miembros forman parte de la vida y actividades de la hermandad.",
+        "image": "assets/fotos/pregunta-23.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 23",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Vírgenes de La Laguna",
-        "question": "¿Qué imagen mariana figura junto al Señor Atado a la Columna en la denominación de su cofradía?",
+        "category": "Nivel 5 · Hermandades y cofradías",
+        "question": "¿Qué es una procesión?",
         "answers": [
-          "Nuestra Señora de las Angustias",
-          "María Santísima de la Amargura",
-          "Nuestra Señora de la Soledad",
-          "Nuestra Señora del Mayor Dolor"
+          "Un recorrido religioso organizado",
+          "Una exposición de coches",
+          "Un desfile deportivo"
         ],
         "correct": 0,
-        "explanation": "La corporación se denomina Cofradía de la Flagelación de Nuestro Señor Jesucristo, Nuestra Señora de las Angustias y Santísimo Cristo de los Remedios."
+        "explanation": "Una procesión es un acto público de carácter religioso.",
+        "image": "assets/fotos/pregunta-24.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 24",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Vírgenes de La Laguna",
-        "question": "¿Qué advocación aparece vinculada al Santísimo Cristo del Calvario?",
+        "category": "Nivel 5 · Hermandades y cofradías",
+        "question": "¿Por qué es importante respetar las procesiones?",
         "answers": [
-          "María Santísima de los Dolores",
-          "Nuestra Señora de la Amargura",
-          "Nuestra Señora de la Piedad",
-          "Nuestra Señora de la Soledad"
+          "Porque son actos religiosos y patrimonio cultural de la comunidad",
+          "Porque no se puede caminar por la ciudad nunca",
+          "Porque son competiciones"
         ],
         "correct": 0,
-        "explanation": "La Venerable Hermandad Sacramental de San Lázaro incluye a María Santísima de los Dolores junto al Cristo del Calvario."
+        "explanation": "El respeto permite que participantes y público vivan el acto adecuadamente.",
+        "image": "assets/fotos/pregunta-25.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 25",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Vírgenes de La Laguna",
-        "question": "¿Qué imagen se cita en la procesión de la Unción junto a los Santos Varones, San Juan y Santa María Magdalena?",
+        "category": "Nivel 6 · Arte e imaginería",
+        "question": "¿Qué estudia la imaginería religiosa?",
         "answers": [
-          "Nuestra Señora del Mayor Dolor",
-          "Nuestra Señora de la Candelaria",
-          "Nuestra Señora de la Concepción",
-          "Nuestra Señora de los Remedios"
+          "La creación de imágenes de temática religiosa",
+          "La fabricación de instrumentos de viento",
+          "La cartografía"
         ],
         "correct": 0,
-        "explanation": "El programa recoge a Nuestra Señora del Mayor Dolor en el conjunto procesional de la Unción."
+        "explanation": "La imaginería es el arte de realizar imágenes, especialmente de carácter religioso.",
+        "image": "assets/fotos/pregunta-26.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 26",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Vírgenes de La Laguna",
-        "question": "¿Qué advocación acompaña al Santísimo Cristo de la Laguna en el Viernes Santo?",
+        "category": "Nivel 6 · Arte e imaginería",
+        "question": "¿Qué material se ha utilizado tradicionalmente en muchas esculturas religiosas?",
         "answers": [
-          "La Dolorosa",
-          "Nuestra Señora del Carmen",
-          "Virgen de la Paz",
-          "Nuestra Señora de la Candelaria"
+          "Madera policromada",
+          "Cartón de embalaje exclusivamente",
+          "Acero inoxidable siempre"
         ],
         "correct": 0,
-        "explanation": "En la relación de procesiones figura el Cristo de La Laguna acompañado de la Dolorosa, San Juan y la Magdalena."
+        "explanation": "La madera policromada es frecuente en la escultura religiosa histórica.",
+        "image": "assets/fotos/pregunta-27.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 27",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Vírgenes de La Laguna",
-        "question": "¿Qué imagen mariana se vincula a la procesión del Lignum Crucis?",
+        "category": "Nivel 6 · Arte e imaginería",
+        "question": "¿Qué significa policromía?",
         "answers": [
-          "La Piedad",
-          "La Amargura",
-          "La Soledad",
-          "La Candelaria"
+          "Aplicación de varios colores",
+          "Tallado de piedra sin color",
+          "Uso de una sola pieza de metal"
         ],
         "correct": 0,
-        "explanation": "La procesión se denomina del Lignum Crucis y la Piedad."
+        "explanation": "La policromía consiste en aplicar color a una superficie.",
+        "image": "assets/fotos/pregunta-28.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 28",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Vírgenes de La Laguna",
-        "question": "¿Qué advocación aparece en el título de la hermandad que acompaña a Jesús ante Caifás?",
+        "category": "Nivel 6 · Arte e imaginería",
+        "question": "¿Quién se encarga profesionalmente de conservar y restaurar obras de arte?",
         "answers": [
-          "Nuestra Señora de los Dolores",
-          "Nuestra Señora de las Angustias",
-          "Nuestra Señora de la Soledad",
-          "María Santísima de la Amargura"
+          "Un conservador-restaurador",
+          "Un árbitro",
+          "Un meteorólogo"
         ],
         "correct": 0,
-        "explanation": "La corporación se denomina Hermandad y Cofradía de Jesús ante Caifás y Nuestra Señora de los Dolores."
+        "explanation": "La conservación y restauración requiere conocimientos técnicos especializados.",
+        "image": "assets/fotos/pregunta-29.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 29",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Vírgenes de La Laguna",
-        "question": "¿Qué advocación mariana aparece junto al Cristo Resucitado en el título de una hermandad lagunera?",
+        "category": "Nivel 6 · Arte e imaginería",
+        "question": "¿Por qué no se deben tocar las imágenes antiguas?",
         "answers": [
-          "Nuestra Señora de la Soledad",
-          "Nuestra Señora de la Piedad",
-          "Nuestra Señora de las Angustias",
-          "Nuestra Señora del Mayor Dolor"
+          "Para evitar daños en materiales y superficies delicadas",
+          "Porque cambian de color al instante",
+          "Porque pesan demasiado"
         ],
         "correct": 0,
-        "explanation": "La Venerable Hermandad del Santísimo Rosario incluye a Nuestra Señora de la Soledad y al Santísimo Cristo Resucitado."
+        "explanation": "El contacto puede deteriorar materiales, policromías y acabados.",
+        "image": "assets/fotos/pregunta-30.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 30",
+        "credit": "Añadir autor y licencia de la fotografía"
       }
     ]
   },
   {
     "id": 4,
-    "title": "Cristos y misterios",
-    "description": "Cristos, pasos y escenas de la Pasión en La Laguna",
+    "title": "La Semana Santa lagunera",
+    "description": "La ciudad, sus cortejos y sus tradiciones",
     "badge": {
-      "name": "Insignia del Cristo",
-      "image": "assets/insignias/insignia-de-cristo.jpg",
-      "description": "Emblema dedicado a los Cristos"
+      "name": "Insignia de la Virgen",
+      "image": "assets/insignias/insignia-de-la-virgen.jpg"
     },
     "questions": [
       {
-        "category": "Cristos y misterios",
-        "question": "¿Qué imagen protagoniza la Madrugada del Viernes Santo lagunero?",
+        "category": "Nivel 7 · La Laguna cofrade",
+        "question": "¿Qué entidad agrupa a hermandades y cofradías de La Laguna?",
         "answers": [
-          "Santísimo Cristo de La Laguna",
-          "Cristo del Calvario",
-          "Cristo de las Caídas",
-          "Cristo de la Buena Muerte"
+          "Junta de Hermandades y Cofradías de La Laguna",
+          "Federación de deportes acuáticos",
+          "Cabildo de otra isla"
         ],
         "correct": 0,
-        "explanation": "El Santísimo Cristo de La Laguna protagoniza este recorrido tradicional de la madrugada.",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/At_La_Laguna%2C_Tenerife_2019_146.jpg/960px-At_La_Laguna%2C_Tenerife_2019_146.jpg",
-        "imageAlt": "Imagen del Santísimo Cristo de La Laguna",
-        "credit": "Foto: Mike Peel · CC BY-SA 4.0 · Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:At_La_Laguna,_Tenerife_2019_146.jpg",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        "explanation": "La Junta de Hermandades y Cofradías es una referencia organizativa de la Semana Santa lagunera.",
+        "image": "assets/fotos/pregunta-31.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 31",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Cristos y misterios",
-        "question": "¿Qué representa el paso de la Santa Cena?",
+        "category": "Nivel 7 · La Laguna cofrade",
+        "question": "¿En qué municipio se desarrolla la Semana Santa lagunera?",
         "answers": [
-          "La entrada en Jerusalén",
-          "La última cena de Jesús con sus discípulos",
-          "La crucifixión",
-          "La resurrección"
-        ],
-        "correct": 1,
-        "explanation": "La Santa Cena representa la última cena de Jesús con sus discípulos."
-      },
-      {
-        "category": "Cristos y misterios",
-        "question": "¿Qué episodio representa Jesús ante Caifás?",
-        "answers": [
-          "El prendimiento y comparecencia ante el sumo sacerdote",
-          "La entrada en Jerusalén",
-          "La resurrección",
-          "La multiplicación de los panes"
+          "San Cristóbal de La Laguna",
+          "Adeje",
+          "Arona"
         ],
         "correct": 0,
-        "explanation": "El misterio representa a Jesús ante Caifás."
+        "explanation": "La Semana Santa lagunera tiene como escenario principal el municipio de San Cristóbal de La Laguna.",
+        "image": "assets/fotos/pregunta-32.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 32",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Cristos y misterios",
-        "question": "¿Qué imagen procesiona el Domingo de Ramos con la Cofradía del Santísimo Cristo de las Caídas?",
+        "category": "Nivel 7 · La Laguna cofrade",
+        "question": "¿Qué espacio urbano destaca por su relación con los templos históricos?",
         "answers": [
-          "Santísimo Cristo de las Caídas",
-          "Cristo del Amor Misericordioso",
-          "Cristo de los Remedios",
-          "Cristo Resucitado"
+          "El casco histórico",
+          "Una zona industrial portuaria",
+          "Un parque temático"
         ],
         "correct": 0,
-        "explanation": "La procesión del Santísimo Cristo de las Caídas está programada para el Domingo de Ramos."
+        "explanation": "El casco histórico concentra numerosos edificios patrimoniales y religiosos.",
+        "image": "assets/fotos/pregunta-33.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 33",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Cristos y misterios",
-        "question": "¿Qué advocación de Cristo sale en procesión el Lunes Santo desde el entorno de la Catedral según el programa?",
+        "category": "Nivel 7 · La Laguna cofrade",
+        "question": "¿Qué fuente es adecuada para confirmar horarios y recorridos procesionales actuales?",
         "answers": [
-          "Santísimo Cristo del Amor Misericordioso",
-          "Cristo Resucitado",
-          "Cristo de la Buena Muerte",
-          "Cristo de las Caídas"
+          "La información oficial de las hermandades y del Ayuntamiento",
+          "Un comentario anónimo antiguo",
+          "Un horario de otro municipio"
         ],
         "correct": 0,
-        "explanation": "El programa incluye la procesión del Santísimo Cristo del Amor Misericordioso el Lunes Santo."
+        "explanation": "Los horarios y recorridos pueden cambiar; conviene consultar fuentes oficiales actualizadas.",
+        "image": "assets/fotos/pregunta-34.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 34",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Cristos y misterios",
-        "question": "¿Qué misterio se relaciona con el Señor del Huerto?",
+        "category": "Nivel 7 · La Laguna cofrade",
+        "question": "¿Qué actitud ayuda a cuidar el patrimonio cofrade?",
         "answers": [
-          "La oración de Jesús en el Huerto",
-          "La coronación de espinas",
-          "La flagelación",
-          "El descendimiento"
+          "Respetar las imágenes, templos y normas de visita",
+          "Subirse a los pasos para hacer fotos",
+          "Tocar las piezas expuestas"
         ],
         "correct": 0,
-        "explanation": "El Señor del Huerto representa la oración de Jesús en Getsemaní."
+        "explanation": "El respeto y el cuidado contribuyen a conservar el patrimonio.",
+        "image": "assets/fotos/pregunta-35.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 35",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Cristos y misterios",
-        "question": "¿Qué imagen da nombre a la procesión del Jueves Santo vinculada a la parroquia de San Lázaro?",
+        "category": "Nivel 8 · Música y cortejos",
+        "question": "¿Qué instrumento es habitual en bandas que acompañan procesiones?",
         "answers": [
-          "Santísimo Cristo del Calvario",
-          "Cristo de La Laguna",
-          "Cristo Resucitado",
-          "Cristo de las Caídas"
+          "Corneta",
+          "Piano de cola",
+          "Arpa eléctrica"
         ],
         "correct": 0,
-        "explanation": "El Santísimo Cristo del Calvario procesiona el Jueves Santo."
+        "explanation": "Las cornetas y tambores son habituales en algunas formaciones procesionales.",
+        "image": "assets/fotos/pregunta-36.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 36",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Cristos y misterios",
-        "question": "¿Qué representa el Lignum Crucis?",
+        "category": "Nivel 8 · Música y cortejos",
+        "question": "¿Qué marca normalmente el ritmo de una marcha procesional?",
         "answers": [
-          "Una reliquia de la Santa Cruz",
-          "La corona de espinas",
-          "El sepulcro vacío",
-          "La palma del Domingo de Ramos"
+          "La música de la banda",
+          "El tráfico",
+          "Las campanas de un reloj digital"
         ],
         "correct": 0,
-        "explanation": "Lignum Crucis significa la madera de la Cruz y alude a una reliquia de la Santa Cruz."
+        "explanation": "Las marchas procesionales acompañan y marcan el ambiente del cortejo.",
+        "image": "assets/fotos/pregunta-37.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 37",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Cristos y misterios",
-        "question": "¿Qué imagen yacente es acompañada en el traslado del Señor Difunto?",
+        "category": "Nivel 8 · Música y cortejos",
+        "question": "¿Qué es un cirial?",
         "answers": [
-          "Santísimo Cristo Difunto",
-          "Cristo de las Caídas",
-          "Cristo del Amor Misericordioso",
-          "Cristo Predicador"
+          "Un soporte alto para una vela",
+          "Un tipo de tambor",
+          "Un estandarte bordado"
         ],
         "correct": 0,
-        "explanation": "La Procesión del Silencio acompaña al Señor Difunto desde la Catedral hasta Santo Domingo."
+        "explanation": "Los ciriales son grandes candeleros que se llevan en determinadas ceremonias.",
+        "image": "assets/fotos/pregunta-38.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 38",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Cristos y misterios",
-        "question": "¿Qué imagen se relaciona con el Domingo de Resurrección?",
+        "category": "Nivel 8 · Música y cortejos",
+        "question": "¿Qué es un incensario?",
         "answers": [
-          "Santísimo Cristo Resucitado",
-          "Cristo del Calvario",
-          "Cristo de la Humildad y Paciencia",
-          "Cristo de la Buena Muerte"
+          "Un recipiente para quemar incienso",
+          "Una caja para guardar partituras",
+          "Un instrumento de cuerda"
         ],
         "correct": 0,
-        "explanation": "El programa incluye la procesión del Santísimo Cristo Resucitado el Domingo de Resurrección."
+        "explanation": "El incensario es el recipiente donde se quema el incienso.",
+        "image": "assets/fotos/pregunta-39.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 39",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 8 · Música y cortejos",
+        "question": "¿Qué función tiene el silencio del público durante ciertos momentos?",
+        "answers": [
+          "Facilitar el recogimiento y el respeto",
+          "Acelerar la procesión",
+          "Sustituir a la banda"
+        ],
+        "correct": 0,
+        "explanation": "El silencio puede formar parte del carácter solemne de algunos momentos.",
+        "image": "assets/fotos/pregunta-40.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 40",
+        "credit": "Añadir autor y licencia de la fotografía"
       }
     ]
   },
   {
     "id": 5,
-    "title": "Hermandades y procesiones",
-    "description": "Hermandades, cofradías y recorridos procesionales",
+    "title": "Maestría cofrade",
+    "description": "Conocimientos generales de Cristo y la Semana Santa",
     "badge": {
-      "name": "Insignia Cofrade de Honor",
-      "image": "assets/insignias/cofrade-de-honor.jpg",
-      "description": "Corona cofrade dorada"
+      "name": "Insignia de Cristo",
+      "image": "assets/insignias/insignia-de-cristo.jpg"
     },
     "questions": [
       {
-        "category": "Hermandades y procesiones",
-        "question": "¿Qué imágenes aparecen en el paso de la fotografía de la Semana Santa lagunera?",
+        "category": "Nivel 9 · Semana Santa para todos",
+        "question": "¿Cómo debe comportarse el público durante una procesión?",
         "answers": [
-          "La Verónica y la Santa Faz",
-          "El Señor Difunto y la Soledad",
-          "Jesús ante Caifás y el Ecce Homo",
-          "El Cristo del Calvario y San Juan"
+          "Con respeto y sin obstaculizar el cortejo",
+          "Cruzando continuamente delante de los pasos",
+          "Gritando para llamar la atención"
         ],
         "correct": 0,
-        "explanation": "La fotografía documenta la procesión con las imágenes del paso de la Verónica y de la Santa Faz, en La Laguna, el 16 de abril de 2014.",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Semana_Santa_La_Laguna_50.jpg/1280px-Semana_Santa_La_Laguna_50.jpg",
-        "imageAlt": "Procesión con las imágenes del paso de la Verónica y de la Santa Faz en La Laguna, 16 de abril de 2014",
-        "credit": "Foto: Koppchen · CC BY 3.0 · Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Semana_Santa_La_Laguna_50.jpg",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+        "explanation": "El respeto y dejar libre el recorrido ayuda a participantes y espectadores.",
+        "image": "assets/fotos/pregunta-41.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 41",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Hermandades y procesiones",
-        "question": "¿Qué hermandad está vinculada al Santísimo Cristo de La Laguna?",
+        "category": "Nivel 9 · Semana Santa para todos",
+        "question": "¿Qué conviene hacer antes de fotografiar dentro de un templo?",
         "answers": [
-          "Pontificia, Real y Venerable Esclavitud del Santísimo Cristo de La Laguna",
-          "Hermandad de San Lázaro",
-          "Cofradía de la Entrada en Jerusalén",
-          "Hermandad del Rosario"
+          "Comprobar las normas del lugar",
+          "Usar siempre flash",
+          "Mover los objetos para mejorar la foto"
         ],
         "correct": 0,
-        "explanation": "La Esclavitud es la corporación vinculada al Santísimo Cristo de La Laguna."
+        "explanation": "Cada templo puede tener normas específicas sobre fotografía.",
+        "image": "assets/fotos/pregunta-42.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 42",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Hermandades y procesiones",
-        "question": "¿Qué hermandad acompaña al Señor del Huerto?",
+        "category": "Nivel 9 · Semana Santa para todos",
+        "question": "¿Qué aporta la Semana Santa a la cultura local?",
         "answers": [
-          "Hermandad Franciscana de la Oración en el Huerto",
-          "Cofradía de la Flagelación",
-          "Hermandad de la Sangre",
-          "Cofradía de la Piedad"
+          "Tradición, arte, música, historia y participación comunitaria",
+          "Solo actividad comercial",
+          "Únicamente competiciones deportivas"
         ],
         "correct": 0,
-        "explanation": "La Hermandad Franciscana de la Oración en el Huerto está vinculada a este paso."
+        "explanation": "La Semana Santa reúne expresiones religiosas, artísticas y culturales.",
+        "image": "assets/fotos/pregunta-43.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 43",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Hermandades y procesiones",
-        "question": "¿Qué corporación acompaña a Jesús ante Caifás?",
+        "category": "Nivel 9 · Semana Santa para todos",
+        "question": "¿Por qué es importante verificar los datos históricos?",
         "answers": [
-          "Hermandad y Cofradía de Jesús ante Caifás y Nuestra Señora de los Dolores",
-          "Esclavitud del Cristo de La Laguna",
-          "Hermandad del Rosario",
-          "Cofradía del Cristo de las Caídas"
+          "Para difundir información rigurosa y evitar errores",
+          "Para que las preguntas sean más difíciles sin motivo",
+          "Porque todas las fuentes dicen lo mismo"
         ],
         "correct": 0,
-        "explanation": "La propia denominación de la hermandad recoge a Jesús ante Caifás y Nuestra Señora de los Dolores."
+        "explanation": "La consulta de fuentes fiables ayuda a comunicar la historia con rigor.",
+        "image": "assets/fotos/pregunta-44.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 44",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Hermandades y procesiones",
-        "question": "¿Qué corporación está vinculada al Cristo del Calvario y a San Lázaro?",
+        "category": "Nivel 9 · Semana Santa para todos",
+        "question": "¿Qué hacer si no conoces el significado de una tradición?",
         "answers": [
-          "Venerable Hermandad Sacramental de San Lázaro",
-          "Hermandad Franciscana de la Oración en el Huerto",
-          "Cofradía de la Entrada en Jerusalén",
-          "Esclavitud del Cristo de La Laguna"
+          "Preguntar a fuentes oficiales o personas conocedoras",
+          "Inventar una explicación",
+          "Difundir el primer rumor"
         ],
         "correct": 0,
-        "explanation": "La Venerable Hermandad Sacramental de San Lázaro incluye la Cofradía Penitencial del Cristo del Calvario."
+        "explanation": "Consultar fuentes fiables es la mejor manera de aprender.",
+        "image": "assets/fotos/pregunta-45.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 45",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Hermandades y procesiones",
-        "question": "¿Qué corporación acompaña al Señor Difunto en su traslado?",
+        "category": "Nivel 10 · Gran maestría cofrade",
+        "question": "¿Qué significa que La Laguna sea Patrimonio Mundial?",
         "answers": [
-          "Cofradía de Penitentes de la Misericordia",
-          "Cofradía de la Entrada en Jerusalén",
-          "Hermandad del Rosario",
-          "Cofradía de la Flagelación"
+          "Que su valor cultural universal ha sido reconocido por la UNESCO",
+          "Que todos sus edificios son nuevos",
+          "Que no puede recibir visitantes"
         ],
         "correct": 0,
-        "explanation": "El programa señala a la Cofradía de Penitentes de la Misericordia en el traslado del Señor Difunto."
+        "explanation": "La UNESCO reconoce el valor universal excepcional del conjunto histórico.",
+        "image": "assets/fotos/pregunta-46.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 46",
+        "credit": "Añadir autor y licencia de la fotografía"
       },
       {
-        "category": "Hermandades y procesiones",
-        "question": "¿Qué día se celebra la procesión de las Lágrimas de San Pedro y Nuestra Señora de los Dolores?",
+        "category": "Nivel 10 · Gran maestría cofrade",
+        "question": "¿Qué relación existe entre una advocación y una imagen?",
         "answers": [
-          "Lunes Santo",
-          "Martes Santo",
-          "Miércoles Santo",
-          "Jueves Santo"
-        ],
-        "correct": 1,
-        "explanation": "La procesión de las Lágrimas de San Pedro y Nuestra Señora de los Dolores figura el Martes Santo."
-      },
-      {
-        "category": "Hermandades y procesiones",
-        "question": "¿Qué día se celebra la procesión de Nuestro Padre Jesús Nazareno, Nuestra Señora de la Soledad y Ecce Homo?",
-        "answers": [
-          "Domingo de Ramos",
-          "Martes Santo",
-          "Miércoles Santo",
-          "Viernes Santo"
-        ],
-        "correct": 2,
-        "explanation": "Esta procesión está programada para el Miércoles Santo."
-      },
-      {
-        "category": "Hermandades y procesiones",
-        "question": "¿Qué día se celebra la procesión del Santísimo Cristo de la Humildad y Paciencia y Nuestra Señora de la Soledad?",
-        "answers": [
-          "Lunes Santo",
-          "Martes Santo",
-          "Jueves Santo",
-          "Sábado Santo"
-        ],
-        "correct": 2,
-        "explanation": "La procesión del Cristo de la Humildad y Paciencia y Nuestra Señora de la Soledad figura el Jueves Santo."
-      },
-      {
-        "category": "Hermandades y procesiones",
-        "question": "¿A qué templo llega la Procesión del Silencio con el Señor Difunto?",
-        "answers": [
-          "Parroquia de Santo Domingo de Guzmán",
-          "Parroquia de San Lázaro",
-          "Iglesia de la Concepción",
-          "Real Santuario del Cristo"
+          "La advocación identifica el título devocional bajo el que se representa",
+          "Son siempre dos materiales de escultura",
+          "No tienen relación"
         ],
         "correct": 0,
-        "explanation": "La Procesión del Silencio termina en la parroquia de Santo Domingo de Guzmán."
+        "explanation": "La advocación da nombre o título a la representación religiosa.",
+        "image": "assets/fotos/pregunta-47.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 47",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 10 · Gran maestría cofrade",
+        "question": "¿Qué debe hacerse si una fuente ofrece un recorrido procesional de otro año?",
+        "answers": [
+          "Comprobar el programa oficial del año actual",
+          "Darlo por válido automáticamente",
+          "Cambiar la fecha sin consultar"
+        ],
+        "correct": 0,
+        "explanation": "Los recorridos y horarios pueden variar de un año a otro.",
+        "image": "assets/fotos/pregunta-48.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 48",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 10 · Gran maestría cofrade",
+        "question": "¿Qué combina el patrimonio cofrade?",
+        "answers": [
+          "Fe, historia, arte, música y tradición",
+          "Solo arquitectura moderna",
+          "Solo gastronomía"
+        ],
+        "correct": 0,
+        "explanation": "El patrimonio cofrade reúne distintas dimensiones culturales y religiosas.",
+        "image": "assets/fotos/pregunta-49.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 49",
+        "credit": "Añadir autor y licencia de la fotografía"
+      },
+      {
+        "category": "Nivel 10 · Gran maestría cofrade",
+        "question": "¿Cuál es la mejor manera de disfrutar de la Semana Santa de La Laguna?",
+        "answers": [
+          "Con curiosidad, respeto y atención a la información oficial",
+          "Interrumpiendo los actos",
+          "Ignorando las indicaciones"
+        ],
+        "correct": 0,
+        "explanation": "La participación respetuosa permite valorar mejor la tradición.",
+        "image": "assets/fotos/pregunta-50.jpg",
+        "imageAlt": "Fotografía de la Semana Santa de La Laguna para la pregunta 50",
+        "credit": "Añadir autor y licencia de la fotografía"
       }
     ]
   }

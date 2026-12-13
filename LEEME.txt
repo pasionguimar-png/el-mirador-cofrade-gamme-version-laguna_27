@@ -1,16 +1,20 @@
-EL MIRADOR COFRADE - PAQUETE DE AUDIO SIN DERECHOS DE AUTOR
-==============================================================
+EL MIRADOR COFRADE — PAQUETE DE INSIGNIAS
 
-¿Qué incluye este ZIP?
-1. audio/marcha-solemne-1.wav -> Pista instrumental solemne (tempo lento, 64 BPM) generada y cedida sin restricciones de copyright (CC0 / libre uso).
-2. audio/marcha-solemne-2.wav -> Segunda pista instrumental solemne (tempo procesional moderado, 72 BPM) libre de copyright.
-3. codigo-reproductor.html    -> Fragmento HTML + JavaScript listo para pegar antes de </body> en tu index.html.
+CONTENIDO
+- 8 insignias PNG individuales dentro de la carpeta "insignias".
+- Las imágenes conservan el fondo morado de la lámina original.
 
-Cómo subirlo a tu repositorio en GitHub:
-1. Extrae este archivo ZIP en tu ordenador.
-2. Copia la carpeta "audio" dentro de la raíz de tu repositorio (junto a tu index.html).
-3. Abre tu archivo index.html y pega el contenido de "codigo-reproductor.html" justo antes de la etiqueta </body>.
-4. Sube los cambios a GitHub (commit y push) y espera a que GitHub Pages actualice la web.
+INSTALACIÓN
+1. Descomprime este paquete.
+2. Copia la carpeta "insignias" dentro de la carpeta principal de tu juego.
+3. En el HTML, utiliza rutas como estas:
 
-Nota importante sobre marchas reales de bandas:
-Las grabaciones de marchas procesionales de bandas concretas suelen tener derechos de grabación/productor aunque la partitura sea antigua. Usar estas pistas sintéticas libres de derechos evita reclamaciones o bloqueos en tu web.
+<img src="insignias/nivel-superado.png" alt="Nivel superado">
+<img src="insignias/cofrade-de-honor.png" alt="Cofrade de honor">
+<img src="insignias/gran-cofrade-lagunero.png" alt="Gran cofrade lagunero">
+
+IMPORTANTE
+Los nombres de archivo deben escribirse exactamente igual, respetando guiones y
+extensión .png. Si tu juego está dentro de una subcarpeta, ajusta la ruta relativa.
+Este paquete contiene las imágenes; no modifica automáticamente la lógica que
+desbloquea y muestra las insignias en el juego.

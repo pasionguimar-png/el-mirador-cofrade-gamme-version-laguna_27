@@ -466,7 +466,9 @@ window.COFRADE_LEVELS = [
           "La multiplicación de los panes"
         ],
         "correct": 0,
-        "explanation": "El misterio representa a Jesús ante Caifás."
+        "explanation": "El misterio representa a Jesús ante Caifás.",
+        "image": "64042925-cd41-4fa1-9aa1-f128994948b2_16-9-discover-aspect-ratio_default_0.jpg",
+        "imageAlt": "Fotografía relacionada con Jesús ante Caifás"
       },
       {
         "category": "Cristos y misterios",

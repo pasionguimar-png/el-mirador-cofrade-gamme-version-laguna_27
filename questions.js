@@ -132,8 +132,7 @@ window.COFRADE_LEVELS = [
         "answers": [
           "El corazón de la Virgen",
           "El Sagrado Corazón de Jesús",
-          "La corona de espinas",
-          "El cáliz de la Última Cena"
+          "La corona de espinas"
         ],
         "correct": 0,
         "explanation": "La fotografía muestra el corazón doloroso de la Virgen, atravesado por una espada."

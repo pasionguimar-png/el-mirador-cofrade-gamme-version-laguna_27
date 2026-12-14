@@ -428,7 +428,7 @@ window.COFRADE_LEVELS = [
     "description": "Cristo, pasos y escenas de la Pasión en La Laguna",
     "badge": {
       "name": "Insignia de Misterios",
-      "image": "assets/insignias/insignia-de-cristo.jpg",
+      "image": "assets/insignias/insignia-de-misterios.png",
       "description": "Insignia dedicada a Cristo"
     },
     "questions": [

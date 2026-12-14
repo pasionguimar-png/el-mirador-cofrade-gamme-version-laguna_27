@@ -112,11 +112,8 @@ window.COFRADE_LEVELS = [
         ],
         "correct": 0,
         "explanation": "La Procesión Magna presenta los pasos en un orden que ayuda a seguir los acontecimientos de la Pasión.",
-        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Semana_Santa_La_Laguna_71.jpg/1280px-Semana_Santa_La_Laguna_71.jpg",
-        "imageAlt": "Procesión Magna de Semana Santa en San Cristóbal de La Laguna, 2014",
-        "credit": "Foto: Koppchen · CC BY 3.0 · Wikimedia Commons",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Semana_Santa_La_Laguna_71.jpg",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+        "image": "https://estaticos-cdn.prensaiberica.es/clip/dd8cd2c2-88d7-402a-a5b8-f1cabf5c79e9_16-9-discover-aspect-ratio_default_0.jpg",
+        "imageAlt": "Procesión Magna de Semana Santa en San Cristóbal de La Laguna"
       },
       {
         "category": "Historia de la Semana Santa",

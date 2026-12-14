@@ -500,15 +500,15 @@ window.COFRADE_LEVELS = [
       },
       {
         "category": "Cristos y misterios",
-        "question": "¿Qué misterio se relaciona con el Señor del Huerto?",
+        "question": "¿Cuántas imágenes salen en el paso del Señor del Huerto?",
         "answers": [
-          "La oración de Jesús en el Huerto",
-          "La coronación de espinas",
-          "La flagelación",
-          "El descendimiento"
+          "El Señor y el ángel",
+          "El Señor",
+          "El Señor y el olivo",
+          "El Señor, el ángel y los apóstoles"
         ],
-        "correct": 0,
-        "explanation": "El Señor del Huerto representa la oración de Jesús en Getsemaní."
+        "correct": 3,
+        "explanation": "En el paso del Señor del Huerto salen el Señor, el ángel y los apóstoles."
       },
       {
         "category": "Cristos y misterios",

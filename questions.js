@@ -208,8 +208,8 @@ window.COFRADE_LEVELS = [
         ],
         "correct": 3,
         "explanation": "El Domingo de Ramos sale en el paso de las Caídas de San Juan un romano y el Domingo de Resurrección sale el otro romano en el misterio de la Resurrección de Santo Domingo.",
-        "image": "assets/64042925-cd41-4fa1-9aa1-f128994948b2_16-9-discover-aspect-ratio_default_0.jpg",
-        "imageAlt": "Paso procesional de los romanos"
+        "image": "https://estaticos-cdn.prensaiberica.es/clip/90ba4c36-975f-4fc7-9c4d-797ff1f2020a_16-9-discover-aspect-ratio_default_0.jpg",
+        "imageAlt": "Procesión de los romanos en la Semana Santa de La Laguna"
       },
       {
         "category": "Días de la Semana Santa",

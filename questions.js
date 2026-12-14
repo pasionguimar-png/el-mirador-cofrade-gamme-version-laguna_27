@@ -207,7 +207,9 @@ window.COFRADE_LEVELS = [
           "El Domingo de Ramos y el Domingo de Resurrección"
         ],
         "correct": 3,
-        "explanation": "El Domingo de Ramos sale en el paso de las Caídas de San Juan un romano y el Domingo de Resurrección sale el otro romano en el misterio de la Resurrección de Santo Domingo."
+        "explanation": "El Domingo de Ramos sale en el paso de las Caídas de San Juan un romano y el Domingo de Resurrección sale el otro romano en el misterio de la Resurrección de Santo Domingo.",
+        "image": "64042925-cd41-4fa1-9aa1-f128994948b2_16-9-discover-aspect-ratio_default_0.jpg",
+        "imageAlt": "Paso procesional de los romanos"
       },
       {
         "category": "Días de la Semana Santa",

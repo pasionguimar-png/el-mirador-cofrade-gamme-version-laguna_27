@@ -424,16 +424,16 @@ window.COFRADE_LEVELS = [
   },
   {
     "id": 4,
-    "title": "Cristos y misterios",
-    "description": "Cristos, pasos y escenas de la Pasión en La Laguna",
+    "title": "Misterio",
+    "description": "Cristo, pasos y escenas de la Pasión en La Laguna",
     "badge": {
-      "name": "Insignia del Cristo",
+      "name": "Insignia de Misterios",
       "image": "assets/insignias/insignia-de-cristo.jpg",
-      "description": "Emblema dedicado a los Cristos"
+      "description": "Insignia dedicada a Cristo"
     },
     "questions": [
       {
-        "category": "Cristos y misterios",
+        "category": "Cristo y misterios",
         "question": "¿Qué imagen protagoniza la Madrugada del Viernes Santo lagunero?",
         "answers": [
           "Cristo del Calvario",
@@ -450,7 +450,7 @@ window.COFRADE_LEVELS = [
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       },
       {
-        "category": "Cristos y misterios",
+        "category": "Cristo y misterios",
         "question": "¿Qué representa el paso de la Santa Cena?",
         "answers": [
           "La entrada en Jerusalén",
@@ -462,7 +462,7 @@ window.COFRADE_LEVELS = [
         "explanation": "La Santa Cena representa la última cena de Jesús con sus discípulos."
       },
       {
-        "category": "Cristos y misterios",
+        "category": "Cristo y misterios",
         "question": "¿Qué episodio representa Jesús ante Caifás?",
         "answers": [
           "El prendimiento y comparecencia ante el sumo sacerdote",
@@ -476,7 +476,7 @@ window.COFRADE_LEVELS = [
         "imageAlt": "Fotografía relacionada con Jesús ante Caifás"
       },
       {
-        "category": "Cristos y misterios",
+        "category": "Cristo y misterios",
         "question": "¿Qué imagen procesiona el Domingo de Ramos desde el Barrio de San Juan?",
         "answers": [
           "Santísimo Cristo de las Caídas",
@@ -488,7 +488,7 @@ window.COFRADE_LEVELS = [
         "explanation": "La procesión del Santísimo Cristo de las Caídas está programada para el Domingo de Ramos."
       },
       {
-        "category": "Cristos y misterios",
+        "category": "Cristo y misterios",
         "question": "¿Qué advocación de Cristo sale en procesión el Lunes Santo desde el entorno de la Catedral según el programa?",
         "answers": [
           "Santísimo Cristo del Amor Misericordioso",
@@ -500,7 +500,7 @@ window.COFRADE_LEVELS = [
         "explanation": "El programa incluye la procesión del Santísimo Cristo del Amor Misericordioso el Lunes Santo."
       },
       {
-        "category": "Cristos y misterios",
+        "category": "Cristo y misterios",
         "question": "¿Cuántas imágenes salen en el paso del Señor del Huerto?",
         "answers": [
           "El Señor y el ángel",
@@ -512,7 +512,7 @@ window.COFRADE_LEVELS = [
         "explanation": "En el paso del Señor del Huerto salen el Señor, el ángel y los apóstoles."
       },
       {
-        "category": "Cristos y misterios",
+        "category": "Cristo y misterios",
         "question": "¿Qué imagen da nombre a la procesión del Jueves Santo vinculada a la parroquia de San Lázaro?",
         "answers": [
           "Santísimo Cristo del Calvario",
@@ -524,7 +524,7 @@ window.COFRADE_LEVELS = [
         "explanation": "El Santísimo Cristo del Calvario procesiona el Jueves Santo."
       },
       {
-        "category": "Cristos y misterios",
+        "category": "Cristo y misterios",
         "question": "¿Qué representa el Lignum Crucis?",
         "answers": [
           "Una reliquia de la Santa Cruz",
@@ -536,7 +536,7 @@ window.COFRADE_LEVELS = [
         "explanation": "Lignum Crucis significa la madera de la Cruz y alude a una reliquia de la Santa Cruz."
       },
       {
-        "category": "Cristos y misterios",
+        "category": "Cristo y misterios",
         "question": "¿Qué imagen yacente es acompañada en el traslado del Señor Difunto?",
         "answers": [
           "Santísimo Cristo Difunto",
@@ -548,7 +548,7 @@ window.COFRADE_LEVELS = [
         "explanation": "La Procesión del Silencio acompaña al Señor Difunto desde la Catedral hasta Santo Domingo."
       },
       {
-        "category": "Cristos y misterios",
+        "category": "Cristo y misterios",
         "question": "¿Qué imagen se relaciona con el Domingo de Resurrección?",
         "answers": [
           "Santísimo Cristo Resucitado",

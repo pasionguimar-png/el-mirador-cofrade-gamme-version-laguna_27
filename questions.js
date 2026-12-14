@@ -807,6 +807,8 @@ window.COFRADE_LEVELS = [
       {
         "category": "Insignia de Cristo",
         "question": "¿Quién realizó la imagen actual del Cristo de Burgos?",
+        "image": "https://hermandadeslalaguna.com/wp-content/uploads/2024/03/ggg-1-1536x768.jpg",
+        "imageAlt": "Imagen del Cristo de Burgos",
         "answers": [
           "José Luján Pérez",
           "Francisco Romero Zafra",

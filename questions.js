@@ -474,7 +474,7 @@ window.COFRADE_LEVELS = [
       },
       {
         "category": "Cristos y misterios",
-        "question": "¿Qué imagen procesiona el Domingo de Ramos con la Cofradía del Santísimo Cristo de las Caídas?",
+        "question": "¿Qué imagen procesiona el Domingo de Ramos desde el Barrio de San Juan?",
         "answers": [
           "Santísimo Cristo de las Caídas",
           "Cristo del Amor Misericordioso",

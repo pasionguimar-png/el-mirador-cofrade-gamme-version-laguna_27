@@ -704,7 +704,7 @@ window.COFRADE_LEVELS = [
     "description": "Cristos crucificados, Nazarenos e imaginería de la Pasión lagunera",
     "badge": {
       "name": "Insignia de Cristo",
-      "image": "assets/insignias/insignia-cristo/insignia-de-cristo.jpg",
+      "image": "assets/insignias/insignia-de-cristo.jpg",
       "description": "Insignia dedicada a los Cristos y Nazarenos de la Semana Santa lagunera"
     },
     "questions": [

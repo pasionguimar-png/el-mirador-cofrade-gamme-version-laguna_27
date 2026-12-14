@@ -45,7 +45,9 @@ window.COFRADE_LEVELS = [
           "Una asociación deportiva"
         ],
         "correct": 0,
-        "explanation": "La Junta de Hermandades y Cofradías coordina y representa a las corporaciones cofrades laguneras."
+        "explanation": "La Junta de Hermandades y Cofradías coordina y representa a las corporaciones cofrades laguneras.",
+        "image": "https://hermandadeslalaguna.com/wp-content/uploads/2023/06/Escudo.jpg",
+        "imageAlt": "Escudo de la Junta de Hermandades y Cofradías de La Laguna"
       },
       {
         "category": "Historia de la Semana Santa",

@@ -271,15 +271,15 @@ window.COFRADE_LEVELS = [
       },
       {
         "category": "Días de la Semana Santa",
-        "question": "¿Qué día de la Semana Santa precede al Domingo de Resurrección?",
+        "question": "¿Qué día de la Semana Santa es el día que más pasos salen a la calle, sin ser la Procesión Magna?",
         "answers": [
-          "Jueves Santo",
-          "Viernes Santo",
-          "Sábado Santo",
-          "Domingo de Ramos"
+          "Lunes Santo",
+          "Miércoles Santo",
+          "Domingo de Ramos",
+          "La opción 2 y la opción 3 son correctas"
         ],
-        "correct": 2,
-        "explanation": "El Sábado Santo es el día que precede al Domingo de Resurrección."
+        "correct": 3,
+        "explanation": "El Domingo de Ramos salen 4 pasos en la mañana y la tarde, y el Miércoles Santo salen por la tarde 4 pasos de distintas parroquias."
       }
     ]
   },

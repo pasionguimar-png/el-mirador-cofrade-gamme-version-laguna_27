@@ -806,15 +806,15 @@ window.COFRADE_LEVELS = [
       },
       {
         "category": "Insignia de Cristo",
-        "question": "¿Desde qué templo sale el Santísimo Cristo de La Laguna en la Madrugada del Viernes Santo?",
+        "question": "¿Quién realizó la imagen actual del Cristo de Burgos?",
         "answers": [
-          "Iglesia de Santo Domingo",
-          "Santa Iglesia Catedral",
-          "Real Santuario del Santísimo Cristo de La Laguna",
-          "Iglesia de San Lázaro"
+          "José Luján Pérez",
+          "Francisco Romero Zafra",
+          "Pedro Roldán",
+          "Ezequiel de León"
         ],
-        "correct": 2,
-        "explanation": "La procesión de la Madrugada del Viernes Santo parte del Real Santuario del Santísimo Cristo de La Laguna."
+        "correct": 3,
+        "explanation": "La imagen actual del Cristo de Burgos fue realizada por Ezequiel de León."
       },
       {
         "category": "Insignia de Cristo",

@@ -697,5 +697,137 @@ window.COFRADE_LEVELS = [
         "explanation": "La Procesión del Silencio termina en la parroquia de Santo Domingo de Guzmán."
       }
     ]
+  },
+  {
+    "id": 6,
+    "title": "Insignia de Cristo",
+    "description": "Cristos crucificados, Nazarenos e imaginería de la Pasión lagunera",
+    "badge": {
+      "name": "Insignia de Cristo",
+      "image": "assets/insignias/insignia-cristo/insignia-de-cristo.jpg",
+      "description": "Insignia dedicada a los Cristos y Nazarenos de la Semana Santa lagunera"
+    },
+    "questions": [
+      {
+        "category": "Insignia de Cristo",
+        "question": "¿A qué escultor se atribuye la imagen del Santísimo Cristo de La Laguna?",
+        "answers": [
+          "José Luján Pérez",
+          "Louis Van der Vule",
+          "Fernando Estévez",
+          "Ezequiel de León"
+        ],
+        "correct": 1,
+        "explanation": "La imagen del Santísimo Cristo de La Laguna se atribuye al escultor Louis Van der Vule."
+      },
+      {
+        "category": "Insignia de Cristo",
+        "question": "¿De qué taller procede la imagen de Nuestro Padre Jesús Nazareno de La Laguna?",
+        "answers": [
+          "Taller de Casa Burillo",
+          "Taller de Pietro Galleano",
+          "Taller de Lázaro González de Ocampo",
+          "Taller de Fernando Estévez"
+        ],
+        "correct": 0,
+        "explanation": "Nuestro Padre Jesús Nazareno está catalogado como una obra del taller de Casa Burillo, realizada en 1901."
+      },
+      {
+        "category": "Insignia de Cristo",
+        "question": "¿Quién realizó la imagen del Señor Atado a la Columna?",
+        "answers": [
+          "Antonio de Orbarán",
+          "Pietro Galleano",
+          "Manuel Luque Bonillo",
+          "Gabriel de Astorga y Miranda"
+        ],
+        "correct": 1,
+        "explanation": "El Señor Atado a la Columna es una obra de Pietro Galleano, fechada en 1756."
+      },
+      {
+        "category": "Insignia de Cristo",
+        "question": "¿A qué siglo pertenece el Santo Cristo de los Remedios, catalogado como obra anónima?",
+        "answers": [
+          "Siglo XV",
+          "Siglo XVI",
+          "Siglo XVIII",
+          "Siglo XX"
+        ],
+        "correct": 1,
+        "explanation": "El Santo Cristo de los Remedios está catalogado como una imagen anónima del siglo XVI."
+      },
+      {
+        "category": "Insignia de Cristo",
+        "question": "¿A quién se atribuye el Señor de la Humildad y Paciencia?",
+        "answers": [
+          "Francisco Alonso de la Raya",
+          "Ezequiel de León",
+          "José Rodríguez de la Oliva",
+          "Lázaro González de Ocampo"
+        ],
+        "correct": 0,
+        "explanation": "La imagen del Señor de la Humildad y Paciencia se atribuye a Francisco Alonso de la Raya y se sitúa en el siglo XVII."
+      },
+      {
+        "category": "Insignia de Cristo",
+        "question": "¿Quién realizó la imagen del Señor de la Cañita?",
+        "answers": [
+          "Fernando Estévez",
+          "Pietro Galleano",
+          "Ezequiel de León",
+          "Louis Van der Vule"
+        ],
+        "correct": 2,
+        "explanation": "El Señor de la Cañita es una obra de Ezequiel de León, realizada en 1965."
+      },
+      {
+        "category": "Insignia de Cristo",
+        "question": "¿Qué hermandad y cofradía penitencial está vinculada al paso del Santísimo Cristo del Calvario?",
+        "answers": [
+          "Venerable Hermandad Sacramental de San Lázaro y Cofradía Penitencial del Santísimo Cristo del Calvario y María Santísima de los Dolores",
+          "Pontificia, Real y Venerable Esclavitud del Santísimo Cristo de La Laguna",
+          "Cofradía de la Santa Faz",
+          "Real y Venerable Hermandad del Santísimo Rosario"
+        ],
+        "correct": 0,
+        "explanation": "El paso del Santísimo Cristo del Calvario está vinculado a la Venerable Hermandad Sacramental de San Lázaro y Cofradía Penitencial del Santísimo Cristo del Calvario y María Santísima de los Dolores."
+      },
+      {
+        "category": "Insignia de Cristo",
+        "question": "¿Quién realizó la imagen del Santísimo Cristo Resucitado?",
+        "answers": [
+          "Ezequiel de León",
+          "Manuel Luque Bonillo",
+          "Fernando Estévez",
+          "José Luján Pérez"
+        ],
+        "correct": 1,
+        "explanation": "La imagen del Santísimo Cristo Resucitado fue realizada por Manuel Luque Bonillo en 2002."
+      },
+      {
+        "category": "Insignia de Cristo",
+        "question": "¿Desde qué templo sale el Santísimo Cristo de La Laguna en la Madrugada del Viernes Santo?",
+        "answers": [
+          "Iglesia de Santo Domingo",
+          "Santa Iglesia Catedral",
+          "Real Santuario del Santísimo Cristo de La Laguna",
+          "Iglesia de San Lázaro"
+        ],
+        "correct": 2,
+        "explanation": "La procesión de la Madrugada del Viernes Santo parte del Real Santuario del Santísimo Cristo de La Laguna."
+      },
+      {
+        "category": "Insignia de Cristo",
+        "question": "¿Cuántos pasos participan, según el programa oficial, en la Procesión Magna del Viernes Santo?",
+        "answers": [
+          "18 pasos",
+          "20 pasos",
+          "22 pasos",
+          "24 pasos"
+        ],
+        "correct": 3,
+        "explanation": "El programa de la Esclavitud describe la Procesión Magna como un recorrido de 24 pasos que narran la Pasión de Jesucristo."
+      }
+    ]
   }
 ];

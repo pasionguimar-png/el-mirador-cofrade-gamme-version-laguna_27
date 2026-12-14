@@ -235,8 +235,8 @@
     saveProgress();
     if (activeLevel) backToLevels(); else renderLevels();
   }
-  if (!el.levels || !el.panel || !el.answers || levels.length !== 5 || levels.some(level => level.questions.length !== 10 || !level.badge || !level.badge.image)) {
-    console.error("El Mirador Cofrade: se necesitan cinco niveles, diez preguntas y una insignia por nivel.");
+  if (!el.levels || !el.panel || !el.answers || levels.length !== 6 || levels.some(level => level.questions.length !== 10 || !level.badge || !level.badge.image)) {
+    console.error("El Mirador Cofrade: se necesitan seis niveles, diez preguntas y una insignia por nivel.");
     return;
   }
   el.start.addEventListener("click", () => {

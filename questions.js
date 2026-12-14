@@ -153,14 +153,14 @@ window.COFRADE_LEVELS = [
     "questions": [
       {
         "category": "Días de la Semana Santa",
-        "question": "¿Qué procesión abre la Semana Santa con la Entrada de Jesús en Jerusalén?",
+        "question": "¿Qué procesión abre la Semana Santa?",
         "answers": [
-          "La Entrada de Jesús en Jerusalén",
           "La Procesión Magna",
           "La Procesión del Silencio",
-          "La Procesión de la Soledad"
+          "La Procesión de la Soledad",
+          "El paso de la Entrada de Jesús en Jerusalén, antiguo Señor Predicador"
         ],
-        "correct": 0,
+        "correct": 3,
         "explanation": "La Entrada de Jesús en Jerusalén se celebra el Domingo de Ramos.",
         "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Semana_Santa_La_Laguna_24.jpg/1280px-Semana_Santa_La_Laguna_24.jpg",
         "imageAlt": "Procesión Solemne de Ramos en San Cristóbal de La Laguna, 13 de abril de 2014",

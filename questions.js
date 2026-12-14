@@ -103,15 +103,15 @@ window.COFRADE_LEVELS = [
       },
       {
         "category": "Historia de la Semana Santa",
-        "question": "¿Qué elemento permite seguir la narración de la Pasión durante la Procesión Magna?",
+        "question": "¿Quién fue el impulsor de la Procesión Magna?",
         "answers": [
-          "El orden de los pasos",
-          "El color de los balcones",
-          "La numeración de las calles",
-          "El orden alfabético de los barrios"
+          "La Junta de Hermandades y Cofradías",
+          "El obispo Pérez Cáceres",
+          "El obispo fray Albino González y Menéndez",
+          "La Junta de Hermandades y Cofradías y el obispo Pérez Cáceres"
         ],
-        "correct": 0,
-        "explanation": "La Procesión Magna presenta los pasos en un orden que ayuda a seguir los acontecimientos de la Pasión.",
+        "correct": 2,
+        "explanation": "El obispo fray Albino González y Menéndez fue el impulsor de la Procesión Magna.",
         "image": "https://estaticos-cdn.prensaiberica.es/clip/dd8cd2c2-88d7-402a-a5b8-f1cabf5c79e9_16-9-discover-aspect-ratio_default_0.jpg",
         "imageAlt": "Procesión Magna de Semana Santa en San Cristóbal de La Laguna"
       },

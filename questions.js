@@ -365,23 +365,23 @@ window.COFRADE_LEVELS = [
         "answers": [
           "Nuestra Señora del Mayor Dolor",
           "Nuestra Señora de la Candelaria",
-          "Dolorosa de las Claras",
+          "Nuestra Señora de la Concepción",
           "Nuestra Señora de los Remedios"
         ],
-        "correct": 2,
-        "explanation": "La Dolorosa de las Claras es la imagen mariana vinculada a esta respuesta."
+        "correct": 0,
+        "explanation": "El programa recoge a Nuestra Señora del Mayor Dolor en el conjunto procesional de la Unción."
       },
       {
         "category": "Vírgenes de La Laguna",
         "question": "¿Qué advocación acompaña al Santísimo Cristo de la Laguna en el Viernes Santo?",
         "answers": [
-          "La Dolorosa",
+          "Dolorosa de las Claras",
           "Nuestra Señora del Carmen",
           "Virgen de la Paz",
           "Nuestra Señora de la Candelaria"
         ],
         "correct": 0,
-        "explanation": "En la relación de procesiones figura el Cristo de La Laguna acompañado de la Dolorosa, San Juan y la Magdalena."
+        "explanation": "La respuesta correcta es la Dolorosa de las Claras."
       },
       {
         "category": "Vírgenes de La Laguna",

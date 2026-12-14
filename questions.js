@@ -12,6 +12,8 @@ window.COFRADE_LEVELS = [
       {
         "category": "Historia de la Semana Santa",
         "question": "¿Desde qué siglo están documentadas las procesiones de Semana Santa en La Laguna?",
+        "image": "FB_IMG_1797187495938.jpg",
+        "imageAlt": "Procesión de Semana Santa por las calles de San Cristóbal de La Laguna",
         "answers": [
           "Siglo XV",
           "Siglo XVI",

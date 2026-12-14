@@ -65,15 +65,17 @@ window.COFRADE_LEVELS = [
       },
       {
         "category": "Historia de la Semana Santa",
-        "question": "¿Qué ciudad canaria es el escenario de este juego cofrade?",
+        "question": "¿Qué cofradía destacó históricamente por organizar la primera procesión penitencial el Jueves Santo?",
         "answers": [
-          "San Cristóbal de La Laguna",
-          "Arucas",
-          "Puerto del Rosario",
-          "Los Llanos de Aridane"
+          "Esclavitud de Cristo",
+          "La Misericordia",
+          "Cofradía de la Sangre",
+          "El Rescate"
         ],
-        "correct": 0,
-        "explanation": "El juego está dedicado exclusivamente a la Semana Santa de San Cristóbal de La Laguna, en Tenerife."
+        "correct": 2,
+        "explanation": "La Cofradía de la Sangre destacó históricamente por organizar la primera procesión penitencial del Jueves Santo.",
+        "image": "https://cdn.diariodeavisos.com/wp-content/uploads/2026/04/procesiones-la-laguna-2026-5.jpg",
+        "imageAlt": "Procesión de Semana Santa en San Cristóbal de La Laguna"
       },
       {
         "category": "Historia de la Semana Santa",

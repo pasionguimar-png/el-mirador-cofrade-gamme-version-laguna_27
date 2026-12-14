@@ -433,12 +433,12 @@ window.COFRADE_LEVELS = [
         "category": "Cristos y misterios",
         "question": "¿Qué imagen protagoniza la Madrugada del Viernes Santo lagunero?",
         "answers": [
-          "Santísimo Cristo de La Laguna",
           "Cristo del Calvario",
           "Cristo de las Caídas",
-          "Cristo de la Buena Muerte"
+          "Señor de la Humildad y Paciencia",
+          "Santísimo Cristo de La Laguna"
         ],
-        "correct": 0,
+        "correct": 3,
         "explanation": "El Santísimo Cristo de La Laguna protagoniza este recorrido tradicional de la madrugada.",
         "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/At_La_Laguna%2C_Tenerife_2019_146.jpg/960px-At_La_Laguna%2C_Tenerife_2019_146.jpg",
         "imageAlt": "Imagen del Santísimo Cristo de La Laguna",

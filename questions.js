@@ -711,6 +711,8 @@ window.COFRADE_LEVELS = [
       {
         "category": "Insignia de Cristo",
         "question": "¿A qué escultor se atribuye la imagen del Santísimo Cristo de La Laguna?",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEQBk_iu68yIvTMP-_90GFhanroEaDQSpoZMxyKfPu8VET-izeVHSkFypH&s=10",
+        "imageAlt": "Imagen del Santísimo Cristo de La Laguna",
         "answers": [
           "José Luján Pérez",
           "Louis Van der Vule",

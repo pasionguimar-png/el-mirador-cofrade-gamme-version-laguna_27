@@ -591,6 +591,8 @@ window.COFRADE_LEVELS = [
       {
         "category": "Hermandades y procesiones",
         "question": "¿Qué particularidad tiene el Cristo del paso de la Piedad?",
+        "image": "https://hermandadeslalaguna.com/wp-content/uploads/2014/04/lignum.jpg",
+        "imageAlt": "Cristo del paso de la Piedad",
         "answers": [
           "Es una imagen anónima",
           "Se usa para Cuaresma",

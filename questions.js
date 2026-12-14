@@ -590,15 +590,15 @@ window.COFRADE_LEVELS = [
       },
       {
         "category": "Hermandades y procesiones",
-        "question": "¿Qué hermandad está vinculada al Santísimo Cristo de La Laguna?",
+        "question": "¿Qué particularidad tiene el Cristo del paso de la Piedad?",
         "answers": [
-          "Pontificia, Real y Venerable Esclavitud del Santísimo Cristo de La Laguna",
-          "Hermandad de San Lázaro",
-          "Cofradía de la Entrada en Jerusalén",
-          "Hermandad del Rosario"
+          "Es una imagen anónima",
+          "Se usa para Cuaresma",
+          "Tiene los hombros articulados",
+          "Era de vestir"
         ],
-        "correct": 0,
-        "explanation": "La Esclavitud es la corporación vinculada al Santísimo Cristo de La Laguna."
+        "correct": 2,
+        "explanation": "El Cristo del paso de la Piedad tiene los hombros articulados."
       },
       {
         "category": "Hermandades y procesiones",

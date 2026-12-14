@@ -199,15 +199,15 @@ window.COFRADE_LEVELS = [
       },
       {
         "category": "Días de la Semana Santa",
-        "question": "¿En qué día se celebra la procesión de la Santa Cena?",
+        "question": "¿Qué días procesionan los dos únicos romanos en la Semana Santa de La Laguna?",
         "answers": [
-          "Miércoles Santo",
-          "Jueves Santo",
-          "Viernes Santo",
-          "Sábado Santo"
+          "El Domingo de Ramos",
+          "El Miércoles Santo",
+          "El Jueves Santo y el Domingo de Ramos",
+          "El Domingo de Ramos y el Domingo de Resurrección"
         ],
-        "correct": 1,
-        "explanation": "La procesión de la Santa Cena está incluida en los actos del Jueves Santo."
+        "correct": 3,
+        "explanation": "El Domingo de Ramos sale en el paso de las Caídas de San Juan un romano y el Domingo de Resurrección sale el otro romano en el misterio de la Resurrección de Santo Domingo."
       },
       {
         "category": "Días de la Semana Santa",

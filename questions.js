@@ -365,11 +365,11 @@ window.COFRADE_LEVELS = [
         "answers": [
           "Nuestra Señora del Mayor Dolor",
           "Nuestra Señora de la Candelaria",
-          "Nuestra Señora de la Concepción",
+          "Dolorosa de las Claras",
           "Nuestra Señora de los Remedios"
         ],
-        "correct": 0,
-        "explanation": "El programa recoge a Nuestra Señora del Mayor Dolor en el conjunto procesional de la Unción."
+        "correct": 2,
+        "explanation": "La Dolorosa de las Claras es la imagen mariana vinculada a esta respuesta."
       },
       {
         "category": "Vírgenes de La Laguna",

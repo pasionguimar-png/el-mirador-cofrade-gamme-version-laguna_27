@@ -37,15 +37,15 @@ window.COFRADE_LEVELS = [
       },
       {
         "category": "Historia de la Semana Santa",
-        "question": "¿Qué institución coordina y representa a las hermandades y cofradías de la ciudad?",
+        "question": "¿Qué institución coordina la Semana Santa de la ciudad?",
         "answers": [
-          "La Junta de Hermandades y Cofradías",
-          "El Cabildo Insular",
-          "La Universidad",
-          "Una asociación deportiva"
+          "El Ayuntamiento",
+          "El Obispado",
+          "El Ayuntamiento y la Junta de Hermandades y Cofradías",
+          "La Junta de Hermandades y Cofradías"
         ],
-        "correct": 0,
-        "explanation": "La Junta de Hermandades y Cofradías coordina y representa a las corporaciones cofrades laguneras.",
+        "correct": 3,
+        "explanation": "Aunque el Ayuntamiento de La Laguna y el área de Turismo y Patrimonio colaboran en la Semana Santa, la institución que coordina la Semana Mayor es la Junta de Hermandades y Cofradías.",
         "image": "https://hermandadeslalaguna.com/wp-content/uploads/2023/06/Escudo.jpg",
         "imageAlt": "Escudo de la Junta de Hermandades y Cofradías de La Laguna"
       },
